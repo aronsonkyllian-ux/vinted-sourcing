@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T08:17+01:00",
+ "generated_at": "2026-12-01T08:13+01:00",
  "budget": 100,
  "assumptions": {
   "packaging_per_item": 0.4,
@@ -73,7 +73,7 @@
    "id": "7754e3c988951a01",
    "score": 100,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -299,7 +299,7 @@
    "id": "3a420c43aac18017",
    "score": 100,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -340,7 +340,7 @@
    "id": "b545b54d64a81ea7",
    "score": 100,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -379,7 +379,7 @@
    "id": "a70f4037c7e1f897",
    "score": 100,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -418,7 +418,7 @@
    "id": "456916d46cc29862",
    "score": 100,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -457,7 +457,7 @@
    "id": "1f69a43248024f96",
    "score": 100,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -820,46 +820,6 @@
    "id": "22b81956137af83b",
    "score": 79,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
-   "matches_criteria": true
-  },
-  {
-   "source": "TAGZ",
-   "title": "Lot de 20 Sweat-shirts Vintage",
-   "url": "https://tagz.now/products/lot-de-20-sweat-shirts-vintage",
-   "price": 75.0,
-   "shipping": 9.9,
-   "shipping_note": "ESTIMATION : port non affiché sans panier",
-   "total_price": 84.9,
-   "pieces": 20,
-   "pieces_estimated": false,
-   "brands": [
-    "Nike",
-    "adidas"
-   ],
-   "brand_sales": 1405,
-   "resale_basis": "bas de fourchette Revendor (t-shirt/short/accessoire)",
-   "margin": {
-    "resale": 10.61,
-    "cost_per_piece": 4.25,
-    "effective_cost": 4.72,
-    "packaging": 0.4,
-    "urssaf": 1.42,
-    "net": 4.07,
-    "net_pct": 38.4,
-    "cost_ratio": 0.4,
-    "coefficient": 2.5,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 81.4,
-   "quality_level": "correct",
-   "id": "28b739e0286f3b0e",
-   "score": 100,
-   "first_seen": "2026-11-28T08:13+01:00",
    "is_new": false,
    "matches_criteria": true
   },
@@ -1019,6 +979,45 @@
    "score": 33,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
+   "matches_criteria": true
+  },
+  {
+   "source": "Ironbale",
+   "title": "Sweat & Pull Marque x30 Grade B",
+   "url": "https://ironbale.fr/products/sweat-pull-marque-x30-grade-b",
+   "price": 103.0,
+   "shipping": 9.9,
+   "shipping_note": "ESTIMATION : port non affiché sans panier",
+   "total_price": 112.9,
+   "pieces": 30,
+   "pieces_estimated": false,
+   "brands": [
+    "marques non précisées"
+   ],
+   "brand_sales": 0,
+   "resale_basis": "estimation lot sans marque précise, −30 % grade B/C (estimation)",
+   "margin": {
+    "resale": 10.5,
+    "cost_per_piece": 3.76,
+    "effective_cost": 4.18,
+    "packaging": 0.4,
+    "urssaf": 1.41,
+    "net": 4.51,
+    "net_pct": 43.0,
+    "cost_ratio": 0.358,
+    "coefficient": 2.79,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": false,
+   "season": "in",
+   "avoid": false,
+   "net_total": 135.3,
+   "quality_level": "correct",
+   "id": "4a66b51ae16e42a6",
+   "score": 47,
+   "first_seen": "2026-12-01T08:13+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -1424,7 +1423,7 @@
    "id": "17d7df7b5751402d",
    "score": 100,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -1669,7 +1668,7 @@
    "id": "1d9a7d29ea19a062",
    "score": 98,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2389,7 +2388,7 @@
    "id": "fdeb172582954cbc",
    "score": 100,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2554,7 +2553,7 @@
    "id": "cc162285422a6ed1",
    "score": 97,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2869,7 +2868,7 @@
    "id": "c232d1dab6ae37a7",
    "score": 72,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -3028,7 +3027,7 @@
    "id": "0c8c87066f1328df",
    "score": 88,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -3233,46 +3232,6 @@
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
    "id": "590b6cabbff0193e",
    "score": 100,
-   "first_seen": "2026-11-26T16:29+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "French Pick",
-   "title": "MIX NIKE ADIDAS",
-   "url": "https://french-pick.com/products/mix-nike-adidas-10kg-moderne",
-   "price": 120.0,
-   "shipping": 9.9,
-   "shipping_note": "ESTIMATION : port non affiché sans panier",
-   "total_price": 129.9,
-   "pieces": 20,
-   "pieces_estimated": true,
-   "brands": [
-    "Nike",
-    "adidas"
-   ],
-   "brand_sales": 1405,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 17.5,
-    "cost_per_piece": 6.5,
-    "effective_cost": 7.22,
-    "packaging": 0.4,
-    "urssaf": 2.35,
-    "net": 7.54,
-    "net_pct": 43.1,
-    "cost_ratio": 0.371,
-    "coefficient": 2.69,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 150.8,
-   "quality_level": "bon",
-   "id": "8891f405a594a0e7",
-   "score": 96,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
    "matches_criteria": true
@@ -3944,7 +3903,7 @@
    "id": "8fc35843f567bb87",
    "score": 53,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4024,7 +3983,7 @@
    "id": "58db5a4981ca8a63",
    "score": 67,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4064,7 +4023,7 @@
    "id": "2e48c79e32ee6c32",
    "score": 67,
    "first_seen": "2026-11-30T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -6393,6 +6352,45 @@
    "score": 20,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
+   "matches_criteria": true
+  },
+  {
+   "source": "Skull Wholesale",
+   "title": "Box Pantalons de marque · 15 ou 30 pcs 15",
+   "url": "https://skullwholesale.com/products/precommande-box-pantalons-de-marque",
+   "price": 99.0,
+   "shipping": 9.9,
+   "shipping_note": "ESTIMATION : port offert seulement dès 300 €",
+   "total_price": 108.9,
+   "pieces": 15,
+   "pieces_estimated": false,
+   "brands": [
+    "marques non précisées"
+   ],
+   "brand_sales": 0,
+   "resale_basis": "estimation lot sans marque précise",
+   "margin": {
+    "resale": 15.0,
+    "cost_per_piece": 7.26,
+    "effective_cost": 8.07,
+    "packaging": 0.4,
+    "urssaf": 2.01,
+    "net": 4.52,
+    "net_pct": 30.2,
+    "cost_ratio": 0.484,
+    "coefficient": 2.07,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": false,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 67.8,
+   "quality_level": "correct",
+   "id": "d829468695564b22",
+   "score": 13,
+   "first_seen": "2026-12-01T08:13+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
