@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:13+01:00",
+ "generated_at": "2026-12-03T08:19+01:00",
  "budget": 100,
  "assumptions": {
   "packaging_per_item": 0.4,
@@ -250,7 +250,7 @@
    "id": "23b84d4dc19c9a6f",
    "score": 100,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -291,7 +291,7 @@
    "id": "6a2b78eb28726768",
    "score": 100,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -330,46 +330,7 @@
    "id": "c3b9f5eab5a1c37c",
    "score": 100,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
-   "matches_criteria": true
-  },
-  {
-   "source": "United Vintage",
-   "title": "BLACK FRIDAY DROP 10kg Pull de Noël (FAST SHIPPING) 10 kg",
-   "url": "https://united-vintage.com/products/mix-10kg-pull-de-noel",
-   "price": 95.0,
-   "shipping": 9.9,
-   "shipping_note": "ESTIMATION : port non affiché sans panier",
-   "total_price": 104.9,
-   "pieces": 20,
-   "pieces_estimated": true,
-   "brands": [
-    "Nike"
-   ],
-   "brand_sales": 1405,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 15.0,
-    "cost_per_piece": 5.25,
-    "effective_cost": 5.83,
-    "packaging": 0.4,
-    "urssaf": 2.01,
-    "net": 6.76,
-    "net_pct": 45.1,
-    "cost_ratio": 0.35,
-    "coefficient": 2.86,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 135.2,
-   "quality_level": "bon",
-   "id": "9e8f08eab6b3e3bc",
-   "score": 100,
-   "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -525,7 +486,7 @@
    "id": "2929a6abe7cf0cd9",
    "score": 100,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -564,45 +525,6 @@
    "id": "4a4272766458d88f",
    "score": 100,
    "first_seen": "2026-11-29T08:13+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "TAGZ",
-   "title": "Box de 40 Polaires The North Face",
-   "url": "https://tagz.now/products/box-de-40-polaires-the-north-face",
-   "price": 384.0,
-   "shipping": 9.9,
-   "shipping_note": "ESTIMATION : port non affiché sans panier",
-   "total_price": 393.9,
-   "pieces": 40,
-   "pieces_estimated": false,
-   "brands": [
-    "The North Face"
-   ],
-   "brand_sales": 414,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 22.0,
-    "cost_per_piece": 9.85,
-    "effective_cost": 10.94,
-    "packaging": 0.4,
-    "urssaf": 2.95,
-    "net": 7.71,
-    "net_pct": 35.0,
-    "cost_ratio": 0.448,
-    "coefficient": 2.23,
-    "rule_one_third_ok": false
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 308.4,
-   "quality_level": "correct",
-   "id": "089c2d51e85d6b1f",
-   "score": 86,
-   "first_seen": "2026-11-28T08:13+01:00",
    "is_new": false,
    "matches_criteria": true
   },
@@ -771,7 +693,7 @@
    "id": "60ea44cb3a95429f",
    "score": 77,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -812,6 +734,46 @@
    "score": 63,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
+   "matches_criteria": true
+  },
+  {
+   "source": "United Vintage",
+   "title": "Mix 20kg Pull Branded Femme 20 kg",
+   "url": "https://united-vintage.com/products/mix-20kg-pull-branded-femme",
+   "price": 170.0,
+   "shipping": 9.9,
+   "shipping_note": "ESTIMATION : port non affiché sans panier",
+   "total_price": 179.9,
+   "pieces": 40,
+   "pieces_estimated": true,
+   "brands": [
+    "marques non précisées"
+   ],
+   "brand_sales": 0,
+   "resale_basis": "estimation lot sans marque précise",
+   "margin": {
+    "resale": 15.0,
+    "cost_per_piece": 4.5,
+    "effective_cost": 5.0,
+    "packaging": 0.4,
+    "urssaf": 2.01,
+    "net": 7.59,
+    "net_pct": 50.6,
+    "cost_ratio": 0.3,
+    "coefficient": 3.34,
+    "rule_one_third_ok": true
+   },
+   "gender": "femme",
+   "priority_brand": false,
+   "season": "in",
+   "avoid": false,
+   "net_total": 303.6,
+   "quality_level": "bon",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "8572fa1bfd626d9a",
+   "score": 47,
+   "first_seen": "2026-12-03T08:19+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -1009,7 +971,7 @@
    "id": "e5bd79799c24173e",
    "score": 100,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -1049,7 +1011,7 @@
    "id": "3aa6bb48e9b5175c",
    "score": 98,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -1255,47 +1217,6 @@
    "id": "0bb6464ac38e5b53",
    "score": 100,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
-   "matches_criteria": true
-  },
-  {
-   "source": "US Fripe",
-   "title": "25X Polo Tommy Mix Clothing",
-   "url": "https://usfripe.com/products/25x-polo-tommy-mix-clothing",
-   "price": 87.5,
-   "shipping": 9.9,
-   "shipping_note": "ESTIMATION : port non affiché sans panier",
-   "total_price": 97.4,
-   "pieces": 25,
-   "pieces_estimated": false,
-   "brands": [
-    "Ralph Lauren",
-    "Tommy Hilfiger"
-   ],
-   "brand_sales": 1665,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 20.6,
-    "cost_per_piece": 3.9,
-    "effective_cost": 4.33,
-    "packaging": 0.4,
-    "urssaf": 2.76,
-    "net": 13.11,
-    "net_pct": 63.6,
-    "cost_ratio": 0.189,
-    "coefficient": 5.29,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 327.75,
-   "quality_level": "top",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "7b6ae0e5291fc14d",
-   "score": 100,
-   "first_seen": "2026-11-28T08:13+01:00",
    "is_new": false,
    "matches_criteria": true
   },
@@ -1460,7 +1381,7 @@
    "id": "421cf0c44d045a18",
    "score": 100,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -1540,7 +1461,7 @@
    "id": "eb72e17b3f0ed9ce",
    "score": 100,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -1580,7 +1501,7 @@
    "id": "3545bd46602616bc",
    "score": 96,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -1745,7 +1666,7 @@
    "id": "bdd8e6eb64ed7df1",
    "score": 100,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2379,7 +2300,7 @@
    "id": "2a641b48d7b41c94",
    "score": 100,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2464,7 +2385,7 @@
    "id": "6cb6b10b38d6fa67",
    "score": 95,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2740,7 +2661,7 @@
    "id": "0dd4e93c9d85d72a",
    "score": 100,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2977,7 +2898,7 @@
    "id": "8ab98871387496e5",
    "score": 85,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -3814,7 +3735,7 @@
    "id": "139a374dbb9bfa6b",
    "score": 52,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -3853,7 +3774,7 @@
    "id": "acc024926e80ecb5",
    "score": 70,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -3892,7 +3813,7 @@
    "id": "1a1ef3d1552d8aae",
    "score": 65,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -3933,7 +3854,7 @@
    "id": "8fbfd1e1d19716ed",
    "score": 51,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -3973,7 +3894,7 @@
    "id": "ea3d79af3a338dd5",
    "score": 64,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4012,7 +3933,7 @@
    "id": "064d86d34c7b17af",
    "score": 91,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4285,7 +4206,7 @@
    "id": "36c028d41c728836",
    "score": 76,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4526,45 +4447,6 @@
    "matches_criteria": true
   },
   {
-   "source": "French Pick",
-   "title": "JEAN LEVI'S 501 MODERNE",
-   "url": "https://french-pick.com/products/jean-levis-501-moderne-15kg",
-   "price": 225.0,
-   "shipping": 9.9,
-   "shipping_note": "ESTIMATION : port non affiché sans panier",
-   "total_price": 234.9,
-   "pieces": 30,
-   "pieces_estimated": true,
-   "brands": [
-    "Levi's"
-   ],
-   "brand_sales": 1353,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 17.0,
-    "cost_per_piece": 7.83,
-    "effective_cost": 8.7,
-    "packaging": 0.4,
-    "urssaf": 2.28,
-    "net": 5.62,
-    "net_pct": 33.1,
-    "cost_ratio": 0.461,
-    "coefficient": 2.17,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 168.6,
-   "quality_level": "correct",
-   "id": "283933d27cf032e5",
-   "score": 70,
-   "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
-   "matches_criteria": true
-  },
-  {
    "source": "O'FRIP",
    "title": "Box Chemises Tommy Hilfiger Lot de 30",
    "url": "https://ofrip.fr/products/box-chemises-tommy-hilfiger",
@@ -4678,7 +4560,7 @@
    "id": "51ffc682b2b1076c",
    "score": 76,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4757,7 +4639,7 @@
    "id": "078851053736788d",
    "score": 73,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -5115,6 +4997,45 @@
    "score": 54,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
+   "matches_criteria": true
+  },
+  {
+   "source": "Authentique Vintage",
+   "title": "T-shirts Ralph Lauren Grade B - Lot de 20 pièces | À détacher 20",
+   "url": "https://authentique-vintage.com/products/t-shirts-ralph-lauren-grade-b-lot-de-20-pieces-a-detacher",
+   "price": 80.0,
+   "shipping": 9.9,
+   "shipping_note": "Livraison offerte dès 300 € en France (bandeau du site, relevé 26/11/2026). En dessous, le tarif n'est pas affiché sans panier : 9,90 € ESTIMATION.",
+   "total_price": 89.9,
+   "pieces": 20,
+   "pieces_estimated": false,
+   "brands": [
+    "Ralph Lauren"
+   ],
+   "brand_sales": 1665,
+   "resale_basis": "bas de fourchette Revendor (t-shirt/short/accessoire), −30 % grade B/C (estimation)",
+   "margin": {
+    "resale": 10.5,
+    "cost_per_piece": 4.5,
+    "effective_cost": 4.99,
+    "packaging": 0.4,
+    "urssaf": 1.41,
+    "net": 3.7,
+    "net_pct": 35.2,
+    "cost_ratio": 0.428,
+    "coefficient": 2.34,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 74.0,
+   "quality_level": "correct",
+   "id": "5661e5ce27e95dbe",
+   "score": 97,
+   "first_seen": "2026-12-03T08:19+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -5596,7 +5517,7 @@
    "id": "def1f0fadd6c0a26",
    "score": 29,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -5636,7 +5557,7 @@
    "id": "c8a9924ba4599745",
    "score": 23,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -6340,7 +6261,7 @@
    "id": "f2d4f1ddfd5278df",
    "score": 5,
    "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
