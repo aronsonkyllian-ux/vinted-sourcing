@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:16+01:00",
+ "generated_at": "2026-12-06T08:19+01:00",
  "budget": 100,
  "assumptions": {
   "packaging_per_item": 0.4,
@@ -249,8 +249,8 @@
    "quality_level": "top",
    "id": "91e49f8384b8ad64",
    "score": 100,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -290,47 +290,8 @@
    "quality_level": "bon",
    "id": "092307f8f88f887c",
    "score": 100,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
-   "matches_criteria": true
-  },
-  {
-   "source": "United Vintage",
-   "title": "BLACK FRIDAY DROP 25x Pieces Hoodie/Sweatshirt Zippé (FAST DIPSATCH) X25 PIÈCES",
-   "url": "https://united-vintage.com/products/summer-drop-50x-pieces-hoodie-sweatshirt-zippe-48h-dispatch",
-   "price": 199.95,
-   "shipping": 9.9,
-   "shipping_note": "ESTIMATION : port non affiché sans panier",
-   "total_price": 209.85,
-   "pieces": 25,
-   "pieces_estimated": false,
-   "brands": [
-    "The North Face"
-   ],
-   "brand_sales": 414,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 22.0,
-    "cost_per_piece": 8.39,
-    "effective_cost": 9.33,
-    "packaging": 0.4,
-    "urssaf": 2.95,
-    "net": 9.33,
-    "net_pct": 42.4,
-    "cost_ratio": 0.382,
-    "coefficient": 2.62,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 233.25,
-   "quality_level": "bon",
-   "id": "f36b941b13153a96",
-   "score": 100,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -485,8 +446,8 @@
    "quality_level": "correct",
    "id": "00ba1c6493a3f8ce",
    "score": 100,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -692,8 +653,8 @@
    "quality_level": "correct",
    "id": "b825c67f314f778a",
    "score": 77,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -772,8 +733,8 @@
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
    "id": "7bf37a8560a62688",
    "score": 47,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -970,8 +931,8 @@
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
    "id": "2611a7bdecd7354e",
    "score": 100,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -1010,46 +971,6 @@
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
    "id": "e5bd79799c24173e",
    "score": 100,
-   "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "DHEM",
-   "title": "Combinaison courte MAJE Taille 36 / S Noir 36 / S",
-   "url": "https://dhem-france.com/products/maje-128935",
-   "price": 9.0,
-   "shipping": 5.0,
-   "shipping_note": "ChronoPost relais France 5 €, offert dès 50 € (CGV DHEM au 13/10/2026, relevé 26/11/2026). Bandeau BLACK FRIDAY « −20 % sur tout le site » vu le 26/11/2026 : aucun code public ni prix barré dans le flux produits, donc la remise n'est pas déduite du prix affiché — vérifie le panier. Remise grossiste −30 % dès 50 pièces avec le code GROSSISTE (non appliquée ici).",
-   "total_price": 14.0,
-   "pieces": 1,
-   "pieces_estimated": false,
-   "brands": [
-    "Maje"
-   ],
-   "brand_sales": 159,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 45.0,
-    "cost_per_piece": 14.0,
-    "effective_cost": 15.56,
-    "packaging": 0.4,
-    "urssaf": 6.03,
-    "net": 23.01,
-    "net_pct": 51.1,
-    "cost_ratio": 0.311,
-    "coefficient": 3.21,
-    "rule_one_third_ok": true
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 23.01,
-   "quality_level": "top",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "3aa6bb48e9b5175c",
-   "score": 98,
    "first_seen": "2026-12-02T08:13+01:00",
    "is_new": false,
    "matches_criteria": true
@@ -1256,8 +1177,8 @@
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
    "id": "f33c2a1b39d7bdeb",
    "score": 100,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -1540,8 +1461,8 @@
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
    "id": "f2f3795ac196beba",
    "score": 96,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2339,8 +2260,8 @@
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
    "id": "e900e28fcc5ae40f",
    "score": 100,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2424,8 +2345,8 @@
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
    "id": "22b4cb80914565f0",
    "score": 95,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2744,6 +2665,90 @@
    "matches_criteria": true
   },
   {
+   "source": "Bee Wholesale",
+   "title": "Box polos de marque 20",
+   "url": "https://bee-wholesale.com/products/box-polos-de-marque-10-pieces",
+   "price": 150.0,
+   "shipping": 0.0,
+   "shipping_note": "Point relais offert sans minimum (page d'accueil)",
+   "total_price": 150.0,
+   "pieces": 20,
+   "pieces_estimated": false,
+   "brands": [
+    "Ralph Lauren",
+    "Tommy Hilfiger",
+    "Lacoste",
+    "Polo Ralph Lauren"
+   ],
+   "brand_sales": 1665,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 21.55,
+    "cost_per_piece": 7.5,
+    "effective_cost": 8.33,
+    "packaging": 0.4,
+    "urssaf": 2.89,
+    "net": 9.93,
+    "net_pct": 46.1,
+    "cost_ratio": 0.348,
+    "coefficient": 2.87,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 198.6,
+   "quality_level": "bon",
+   "id": "046417d264a83097",
+   "score": 100,
+   "first_seen": "2026-12-06T08:19+01:00",
+   "is_new": true,
+   "matches_criteria": true
+  },
+  {
+   "source": "Bee Wholesale",
+   "title": "Box polos de marque 10",
+   "url": "https://bee-wholesale.com/products/box-polos-de-marque-10-pieces",
+   "price": 80.0,
+   "shipping": 0.0,
+   "shipping_note": "Point relais offert sans minimum (page d'accueil)",
+   "total_price": 80.0,
+   "pieces": 10,
+   "pieces_estimated": false,
+   "brands": [
+    "Ralph Lauren",
+    "Tommy Hilfiger",
+    "Lacoste",
+    "Polo Ralph Lauren"
+   ],
+   "brand_sales": 1665,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 21.55,
+    "cost_per_piece": 8.0,
+    "effective_cost": 8.89,
+    "packaging": 0.4,
+    "urssaf": 2.89,
+    "net": 9.37,
+    "net_pct": 43.5,
+    "cost_ratio": 0.371,
+    "coefficient": 2.69,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 93.7,
+   "quality_level": "bon",
+   "id": "c45d7500880be828",
+   "score": 100,
+   "first_seen": "2026-12-06T08:19+01:00",
+   "is_new": true,
+   "matches_criteria": true
+  },
+  {
    "source": "Authentique Vintage",
    "title": "Déstockage - Mix Carhartt & Dickies Workwear - Lot de 25 pièces 25",
    "url": "https://authentique-vintage.com/products/destockage-mix-carhartt-dickies-workwear",
@@ -2937,8 +2942,8 @@
    "quality_level": "bon",
    "id": "2ea6847803ad0570",
    "score": 85,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -3019,6 +3024,45 @@
    "score": 100,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
+   "matches_criteria": true
+  },
+  {
+   "source": "Skull Wholesale",
+   "title": "Box Pulls Tommy Hilfiger femme 15",
+   "url": "https://skullwholesale.com/products/precommande-box-pulls-tommy-hilfiger-femme-15-pcs",
+   "price": 89.0,
+   "shipping": 9.9,
+   "shipping_note": "ESTIMATION : port offert seulement dès 300 €",
+   "total_price": 98.9,
+   "pieces": 15,
+   "pieces_estimated": false,
+   "brands": [
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1174,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 18.0,
+    "cost_per_piece": 6.59,
+    "effective_cost": 7.33,
+    "packaging": 0.4,
+    "urssaf": 2.41,
+    "net": 7.86,
+    "net_pct": 43.7,
+    "cost_ratio": 0.366,
+    "coefficient": 2.73,
+    "rule_one_third_ok": false
+   },
+   "gender": "femme",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 117.9,
+   "quality_level": "bon",
+   "id": "e4838af3550ac394",
+   "score": 100,
+   "first_seen": "2026-12-06T08:19+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -3774,8 +3818,8 @@
    "quality_level": "correct",
    "id": "9b0c2aab7b7b01ce",
    "score": 52,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -3813,8 +3857,8 @@
    "quality_level": "correct",
    "id": "c6882412a9f23650",
    "score": 70,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -3892,8 +3936,8 @@
    "quality_level": "correct",
    "id": "72f39fdba1ae6ecf",
    "score": 65,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -3933,8 +3977,8 @@
    "quality_level": "correct",
    "id": "2dd751da474c7de5",
    "score": 51,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -3973,8 +4017,8 @@
    "quality_level": "correct",
    "id": "ec5af468bbfae369",
    "score": 64,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4052,46 +4096,7 @@
    "quality_level": "correct",
    "id": "2fe98f3c8b466ba8",
    "score": 97,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
-   "matches_criteria": true
-  },
-  {
-   "source": "Skull Wholesale",
-   "title": "Box Pulls Tommy Hilfiger femme 15",
-   "url": "https://skullwholesale.com/products/precommande-box-pulls-tommy-hilfiger-femme-15-pcs",
-   "price": 99.0,
-   "shipping": 9.9,
-   "shipping_note": "ESTIMATION : port offert seulement dès 300 €",
-   "total_price": 108.9,
-   "pieces": 15,
-   "pieces_estimated": false,
-   "brands": [
-    "Tommy Hilfiger"
-   ],
-   "brand_sales": 1174,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 18.0,
-    "cost_per_piece": 7.26,
-    "effective_cost": 8.07,
-    "packaging": 0.4,
-    "urssaf": 2.41,
-    "net": 7.12,
-    "net_pct": 39.6,
-    "cost_ratio": 0.403,
-    "coefficient": 2.48,
-    "rule_one_third_ok": false
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 106.8,
-   "quality_level": "correct",
-   "id": "ef0547fcbc727a7e",
-   "score": 94,
-   "first_seen": "2026-11-26T16:29+01:00",
+   "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
    "matches_criteria": true
   },
@@ -4247,8 +4252,8 @@
    "quality_level": "correct",
    "id": "c0d81f5cecadef7c",
    "score": 82,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4758,8 +4763,8 @@
    "quality_level": "correct",
    "id": "46a01094ff3516e8",
    "score": 73,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4837,8 +4842,8 @@
    "quality_level": "correct",
    "id": "cfd71d313812d393",
    "score": 72,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -5675,8 +5680,8 @@
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
    "id": "dacbbabe87895ca2",
    "score": 29,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -5715,8 +5720,8 @@
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
    "id": "27182c5fbe5809a7",
    "score": 23,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -6152,6 +6157,45 @@
   },
   {
    "source": "Skull Wholesale",
+   "title": "Mix de marque · 25 kg 25 kg",
+   "url": "https://skullwholesale.com/products/ideal-resseler-mix-branded-items-grade-b-copie",
+   "price": 319.0,
+   "shipping": 9.9,
+   "shipping_note": "ESTIMATION : port offert seulement dès 300 €",
+   "total_price": 328.9,
+   "pieces": 50,
+   "pieces_estimated": true,
+   "brands": [
+    "marques non précisées"
+   ],
+   "brand_sales": 0,
+   "resale_basis": "estimation lot sans marque précise",
+   "margin": {
+    "resale": 15.0,
+    "cost_per_piece": 6.58,
+    "effective_cost": 7.31,
+    "packaging": 0.4,
+    "urssaf": 2.01,
+    "net": 5.28,
+    "net_pct": 35.2,
+    "cost_ratio": 0.439,
+    "coefficient": 2.28,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": false,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 264.0,
+   "quality_level": "correct",
+   "id": "13bca8b42b9eff40",
+   "score": 7,
+   "first_seen": "2026-12-06T08:19+01:00",
+   "is_new": true,
+   "matches_criteria": true
+  },
+  {
+   "source": "Skull Wholesale",
    "title": "Mix de marque · 50 kg 50 kg",
    "url": "https://skullwholesale.com/products/mix-vintage-marques-au-kilo",
    "price": 649.0,
@@ -6497,46 +6541,7 @@
    "quality_level": "correct",
    "id": "76c95c05b6d4983b",
    "score": 5,
-   "first_seen": "2026-12-05T08:16+01:00",
-   "is_new": true,
-   "matches_criteria": true
-  },
-  {
-   "source": "Skull Wholesale",
-   "title": "Mix de marque · 25 kg 25 kg",
-   "url": "https://skullwholesale.com/products/ideal-resseler-mix-branded-items-grade-b-copie",
-   "price": 349.0,
-   "shipping": 9.9,
-   "shipping_note": "ESTIMATION : port offert seulement dès 300 €",
-   "total_price": 358.9,
-   "pieces": 50,
-   "pieces_estimated": true,
-   "brands": [
-    "marques non précisées"
-   ],
-   "brand_sales": 0,
-   "resale_basis": "estimation lot sans marque précise",
-   "margin": {
-    "resale": 15.0,
-    "cost_per_piece": 7.18,
-    "effective_cost": 7.98,
-    "packaging": 0.4,
-    "urssaf": 2.01,
-    "net": 4.61,
-    "net_pct": 30.8,
-    "cost_ratio": 0.479,
-    "coefficient": 2.09,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": false,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 230.5,
-   "quality_level": "correct",
-   "id": "16ec0af8ec6d06f7",
-   "score": 5,
-   "first_seen": "2026-11-26T16:29+01:00",
+   "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
    "matches_criteria": true
   },
