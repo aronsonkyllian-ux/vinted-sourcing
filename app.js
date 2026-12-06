@@ -3,6 +3,7 @@ const TZ = "Europe/Zurich";
 const STOCK_KEY = "sourcing-stock-v1";
 const SEEN_KEY = "sourcing-alert-seen-v1";
 const WEEKEND_NOTIF_KEY = "sourcing-weekend-notif";
+const ANNONCE_KEY = "sourcing-annonce-v1";
 const SEEN_CACHE_PATH = "./__seen_alerts__";
 const euro = n => new Intl.NumberFormat("fr-FR", { style: "currency", currency: "EUR" }).format(Number(n) || 0);
 const eur0 = n => euro(n).replace(/\s/g, "\u00a0");
@@ -268,8 +269,8 @@ function openOffer(o) {
     <h3>${esc(o.title)}</h3>
     <p class="muted">${esc(o.source)} · ${esc((o.brands || []).join(", "))} · ${esc(o.gender === "femme" ? "Femme" : o.gender === "homme" ? "Homme" : "Mixte")}${o.is_new ? " · Nouveau" : ""}</p>
     <div class="kv" style="margin:14px 0">
-      <span>Prix + port</span><b>${eur0(o.total_price)}</b>
-      <span>dont port</span><b>${eur0(o.shipping)} ${o.shipping_note ? "· " + esc(o.shipping_note) : ""}</b>
+      <span>Prix + port${o.import_taxes ? " + taxes" : ""}</span><b>${eur0(o.total_price)}</b>
+      <span>dont port</span><b>${o.import_taxes ? eur0(o.shipping) + " + taxes/douane " + eur0(o.import_taxes) : eur0(o.shipping)}${o.shipping_note ? " · " + esc(o.shipping_note) : ""}</b>
       <span>Pièces</span><b>${o.pieces}${o.pieces_estimated ? " (estimé)" : ""}</b>
       <span>Coût / pièce</span><b>${eur0(m.cost_per_piece)}</b>
       <span>Revente attendue</span><b>${eur0(m.resale)}</b>
@@ -705,7 +706,9 @@ function renderHero() {
 }
 
 function fillBrandList() {
-  const names = (DATA.brands || []).map(b => b.brand.replace(/\s*\(.*\)/, ""));
+  const names = (typeof LISTING !== "undefined" && LISTING.suggestBrands)
+    ? LISTING.suggestBrands(DATA.brands || [])
+    : (DATA.brands || []).map(b => b.brand.replace(/\s*\(.*\)/, ""));
   $("#brandList").innerHTML = names.map(n => `<option value="${esc(n)}">`).join("");
 }
 
@@ -856,6 +859,138 @@ async function checkAlerts(silentFirst = false) {
   saveSeen(seen);
 }
 
+
+/* ---------- annonce (générateur de listing) ---------- */
+function annonceInput() {
+  const styles = $$("#aStyles button.on").map(b => b.dataset.style);
+  return {
+    brand: $("#aBrand")?.value || "",
+    category: $("#aCat")?.value || "pull",
+    gender: $("#aGender")?.value || "femme",
+    size: $("#aSize")?.value || "",
+    color: $("#aColor")?.value || "",
+    condition: $("#aCond")?.value || "Très bon état",
+    detail: $("#aDetail")?.value || "",
+    coupe: $("#aCoupe")?.value || "normalement",
+    material: $("#aMaterial")?.value || "",
+    aisselle: $("#aAisselle")?.value || "",
+    longueur: $("#aLongueur")?.value || "",
+    defects: $("#aDefects")?.value || "",
+    styles,
+    lot: $("#aMode button.on")?.dataset.lot === "1",
+    pieces: $("#aPieces")?.value || "2"
+  };
+}
+
+function saveAnnonce() {
+  try { localStorage.setItem(ANNONCE_KEY, JSON.stringify(annonceInput())); } catch {}
+}
+
+function loadAnnonce() {
+  let saved = null;
+  try { saved = JSON.parse(localStorage.getItem(ANNONCE_KEY) || "null"); } catch { saved = null; }
+  if (!saved || typeof saved !== "object") return;
+  const set = (id, v) => { const el = $("#" + id); if (el && v != null && v !== "") el.value = v; };
+  set("aBrand", saved.brand);
+  set("aCat", saved.category);
+  set("aGender", saved.gender);
+  set("aSize", saved.size);
+  set("aColor", saved.color);
+  set("aCond", saved.condition);
+  set("aDetail", saved.detail);
+  set("aCoupe", saved.coupe);
+  set("aMaterial", saved.material);
+  set("aAisselle", saved.aisselle);
+  set("aLongueur", saved.longueur);
+  set("aDefects", saved.defects);
+  if (saved.pieces) set("aPieces", saved.pieces);
+  const lot = !!saved.lot;
+  $$("#aMode button").forEach(b => b.classList.toggle("on", (b.dataset.lot === "1") === lot));
+  setAnnonceLot(lot);
+  const styles = new Set(saved.styles || []);
+  $$("#aStyles button").forEach(b => b.classList.toggle("on", styles.has(b.dataset.style)));
+}
+
+function setAnnonceLot(on) {
+  $$(".a-lot-only").forEach(el => { el.hidden = !on; });
+  const lab = $("#aSizeLab");
+  if (lab) lab.firstChild.textContent = on ? "Taille(s) " : "Taille ";
+}
+
+function renderAnnoncePrice(input) {
+  const box = $("#aPrice");
+  if (!box) return;
+  const name = (input.brand || "").trim();
+  if (!name || typeof findBrand !== "function" || !DATA?.brands) {
+    box.hidden = true;
+    box.innerHTML = "";
+    return;
+  }
+  const b = findBrand(name);
+  if (!b || /éviter/i.test(b.brand)) {
+    box.hidden = false;
+    box.innerHTML = b && /éviter/i.test(b.brand)
+      ? `Médiane Revendor pour ${esc(b.brand.replace(/\s*\(.*\)/, ""))} : <b>${eur0(b.median)}</b> (marque peu rentable, à éviter).`
+      : `Pas de médiane Revendor pour « ${esc(name)} » : aucun chiffre inventé. Fixe le prix d'après des ventes similaires.`;
+    return;
+  }
+  const factor = (typeof LISTING !== "undefined" && LISTING.conditionFactor)
+    ? LISTING.conditionFactor(input.condition)
+    : 1;
+  const r = resaleFor(name, "median", factor);
+  const grade = factor < 1;
+  box.hidden = false;
+  box.innerHTML = grade
+    ? `Prix suggéré : <b>${eur0(r.resale)}</b> — médiane Revendor, grade B/C −30 % (${esc(b.brand)}). Médiane d'origine : ${eur0(b.median)}.`
+    : `Prix suggéré : <b>${eur0(r.resale)}</b> — médiane Revendor (${esc(b.brand)}).`;
+}
+
+function renderAnnonce() {
+  if (typeof LISTING === "undefined" || !$("#aTitle")) return;
+  const input = annonceInput();
+  const out = LISTING.generate(input);
+  $("#aTitle").textContent = out.title;
+  $("#aTitle").classList.toggle("long-title", out.titleLength > out.titleMax);
+  const len = $("#aTitleLen");
+  len.textContent = out.titleLength + " / " + out.titleMax + " car.";
+  len.classList.toggle("warn", out.titleLength > out.titleMax);
+  $("#aDesc").textContent = out.description;
+  $("#aHash").textContent = out.hashtags;
+  renderAnnoncePrice(input);
+  saveAnnonce();
+}
+
+async function copyAnnonce(text, btn) {
+  const value = text || "";
+  try {
+    await navigator.clipboard.writeText(value);
+  } catch {
+    const ta = document.createElement("textarea");
+    ta.value = value;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    ta.remove();
+  }
+  if (!btn) return;
+  const prev = btn.textContent;
+  btn.classList.add("copied");
+  btn.textContent = "Copié";
+  setTimeout(() => { btn.classList.remove("copied"); btn.textContent = prev; }, 1500);
+}
+
+function initAnnonce() {
+  if (!$("#annonceForm") || typeof LISTING === "undefined") return;
+  if ($("#brandList") && !$("#brandList").innerHTML.trim()) {
+    $("#brandList").innerHTML = LISTING.suggestBrands(DATA?.brands || []).map(n => `<option value="${esc(n)}">`).join("");
+  }
+  loadAnnonce();
+  renderAnnonce();
+}
+
 /* ---------- boot ---------- */
 async function boot() {
   sky();
@@ -885,6 +1020,7 @@ async function boot() {
   $("#sDate").value = todayISO();
   renderStock();
   renderPhoto();
+  initAnnonce();
 
   const tab = (location.hash || "#offres").replace("#", "");
   showTab($(`#t-${tab}`) ? tab : "offres");
@@ -978,5 +1114,42 @@ addEventListener("beforeinstallprompt", e => {
   deferredPrompt = e;
   showInstall();
 });
+
+$("#aMode")?.addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  $$("#aMode button").forEach(x => x.classList.toggle("on", x === b));
+  setAnnonceLot(b.dataset.lot === "1");
+  renderAnnonce();
+});
+$("#aStyles")?.addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  b.classList.toggle("on");
+  renderAnnonce();
+});
+["aBrand","aCat","aGender","aSize","aColor","aCond","aDetail","aCoupe","aMaterial","aAisselle","aLongueur","aDefects","aPieces"].forEach(id => {
+  const el = $("#" + id);
+  if (!el) return;
+  el.addEventListener("input", renderAnnonce);
+  el.addEventListener("change", renderAnnonce);
+});
+$$(".a-copy").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.copy;
+    const el = id && $("#" + id);
+    copyAnnonce(el ? el.textContent : "", btn);
+  });
+});
+$("#aCopyAll")?.addEventListener("click", e => {
+  const title = $("#aTitle")?.textContent || "";
+  const desc = $("#aDesc")?.textContent || "";
+  const hash = $("#aHash")?.textContent || "";
+  copyAnnonce([title, desc, hash].filter(Boolean).join("\n\n"), e.currentTarget);
+});
+if (!$("#t-annonce")?.classList.contains("active")) {
+  // Formulaire prêt même si le chargement des offres échoue.
+  try { initAnnonce(); } catch {}
+}
 
 boot();

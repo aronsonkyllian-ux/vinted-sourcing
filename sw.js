@@ -1,6 +1,6 @@
 /* Sourcing Vinted — coque hors ligne (cache d'abord), données en réseau d'abord. */
-const V = "sourcing-3bdc29c27b";
-const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.json",
+const V = "sourcing-c4e91a8b02";
+const SHELL = ["./", "index.html", "style.css", "app.js", "listing.js", "manifest.json",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon.png"];
 const SEEN_REQ = new Request("./__seen_alerts__");
 

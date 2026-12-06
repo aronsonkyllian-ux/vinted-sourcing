@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#07060d">
 <meta name="color-scheme" content="dark">
 <meta name="robots" content="noindex">
-<meta name="description" content="Sourcing Vinted : marques qui se vendent, offres d'achat, marges, plan 100 €, suivi de stock et avis photo.">
+<meta name="description" content="Sourcing Vinted : marques qui se vendent, offres d'achat, marges, plan 100 €, suivi de stock, annonces et avis photo.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Sourcing">
@@ -255,9 +255,183 @@
       <p class="note" id="pShareHelp">Le bouton ouvre le menu de partage de ton téléphone (Messages, WhatsApp, Fichiers…). Envoie ensuite la photo et le résumé dans notre chat pour un avis visuel.</p>
     </div>
   </section>
+
+  <!-- ===== ANNONCE ===== -->
+  <section class="tab" id="t-annonce" data-tab="annonce">
+    <div class="card">
+      <div class="card-h"><h2>Créer une annonce</h2></div>
+      <p class="note">Remplis les infos de la pièce : le titre, la description et les hashtags se préparent tout seuls, à copier dans Vinted. Rien n'est envoyé, tout reste sur ce téléphone.</p>
+      <div class="seg wide" id="aMode">
+        <button type="button" data-lot="0" class="on">Pièce unique</button>
+        <button type="button" data-lot="1">Lot</button>
+      </div>
+      <form id="annonceForm" class="form-grid" autocomplete="on">
+        <label class="f">Marque
+          <input type="text" id="aBrand" list="brandList" placeholder="Tommy Hilfiger, Ralph Lauren…" required>
+        </label>
+        <label class="f">Type
+          <select id="aCat">
+            <option value="pull">Pull</option>
+            <option value="gilet">Gilet</option>
+            <option value="sweat">Sweat</option>
+            <option value="hoodie">Hoodie</option>
+            <option value="polo">Polo</option>
+            <option value="chemise">Chemise</option>
+            <option value="t-shirt">T-shirt</option>
+            <option value="jean">Jean</option>
+            <option value="pantalon">Pantalon</option>
+            <option value="jogging">Jogging</option>
+            <option value="veste">Veste</option>
+            <option value="doudoune">Doudoune</option>
+            <option value="manteau">Manteau</option>
+            <option value="polaire">Polaire</option>
+            <option value="robe">Robe</option>
+            <option value="jupe">Jupe</option>
+            <option value="chaussures">Chaussures</option>
+          </select>
+        </label>
+        <label class="f">Genre
+          <select id="aGender">
+            <option value="femme">Femme</option>
+            <option value="homme">Homme</option>
+            <option value="mixte">Mixte</option>
+          </select>
+        </label>
+        <label class="f" id="aSizeLab">Taille
+          <input type="text" id="aSize" list="sizeList" placeholder="M, 38, 42…">
+        </label>
+        <label class="f a-lot-only" hidden>Nombre de pièces
+          <input type="number" id="aPieces" inputmode="numeric" min="2" step="1" value="2">
+        </label>
+        <label class="f">Couleur
+          <input type="text" id="aColor" list="colorList" placeholder="bleu marine, noir…">
+        </label>
+        <label class="f">État
+          <select id="aCond">
+            <option>Neuf avec étiquette</option>
+            <option>Neuf sans étiquette</option>
+            <option selected>Très bon état</option>
+            <option>Bon état</option>
+            <option>Satisfaisant</option>
+          </select>
+        </label>
+        <label class="f">Détail (optionnel)
+          <input type="text" id="aDetail" placeholder="col roulé, logo brodé, zippé…">
+        </label>
+        <label class="f">Coupe
+          <select id="aCoupe">
+            <option value="normalement" selected>Taille normalement</option>
+            <option value="grand">Taille grand</option>
+            <option value="petit">Taille un peu petit</option>
+          </select>
+        </label>
+        <label class="f">Matière (optionnel)
+          <input type="text" id="aMaterial" list="materialList" placeholder="coton, laine, cachemire…">
+        </label>
+        <label class="f">Aisselle à aisselle (cm)
+          <input type="number" id="aAisselle" inputmode="decimal" min="0" step="0.5" placeholder="ex. 52">
+        </label>
+        <label class="f">Longueur (cm)
+          <input type="number" id="aLongueur" inputmode="decimal" min="0" step="0.5" placeholder="ex. 65">
+        </label>
+        <div class="f full">
+          <span>Style</span>
+          <div class="chips" id="aStyles">
+            <button type="button" data-style="vintage">vintage</button>
+            <button type="button" data-style="y2k">y2k</button>
+            <button type="button" data-style="oversize">oversize</button>
+            <button type="button" data-style="streetwear">streetwear</button>
+            <button type="button" data-style="classique">classique</button>
+            <button type="button" data-style="preppy">preppy</button>
+          </div>
+        </div>
+        <label class="f full">Défauts (optionnel, sois honnête)
+          <textarea id="aDefects" rows="2" placeholder="ex. léger boulochage sous un bras, petite tache à l'ourlet…"></textarea>
+        </label>
+      </form>
+      <div id="aPrice" class="price-hint" hidden></div>
+    </div>
+
+    <div class="card" id="aOutCard">
+      <div class="card-h">
+        <h2>À copier dans Vinted</h2>
+        <button type="button" class="btn small" id="aCopyAll">Tout copier</button>
+      </div>
+      <div class="announce-block">
+        <div class="announce-h">
+          <span>Titre</span>
+          <span class="muted" id="aTitleLen"></span>
+          <button type="button" class="btn ghost small a-copy" data-copy="aTitle">Copier</button>
+        </div>
+        <pre class="announce-text" id="aTitle"></pre>
+      </div>
+      <div class="announce-block">
+        <div class="announce-h">
+          <span>Description</span>
+          <button type="button" class="btn ghost small a-copy" data-copy="aDesc">Copier</button>
+        </div>
+        <pre class="announce-text" id="aDesc"></pre>
+      </div>
+      <div class="announce-block">
+        <div class="announce-h">
+          <span>Hashtags</span>
+          <button type="button" class="btn ghost small a-copy" data-copy="aHash">Copier</button>
+        </div>
+        <pre class="announce-text" id="aHash"></pre>
+      </div>
+      <p class="note" id="aHelp">La recherche Vinted s'appuie surtout sur les mots du titre et de la description : les hashtags sont un plus, c'est le titre qui compte le plus. Photos : pièce sur cintre ou portée, lumière du jour, une photo de l'étiquette et de la taille. Publie de préférence dimanche ou en soirée. Si ça ne part pas, baisse le prix au bout de 14 jours (20 % après 30 jours), remonte l'annonce et réponds vite aux offres.</p>
+    </div>
+  </section>
+
 </main>
 
 <datalist id="brandList"></datalist>
+<datalist id="colorList">
+  <option value="noir">
+  <option value="blanc">
+  <option value="bleu marine">
+  <option value="bleu">
+  <option value="gris">
+  <option value="beige">
+  <option value="kaki">
+  <option value="rouge">
+  <option value="rose">
+  <option value="vert">
+  <option value="marron">
+  <option value="crème">
+  <option value="bordeaux">
+  <option value="jaune">
+  <option value="orange">
+  <option value="violet">
+</datalist>
+<datalist id="sizeList">
+  <option value="XS">
+  <option value="S">
+  <option value="M">
+  <option value="L">
+  <option value="XL">
+  <option value="XXL">
+  <option value="34">
+  <option value="36">
+  <option value="38">
+  <option value="40">
+  <option value="42">
+  <option value="44">
+</datalist>
+<datalist id="materialList">
+  <option value="coton">
+  <option value="laine">
+  <option value="cachemire">
+  <option value="coton et laine">
+  <option value="polyester">
+  <option value="jean">
+  <option value="velours">
+  <option value="polaire">
+  <option value="nylon">
+  <option value="cuir">
+  <option value="lin">
+  <option value="acrylique">
+</datalist>
 
 <nav class="tabs" id="tabs">
   <button data-t="offres" class="on"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Offres</span></button>
@@ -265,6 +439,7 @@
   <button data-t="plan"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 10h8M8 14h5"/></svg><span>Plan</span></button>
   <button data-t="calcul"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h3M13 12h3M8 16h3M13 16h3"/></svg><span>Calcul</span></button>
   <button data-t="stock"><svg viewBox="0 0 24 24"><path d="M4 7h16l-1.5 13h-13z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg><span>Stock</span></button>
+  <button data-t="annonce"><svg viewBox="0 0 24 24"><path d="M20 13l-7 7-9-9V4h7l9 9z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg><span>Annonce</span></button>
   <button data-t="photo"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo</span></button>
 </nav>
 
@@ -275,6 +450,7 @@
   </div>
 </div>
 
+<script src="listing.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>
