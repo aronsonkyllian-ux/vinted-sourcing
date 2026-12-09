@@ -75,7 +75,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 70 % grade A"
   },
   {
    "source": "US Fripe",
@@ -116,7 +118,9 @@
    "score": 100,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -157,7 +161,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 70 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -198,7 +204,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -240,7 +248,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "US Fripe",
@@ -290,7 +300,9 @@
    "score": 100,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -331,7 +343,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -372,7 +386,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -413,7 +429,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Bee Wholesale",
@@ -454,7 +472,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -495,7 +515,9 @@
    "score": 100,
    "first_seen": "2026-11-26T08:03+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "US Fripe",
@@ -545,7 +567,9 @@
    "score": 100,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C"
   },
   {
    "source": "Authentique Vintage",
@@ -586,7 +610,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -627,7 +653,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -668,7 +696,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "United Vintage",
@@ -708,7 +738,9 @@
    "score": 100,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "United Vintage",
@@ -750,7 +782,9 @@
    "score": 100,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -791,7 +825,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -831,7 +867,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -873,7 +911,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "O'FRIP",
@@ -913,7 +953,9 @@
    "score": 85,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "O'FRIP",
@@ -953,7 +995,9 @@
    "score": 83,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Vintagebulk",
@@ -993,7 +1037,9 @@
    "score": 100,
    "first_seen": "2026-11-29T08:13+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "United Vintage",
@@ -1033,7 +1079,9 @@
    "score": 100,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Vintagebulk",
@@ -1073,7 +1121,9 @@
    "score": 100,
    "first_seen": "2026-11-29T08:13+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Vintage Box Market",
@@ -1117,7 +1167,9 @@
    "score": 100,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Vintage Box Market",
@@ -1161,7 +1213,9 @@
    "score": 100,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Vintage Box Market",
@@ -1205,7 +1259,9 @@
    "score": 100,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "United Vintage",
@@ -1245,7 +1301,9 @@
    "score": 77,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Bee Wholesale",
@@ -1285,7 +1343,9 @@
    "score": 79,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Ironbale",
@@ -1326,7 +1386,9 @@
    "score": 53,
    "first_seen": "2026-12-08T08:19+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "United Vintage",
@@ -1367,7 +1429,9 @@
    "score": 47,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Vinqa",
@@ -1407,7 +1471,9 @@
    "score": 33,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Ironbale",
@@ -1447,7 +1513,9 @@
    "score": 33,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "Ironbale",
@@ -1487,7 +1555,9 @@
    "score": 47,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C"
   },
   {
    "source": "Label Emmaüs",
@@ -1528,7 +1598,9 @@
    "score": 99,
    "first_seen": "2026-11-26T06:51+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "Label Emmaüs : Très bon état"
   },
   {
    "source": "Label Emmaüs",
@@ -1569,7 +1641,9 @@
    "score": 100,
    "first_seen": "2026-11-26T08:03+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "Label Emmaüs : Très bon état"
   },
   {
    "source": "DHEM",
@@ -1610,7 +1684,9 @@
    "score": 100,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "état annoncé : Très bon état"
   },
   {
    "source": "DHEM",
@@ -1651,7 +1727,9 @@
    "score": 100,
    "first_seen": "2026-12-02T08:13+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "état annoncé : Très bon état"
   },
   {
    "source": "Label Emmaüs",
@@ -1692,7 +1770,9 @@
    "score": 98,
    "first_seen": "2026-11-26T08:03+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "Label Emmaüs : Bon état"
   },
   {
    "source": "Label Emmaüs",
@@ -1733,7 +1813,9 @@
    "score": 97,
    "first_seen": "2026-11-26T08:03+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "Label Emmaüs : Bon état"
   },
   {
    "source": "Authentique Vintage",
@@ -1774,7 +1856,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 70 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -1815,7 +1899,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -1856,7 +1942,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -1897,7 +1985,9 @@
    "score": 94,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 70 % grade A"
   },
   {
    "source": "US Fripe",
@@ -1944,7 +2034,9 @@
    "score": 100,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "French Pick",
@@ -1985,7 +2077,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -2026,7 +2120,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "United Vintage",
@@ -2067,7 +2163,9 @@
    "score": 100,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -2108,7 +2206,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "TAGZ",
@@ -2149,7 +2249,9 @@
    "score": 100,
    "first_seen": "2026-11-25T20:49+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "US Fripe",
@@ -2195,7 +2297,9 @@
    "score": 100,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "United Vintage",
@@ -2236,7 +2340,9 @@
    "score": 96,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "TAGZ",
@@ -2277,7 +2383,9 @@
    "score": 100,
    "first_seen": "2026-11-25T20:49+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "TAGZ",
@@ -2318,7 +2426,9 @@
    "score": 100,
    "first_seen": "2026-11-25T20:49+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -2358,7 +2468,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -2399,7 +2511,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Vintage Box Market",
@@ -2444,7 +2558,9 @@
    "score": 100,
    "first_seen": "2026-11-25T20:49+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "TAGZ",
@@ -2485,7 +2601,9 @@
    "score": 100,
    "first_seen": "2026-11-25T20:49+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Vintage Box Market",
@@ -2530,7 +2648,9 @@
    "score": 100,
    "first_seen": "2026-11-25T20:49+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Vintage Box Market",
@@ -2575,7 +2695,9 @@
    "score": 100,
    "first_seen": "2026-11-25T20:49+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "TAGZ",
@@ -2616,7 +2738,9 @@
    "score": 100,
    "first_seen": "2026-11-25T20:49+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -2657,7 +2781,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 70 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -2699,7 +2825,9 @@
    "score": 100,
    "first_seen": "2026-11-26T08:03+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 75 % grade A"
   },
   {
    "source": "TAGZ",
@@ -2740,7 +2868,9 @@
    "score": 100,
    "first_seen": "2026-11-25T20:49+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "US Fripe",
@@ -2781,7 +2911,9 @@
    "score": 100,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "US Fripe",
@@ -2828,7 +2960,9 @@
    "score": 100,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -2869,7 +3003,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 70 % grade A"
   },
   {
    "source": "TAGZ",
@@ -2910,7 +3046,9 @@
    "score": 100,
    "first_seen": "2026-11-25T20:49+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "Authentique Vintage",
@@ -2953,7 +3091,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Vinqa",
@@ -2994,7 +3134,9 @@
    "score": 100,
    "first_seen": "2026-11-26T08:03+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "Vintage Box Market",
@@ -3037,7 +3179,9 @@
    "score": 100,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "US Fripe",
@@ -3084,7 +3228,9 @@
    "score": 100,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Vinqa",
@@ -3125,7 +3271,9 @@
    "score": 98,
    "first_seen": "2026-11-26T08:03+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "United Vintage",
@@ -3166,7 +3314,9 @@
    "score": 100,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -3209,7 +3359,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "United Vintage",
@@ -3250,7 +3402,9 @@
    "score": 95,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Ironbale",
@@ -3291,7 +3445,9 @@
    "score": 100,
    "first_seen": "2026-11-25T20:49+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "TAGZ",
@@ -3332,7 +3488,9 @@
    "score": 90,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "Vinqa",
@@ -3372,7 +3530,9 @@
    "score": 100,
    "first_seen": "2026-11-26T08:03+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "US Fripe",
@@ -3420,7 +3580,9 @@
    "score": 100,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -3461,7 +3623,9 @@
    "score": 98,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 70 % grade A"
   },
   {
    "source": "French Pick",
@@ -3501,7 +3665,9 @@
    "score": 100,
    "first_seen": "2026-11-25T20:49+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Label Emmaüs",
@@ -3541,7 +3707,9 @@
    "score": 95,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "Label Emmaüs : Très bon état"
   },
   {
    "source": "TAGZ",
@@ -3581,7 +3749,9 @@
    "score": 99,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -3621,7 +3791,9 @@
    "score": 83,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -3662,7 +3834,9 @@
    "score": 74,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "TAGZ",
@@ -3702,7 +3876,9 @@
    "score": 88,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Label Emmaüs",
@@ -3742,7 +3918,9 @@
    "score": 92,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "état non indiqué"
   },
   {
    "source": "TAGZ",
@@ -3782,7 +3960,9 @@
    "score": 98,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "United Vintage",
@@ -3824,7 +4004,9 @@
    "score": 85,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "TAGZ",
@@ -3866,7 +4048,9 @@
    "score": 100,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Vinqa",
@@ -3906,7 +4090,9 @@
    "score": 100,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -3948,7 +4134,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Skull Wholesale",
@@ -3988,7 +4176,9 @@
    "score": 100,
    "first_seen": "2026-12-06T08:19+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "TAGZ",
@@ -4028,7 +4218,9 @@
    "score": 81,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "US Fripe",
@@ -4074,7 +4266,9 @@
    "score": 100,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C"
   },
   {
    "source": "TAGZ",
@@ -4123,7 +4317,9 @@
    "score": 100,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Vinqa",
@@ -4163,7 +4359,9 @@
    "score": 98,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "Place Wholesale",
@@ -4203,7 +4401,9 @@
    "score": 94,
    "first_seen": "2026-11-27T08:17+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "TAGZ",
@@ -4243,7 +4443,9 @@
    "score": 78,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "French Pick",
@@ -4283,7 +4485,9 @@
    "score": 89,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -4323,7 +4527,9 @@
    "score": 86,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -4366,7 +4572,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "French Pick",
@@ -4407,7 +4615,9 @@
    "score": 100,
    "first_seen": "2026-12-08T08:19+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C"
   },
   {
    "source": "Authentique Vintage",
@@ -4449,7 +4659,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "US Fripe",
@@ -4490,7 +4702,9 @@
    "score": 100,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C"
   },
   {
    "source": "TAGZ",
@@ -4531,7 +4745,9 @@
    "score": 83,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "TAGZ",
@@ -4573,7 +4789,9 @@
    "score": 100,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "Ironbale",
@@ -4613,7 +4831,9 @@
    "score": 100,
    "first_seen": "2026-11-25T20:49+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C"
   },
   {
    "source": "Authentique Vintage",
@@ -4654,7 +4874,9 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Label Emmaüs",
@@ -4694,7 +4916,9 @@
    "score": 78,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "Label Emmaüs : Très bon état"
   },
   {
    "source": "Label Emmaüs",
@@ -4734,7 +4958,9 @@
    "score": 71,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "Label Emmaüs : Bon état"
   },
   {
    "source": "Label Emmaüs",
@@ -4774,7 +5000,9 @@
    "score": 70,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "Label Emmaüs : Très bon état"
   },
   {
    "source": "Label Emmaüs",
@@ -4814,7 +5042,9 @@
    "score": 70,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "Label Emmaüs : Très bon état"
   },
   {
    "source": "Label Emmaüs",
@@ -4854,7 +5084,9 @@
    "score": 70,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "Label Emmaüs : Bon état"
   },
   {
    "source": "Label Emmaüs",
@@ -4894,7 +5126,9 @@
    "score": 68,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "Label Emmaüs : Très bon état"
   },
   {
    "source": "Label Emmaüs",
@@ -4934,7 +5168,9 @@
    "score": 68,
    "first_seen": "2026-11-27T08:17+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "Label Emmaüs : Très bon état"
   },
   {
    "source": "Label Emmaüs",
@@ -4974,7 +5210,9 @@
    "score": 68,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "Label Emmaüs : Bon état"
   },
   {
    "source": "United Vintage",
@@ -5015,7 +5253,9 @@
    "score": 52,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "United Vintage",
@@ -5055,7 +5295,9 @@
    "score": 70,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "French Pick",
@@ -5096,7 +5338,9 @@
    "score": 72,
    "first_seen": "2026-12-04T08:17+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "mix",
+   "clothing_grade_note": "description : grade A et B"
   },
   {
    "source": "United Vintage",
@@ -5136,7 +5380,9 @@
    "score": 65,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "United Vintage",
@@ -5178,7 +5424,9 @@
    "score": 51,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "US Fripe",
@@ -5225,7 +5473,9 @@
    "score": 88,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "United Vintage",
@@ -5266,7 +5516,9 @@
    "score": 64,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "DHEM",
@@ -5306,7 +5558,9 @@
    "score": 91,
    "first_seen": "2026-12-02T08:13+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "état annoncé : Très bon état"
   },
   {
    "source": "Place Wholesale",
@@ -5347,7 +5601,9 @@
    "score": 97,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "TAGZ",
@@ -5387,7 +5643,9 @@
    "score": 73,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "French Pick",
@@ -5427,7 +5685,9 @@
    "score": 83,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Place Wholesale",
@@ -5467,7 +5727,9 @@
    "score": 93,
    "first_seen": "2026-12-08T08:19+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "Place Wholesale",
@@ -5507,7 +5769,9 @@
    "score": 82,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "Label Emmaüs",
@@ -5547,7 +5811,9 @@
    "score": 79,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "Label Emmaüs : Très bon état"
   },
   {
    "source": "French Pick",
@@ -5587,7 +5853,9 @@
    "score": 76,
    "first_seen": "2026-12-02T08:13+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Vintage Box Market",
@@ -5628,7 +5896,9 @@
    "score": 73,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "TAGZ",
@@ -5670,7 +5940,9 @@
    "score": 78,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "Place Wholesale",
@@ -5710,7 +5982,9 @@
    "score": 84,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "French Pick",
@@ -5750,7 +6024,9 @@
    "score": 69,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "mix",
+   "clothing_grade_note": "description : grade A et B"
   },
   {
    "source": "TAGZ",
@@ -5790,7 +6066,9 @@
    "score": 68,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "O'FRIP",
@@ -5830,7 +6108,9 @@
    "score": 67,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "French Pick",
@@ -5870,7 +6150,9 @@
    "score": 76,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "mix",
+   "clothing_grade_note": "description : grade A et B"
   },
   {
    "source": "Vintage Box Market",
@@ -5910,7 +6192,9 @@
    "score": 88,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C"
   },
   {
    "source": "United Vintage",
@@ -5951,7 +6235,9 @@
    "score": 73,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "Skull Wholesale",
@@ -5992,7 +6278,9 @@
    "score": 82,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Place Wholesale",
@@ -6032,7 +6320,9 @@
    "score": 72,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -6073,7 +6363,9 @@
    "score": 97,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Vintage Box Market",
@@ -6113,7 +6405,9 @@
    "score": 88,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C"
   },
   {
    "source": "Ironbale",
@@ -6154,7 +6448,9 @@
    "score": 98,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C"
   },
   {
    "source": "Authentique Vintage",
@@ -6195,7 +6491,9 @@
    "score": 100,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 75 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -6235,7 +6533,9 @@
    "score": 54,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 70 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -6275,7 +6575,9 @@
    "score": 97,
    "first_seen": "2026-12-03T08:19+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C"
   },
   {
    "source": "Authentique Vintage",
@@ -6315,7 +6617,9 @@
    "score": 79,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Bee Wholesale",
@@ -6357,7 +6661,9 @@
    "score": 70,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "United Vintage",
@@ -6398,7 +6704,9 @@
    "score": 29,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "Skull Wholesale",
@@ -6439,7 +6747,9 @@
    "score": 33,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "United Vintage",
@@ -6480,7 +6790,9 @@
    "score": 23,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "Authentique Vintage",
@@ -6521,7 +6833,9 @@
    "score": 27,
    "first_seen": "2026-11-26T08:03+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "mix",
+   "clothing_grade_note": "description : 50 % grade A seulement"
   },
   {
    "source": "French Pick",
@@ -6561,7 +6875,9 @@
    "score": 23,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Vinqa",
@@ -6601,7 +6917,9 @@
    "score": 17,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Skull Wholesale",
@@ -6641,7 +6959,9 @@
    "score": 23,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Ironbale",
@@ -6681,7 +7001,9 @@
    "score": 16,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "Skull Wholesale",
@@ -6721,7 +7043,9 @@
    "score": 20,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Bee Wholesale",
@@ -6761,7 +7085,9 @@
    "score": 12,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Place Wholesale",
@@ -6801,7 +7127,9 @@
    "score": 12,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "Vinqa",
@@ -6841,7 +7169,9 @@
    "score": 12,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Bee Wholesale",
@@ -6882,7 +7212,9 @@
    "score": 38,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Authentique Vintage",
@@ -6922,7 +7254,9 @@
    "score": 19,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Bee Wholesale",
@@ -6962,7 +7296,9 @@
    "score": 10,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Skull Wholesale",
@@ -7002,7 +7338,9 @@
    "score": 7,
    "first_seen": "2026-12-06T08:19+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Skull Wholesale",
@@ -7042,7 +7380,9 @@
    "score": 7,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Place Wholesale",
@@ -7082,7 +7422,9 @@
    "score": 11,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "Place Wholesale",
@@ -7122,7 +7464,9 @@
    "score": 14,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "Bee Wholesale",
@@ -7162,7 +7506,9 @@
    "score": 13,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Place Wholesale",
@@ -7202,7 +7548,9 @@
    "score": 13,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "Vinqa",
@@ -7242,7 +7590,9 @@
    "score": 9,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "United Vintage",
@@ -7282,7 +7632,9 @@
    "score": 5,
    "first_seen": "2026-12-05T08:22+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "Ironbale",
@@ -7322,7 +7674,9 @@
    "score": 20,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C"
   },
   {
    "source": "Bee Wholesale",
@@ -7363,7 +7717,9 @@
    "score": 30,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Ironbale",
@@ -7403,7 +7759,9 @@
    "score": 9,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé"
   },
   {
    "source": "Bee Wholesale",
@@ -7443,7 +7801,9 @@
    "score": 12,
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": true,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A"
   },
   {
    "source": "Place Wholesale",
@@ -7483,7 +7843,9 @@
    "score": 12,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A"
   },
   {
    "source": "Vinqa",
@@ -7523,7 +7885,9 @@
    "score": 10,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A"
   },
   {
    "source": "Skull Wholesale",
@@ -7563,7 +7927,9 @@
    "score": 17,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C"
   }
  ],
  "manual_searches": [
