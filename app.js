@@ -4,6 +4,7 @@ const STOCK_KEY = "sourcing-stock-v1";
 const SEEN_KEY = "sourcing-alert-seen-v1";
 const WEEKEND_NOTIF_KEY = "sourcing-weekend-notif";
 const ANNONCE_KEY = "sourcing-annonce-v1";
+const GRADE_A_KEY = "sourcing-grade-a-only-v1";
 const SEEN_CACHE_PATH = "./__seen_alerts__";
 const euro = n => new Intl.NumberFormat("fr-FR", { style: "currency", currency: "EUR" }).format(Number(n) || 0);
 const eur0 = n => euro(n).replace(/\s/g, "\u00a0");
@@ -23,6 +24,31 @@ let DATA = null;
 let photoFile = null;
 let stockFilter = "all";
 let flagMode = "net"; // net | third | all
+// Filtre « Grade A uniquement » : activé par défaut, mémorisé sur le téléphone.
+let gradeAOnly = (() => { try { return localStorage.getItem(GRADE_A_KEY) !== "0"; } catch { return true; } })();
+function saveGradeAOnly() { try { localStorage.setItem(GRADE_A_KEY, gradeAOnly ? "1" : "0"); } catch {} }
+function clothingGrade(o) { return o.clothing_grade || "unknown"; }
+function isGradeA(o) { return clothingGrade(o) === "A"; }
+function passesGradeA(o) { return !gradeAOnly || isGradeA(o); }
+const GRADE_LABEL = { A: "Grade A", B: "Grade B/C", mix: "Grade A/B mixte", unknown: "Grade non précisé" };
+function gradeBadge(o) {
+  const g = clothingGrade(o);
+  const cls = { A: "gradeA", B: "gradeB", mix: "gradeMix" }[g] || "gradeUnk";
+  return '<span class="bdg ' + cls + '" title="' + esc(o.clothing_grade_note || "") + '">' + GRADE_LABEL[g] + '</span>';
+}
+function syncGradeToggle() {
+  const b = $("#fGradeA");
+  if (!b) return;
+  b.classList.toggle("on", gradeAOnly);
+  b.setAttribute("aria-checked", gradeAOnly ? "true" : "false");
+}
+function setGradeAOnly(on) {
+  gradeAOnly = !!on;
+  saveGradeAOnly();
+  syncGradeToggle();
+  renderOffers();
+  renderDash();
+}
 let deferredPrompt = null;
 
 function cfg() {
@@ -228,6 +254,7 @@ function filteredOffers() {
   if (brand) list = list.filter(o => o.brands.includes(brand));
   if (gender === "femme") list = list.filter(o => o.gender === "femme" || o.gender === "mixte");
   if (gender === "homme") list = list.filter(o => o.gender === "homme" || o.gender === "mixte");
+  list = list.filter(passesGradeA);
   list = list.filter(passesQuality);
   if (flagMode === "season") list = list.filter(o => o.season === "in");
   if (flagMode === "net") list = list.filter(o => o.margin.net > 0);
@@ -295,7 +322,8 @@ function offerCardHtml(o, i) {
     '<span class="bdg ' + st.cls + '">' + st.label + '</span>',
     o.is_new ? '<span class="bdg new">Nouveau</span>' : "",
     o.total_price <= budget ? '<span class="bdg budget">≤ ' + eur0(budget).replace(/,00/, "") + '</span>' : "",
-    '<span class="bdg gen">' + genderLabel(o.gender) + '</span>'
+    '<span class="bdg gen">' + genderLabel(o.gender) + '</span>',
+    gradeBadge(o)
   ].join("");
   return '<article class="offer st-' + st.cls + '" data-i="' + i + '" style="--d:' + Math.min(i, 10) + '" role="button" tabindex="0" aria-expanded="false">' +
     '<div class="o-top">' + offerPhotoHtml(o) +
@@ -327,7 +355,11 @@ function paintOffers() {
     + (list.length ? " · " + nf + " femme / " + nh + " homme / " + nm + " mixte" : "")
     + (nNew ? " · " + nNew + " nouvelle" + (nNew > 1 ? "s" : "") : "");
   if (!list.length) {
-    $("#offers").innerHTML = '<div class="card"><p class="note" style="margin:0">Aucune offre avec ces filtres. Avec 100 €, élargis à « Tous les prix » pour voir les lots, ou garde le cap friperie (onglet Plus, puis Plan 100 €).</p></div>';
+    if (gradeAOnly) {
+      $("#offers").innerHTML = '<div class="card"><p class="note" style="margin:0 0 12px">Aucune offre grade A avec ces filtres pour l\'instant 😕 Élargis le budget ou regarde tous les grades.</p><button type="button" class="btn" data-grade-all>Voir tous les grades</button></div>';
+    } else {
+      $("#offers").innerHTML = '<div class="card"><p class="note" style="margin:0">Aucune offre avec ces filtres. Avec 100 €, élargis à « Tous les prix » pour voir les lots, ou garde le cap friperie (onglet Plus, puis Plan 100 €).</p></div>';
+    }
     return;
   }
   const shown = list.slice(0, offersShown);
@@ -366,7 +398,8 @@ function offerDetailHtml(o, { estShip = false } = {}) {
       '<span>Marge nette du lot</span><b class="' + (o.net_total > 0 ? "pos" : "neg") + '">' + eur0(o.net_total) + '</b>' +
       '<span>Coefficient revente/achat</span><b>×' + coeff.toFixed(2) + '</b>' +
       '<span>Règle du 1/3</span><b>' + (m.rule_one_third_ok ? "oui" : "non") + ' (' + Math.round(m.cost_ratio * 100) + ' %)</b>' +
-      '<span>Niveau</span><b>' + (o.quality_level || "—") + '</b>' +
+      '<span>Niveau (marge)</span><b>' + (o.quality_level || "—") + '</b>' +
+      '<span>Grade du vêtement</span><b>' + GRADE_LABEL[clothingGrade(o)] + (o.clothing_grade_note ? ' <span class="muted">· ' + esc(o.clothing_grade_note) + '</span>' : "") + '</b>' +
       '<span>Saison</span><b>' + (o.season === "in" ? "de saison" : o.season === "off" ? "hors saison" : "toute année") + '</b>' +
       '<span>Score</span><b>' + o.score + ' / 100</b>' +
     '</div>' +
@@ -413,28 +446,29 @@ function renderDash() {
   $("#dProfit").className = soldMonth.length ? (profit >= 0 ? "pos" : "neg") : "";
 
   const offs = DATA.offers || [];
-  const newOnes = offs.filter(o => o.is_new && passesQuality(o) && o.season !== "off");
+  const newOnes = offs.filter(o => o.is_new && passesQuality(o) && o.season !== "off" && passesGradeA(o));
   $("#dNew").textContent = String(newOnes.length);
-  $("#dNewSub").textContent = newOnes.length ? "touche pour les voir" : "rien de nouveau aujourd'hui";
+  $("#dNewSub").textContent = (newOnes.length ? "touche pour les voir" : "rien de nouveau aujourd'hui") + (gradeAOnly ? " · grade A" : "");
   const d = new Date(DATA.generated_at);
   $("#dDate").textContent = Number.isNaN(d.getTime()) ? "—" : new Intl.DateTimeFormat("fr-FR", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: TZ }).format(d);
 
-  const inB = offs.filter(o => passesQuality(o) && o.season !== "off" && o.total_price <= budget).sort(defaultSort);
+  const inB = offs.filter(o => passesQuality(o) && o.season !== "off" && o.total_price <= budget && passesGradeA(o)).sort(defaultSort);
   const box = $("#bestCard");
-  const total = offs.filter(o => o.total_price <= budget).length;
-  $("#hSub").textContent = offs.length.toLocaleString("fr-FR") + " offres suivies · " + total.toLocaleString("fr-FR") + " dans ton budget de " + bTxt;
+  const total = offs.filter(o => o.total_price <= budget && passesGradeA(o)).length;
+  $("#hSub").textContent = offs.length.toLocaleString("fr-FR") + " offres suivies · " + total.toLocaleString("fr-FR") + (gradeAOnly ? " grade A" : "") + " dans ton budget de " + bTxt;
   if (!inB.length) {
     box.className = "best empty";
-    box.innerHTML = '<div class="kick">🏆 Meilleure offre du jour</div><div class="bt">Aucune offre rentable à ' + bTxt + ' ou moins aujourd\'hui.</div><button type="button" class="btn" data-go="offres">Voir toutes les offres</button>';
+    box.innerHTML = '<div class="kick">🏆 Meilleure offre' + (gradeAOnly ? " grade A" : "") + ' du jour</div><div class="bt">Aucune offre' + (gradeAOnly ? " grade A" : "") + ' rentable à ' + bTxt + ' ou moins aujourd\'hui.</div>'
+      + (gradeAOnly ? '<button type="button" class="btn" data-grade-all data-go="offres">Voir tous les grades</button>' : '<button type="button" class="btn" data-go="offres">Voir toutes les offres</button>');
     return;
   }
   const o = inB[0];
   const st = offerStatus(o);
   box.className = "best";
-  box.innerHTML = '<div class="kick">🏆 Meilleure offre à ' + bTxt + ' ou moins</div>' +
+  box.innerHTML = '<div class="kick">🏆 Meilleure offre' + (gradeAOnly ? " grade A" : "") + ' à ' + bTxt + ' ou moins</div>' +
     '<div class="bt">' + esc(o.title) + '</div>' +
     '<div class="bn"><b>' + eur0(o.margin.net) + '</b><span>net / pièce</span></div>' +
-    '<div class="chips2"><span>' + eur0(o.total_price) + ' tout compris</span><span>×' + coeffOf(o).toFixed(1).replace(".", ",") + '</span><span>' + esc(o.source) + '</span><span>' + st.label + '</span>' + (o.is_new ? '<span>Nouveau</span>' : "") + '</div>' +
+    '<div class="chips2"><span>' + eur0(o.total_price) + ' tout compris</span><span>×' + coeffOf(o).toFixed(1).replace(".", ",") + '</span><span>' + esc(o.source) + '</span><span>' + st.label + '</span>' + (isGradeA(o) ? '<span class="gradeA">⭐ Grade A</span>' : "") + (o.is_new ? '<span>Nouveau</span>' : "") + '</div>' +
     '<button type="button" class="btn" id="bestOpen">Voir le détail</button>';
   $("#bestOpen").onclick = () => openOffer(o);
 }
@@ -1130,6 +1164,7 @@ async function boot() {
   renderDash();
   renderBrands();
   populateFilters();
+  syncGradeToggle();
   renderOffers();
   renderManuals();
   renderPlan();
@@ -1160,6 +1195,12 @@ async function boot() {
 }
 
 document.addEventListener("click", e => {
+  if (e.target.closest("[data-grade-all]")) {
+    const go = e.target.closest("[data-go]");
+    setGradeAOnly(false);
+    if (go) showTab(go.dataset.go);
+    return;
+  }
   const g = e.target.closest("[data-go]");
   if (g) { showTab(g.dataset.go); return; }
   if (e.target.closest("#moreOffers")) { offersShown += OFFERS_PAGE; paintOffers(); return; }
@@ -1183,6 +1224,7 @@ addEventListener("hashchange", () => {
 ["fBudget", "fSource", "fBrand", "fGender", "fSort"].forEach(id => {
   document.addEventListener("change", e => { if (e.target.id === id) renderOffers(); });
 });
+$("#fGradeA")?.addEventListener("click", () => setGradeAOnly(!gradeAOnly));
 $("#fFlags").addEventListener("click", e => {
   const b = e.target.closest("button");
   if (!b) return;
