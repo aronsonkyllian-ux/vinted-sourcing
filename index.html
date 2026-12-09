@@ -50,6 +50,7 @@
       <h2>Salut les Aronson <span aria-hidden="true">👋</span></h2>
       <p id="hSub">Voici ton tableau de bord.</p>
     </div>
+    <div id="followBanner" class="follow-banner" hidden></div>
     <div id="bestCard" class="best"></div>
     <div class="stats" id="dash">
       <div class="stat s-violet"><span class="ico" aria-hidden="true">📦</span><label>Pièces en stock</label><b id="dStock">0</b><small id="dStockSub">en stock ou en ligne</small></div>
@@ -90,6 +91,8 @@
         <button type="button" data-flag="net" class="on">Toutes (rentables)</button>
         <button type="button" data-flag="top">Top (1/3)</button>
         <button type="button" data-flag="all">Tout voir</button>
+        <button type="button" data-flag="drops">📉 Baisses</button>
+        <button type="button" data-flag="follow">⭐ Suivis <span id="followCount"></span></button>
       </div>
       <div class="grade-row">
         <button type="button" class="grade-toggle on" id="fGradeA" role="switch" aria-checked="true">

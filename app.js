@@ -115,6 +115,164 @@ function resaleFor(brandName, type, cond) {
   return { resale: round2(base), basis, brand: b };
 }
 
+
+/* ---------- suivi des lots (⭐ Suivre) : liste gardée sur le téléphone ---------- */
+const FOLLOW_KEY = "sourcing-follow-v1";
+function loadFollow() {
+  try {
+    const d = JSON.parse(localStorage.getItem(FOLLOW_KEY) || "null");
+    if (d && d.items) { d.seen = d.seen || {}; return d; }
+  } catch {}
+  return { items: {}, seen: {} };
+}
+function saveFollow(f) { try { localStorage.setItem(FOLLOW_KEY, JSON.stringify(f)); } catch {} }
+function offerByKey(key) { return ((DATA && DATA.offers) || []).find(o => o.track_key === key); }
+function isFollowed(o) { return !!(o && o.track_key && loadFollow().items[o.track_key]); }
+function dayFr(iso) {
+  const d = new Date(String(iso || "").slice(0, 10) + "T12:00:00");
+  return Number.isNaN(d.getTime()) ? "" : new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short", timeZone: TZ }).format(d);
+}
+function followBtnHtml(o, cls) {
+  const on = isFollowed(o);
+  return '<button type="button" class="' + cls + (on ? " on" : "") + '" data-follow="' + esc(o.track_key) + '" aria-pressed="' + (on ? "true" : "false") + '">' + (on ? "★ Suivi" : "⭐ Suivre") + '</button>';
+}
+function syncFollowButtons() {
+  const f = loadFollow();
+  $$("[data-follow]").forEach(b => {
+    const on = !!f.items[b.dataset.follow];
+    b.classList.toggle("on", on);
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+    b.textContent = on ? "★ Suivi" : "⭐ Suivre";
+  });
+}
+function toggleFollow(key) {
+  const f = loadFollow();
+  if (f.items[key]) {
+    delete f.items[key];
+    delete f.seen[key];
+    saveFollow(f);
+    toast("Lot retiré des suivis");
+  } else {
+    const o = offerByKey(key);
+    if (!o) return;
+    f.items[key] = { t: o.title, u: o.url, s: o.source, p: o.price, tp: o.total_price, d: todayISO() };
+    saveFollow(f);
+    toast("⭐ Lot suivi : je te préviens si le prix baisse");
+  }
+  renderFollowUI();
+}
+/* Lots suivis dont le prix a baissé (depuis l'historique ou depuis le suivi) ou qui sont revenus en stock. */
+function followChanges() {
+  const f = loadFollow();
+  const out = [];
+  for (const key of Object.keys(f.items)) {
+    const it = f.items[key];
+    const o = offerByKey(key);
+    if (!o) continue;
+    const kinds = [];
+    let from = null;
+    if (o.price_drop) { kinds.push("drop"); from = o.price_drop.from; }
+    if (o.back_in_stock) kinds.push("back");
+    if (!kinds.includes("drop") && Number.isFinite(it.p) && Number(o.price) < it.p - 0.005) { kinds.push("drop"); from = it.p; }
+    if (!kinds.length) continue;
+    const sig = key + ":" + o.price + ":" + kinds.join("+");
+    out.push({ key, o, it, kinds, from, sig, seen: f.seen[key] === sig });
+  }
+  return out;
+}
+function changeText(c) {
+  const parts = [];
+  if (c.kinds.includes("drop") && c.from) {
+    const pct = Math.round(100 * (c.from - c.o.price) / c.from);
+    parts.push("📉 " + eur0(c.from) + " → " + eur0(c.o.price) + (pct > 0 ? " (−" + pct + " %)" : ""));
+  }
+  if (c.kinds.includes("back")) parts.push("🔔 de retour en stock");
+  return parts.join(" · ");
+}
+function updateFollowCount() {
+  const n = Object.keys(loadFollow().items).length;
+  const el = $("#followCount");
+  if (el) el.textContent = n ? "(" + n + ")" : "";
+}
+function renderFollowBanner() {
+  const box = $("#followBanner");
+  if (!box || !DATA) return;
+  const f = loadFollow();
+  const n = Object.keys(f.items).length;
+  if (!n) { box.hidden = true; box.innerHTML = ""; return; }
+  const ch = followChanges().filter(c => !c.seen);
+  box.hidden = false;
+  if (!ch.length) {
+    box.className = "follow-banner calm";
+    box.innerHTML = '<div class="fb-h"><span class="fb-ico" aria-hidden="true">⭐</span><b>' + n + " lot" + (n > 1 ? "s" : "") + " suivi" + (n > 1 ? "s" : "") + '</b></div>' +
+      '<p>Pas de baisse de prix ni de retour en stock pour l\'instant.</p>' +
+      '<button type="button" class="btn ghost" data-follow-view>Voir mes suivis</button>';
+    return;
+  }
+  box.className = "follow-banner alert";
+  box.innerHTML = '<div class="fb-h"><span class="fb-ico" aria-hidden="true">🔔</span><b>' + (ch.length > 1 ? ch.length + " lots suivis ont bougé" : "Un lot suivi a bougé") + '</b></div>' +
+    '<ul class="fb-list">' + ch.slice(0, 3).map(c =>
+      '<li><div class="fb-t">' + esc(c.o.title) + '</div><div class="fb-s">' + esc(changeText(c)) + ' · ' + esc(c.o.source) + '</div>' +
+      '<div class="fb-b"><button type="button" class="btn" data-open-offer="' + esc(c.key) + '">Voir</button>' +
+      '<button type="button" class="btn ghost" data-follow-seen="' + esc(c.key) + '">OK, vu</button></div></li>').join("") + '</ul>' +
+    (ch.length > 3 ? '<p class="fb-more">+ ' + (ch.length - 3) + ' autre' + (ch.length - 3 > 1 ? "s" : "") + ' dans tes suivis.</p>' : "") +
+    '<button type="button" class="btn ghost fb-all" data-follow-view>Voir mes suivis</button>';
+}
+function markFollowSeen(key) {
+  const f = loadFollow();
+  const c = followChanges().find(x => x.key === key);
+  if (c) { f.seen[key] = c.sig; saveFollow(f); }
+  renderFollowBanner();
+}
+function showFollowView() {
+  flagMode = "follow";
+  $$("#fFlags button").forEach(x => x.classList.toggle("on", x.dataset.flag === "follow"));
+  renderOffers();
+  showTab("offres");
+}
+function renderFollowUI() {
+  syncFollowButtons();
+  updateFollowCount();
+  renderFollowBanner();
+  if (flagMode === "follow") renderOffers();
+}
+function flagBadges(o) {
+  let sinceFollow = "";
+  if (!o.price_drop && o.track_key) {
+    const it = loadFollow().items[o.track_key];
+    if (it && Number.isFinite(it.p) && Number(o.price) < it.p - 0.005) {
+      sinceFollow = '<span class="bdg drop" title="' + esc(eur0(it.p) + " → " + eur0(o.price) + " depuis que tu suis ce lot") + '">📉 Prix en baisse −' + Math.round(100 * (it.p - o.price) / it.p) + ' %</span>';
+    }
+  }
+  return sinceFollow + (o.price_drop ? '<span class="bdg drop" title="' + esc(eur0(o.price_drop.from) + " → " + eur0(o.price_drop.to) + " le " + dayFr(o.price_drop.date)) + '">📉 Prix en baisse −' + o.price_drop.pct + ' %</span>' : "") +
+    (o.back_in_stock ? '<span class="bdg back" title="Épuisé puis de nouveau disponible le ' + esc(dayFr(o.back_in_stock.date)) + '">🔔 De retour</span>' : "");
+}
+function ghostCardHtml(key, it) {
+  return '<article class="offer ghost st-mid"><div class="o-top"><div class="o-main"><div class="o-title">' + esc(it.t || "Lot suivi") + '</div>' +
+    '<div class="o-src">' + esc(it.s || "") + ' · suivi depuis le ' + esc(dayFr(it.d)) + (Number.isFinite(it.p) ? ' · ' + eur0(it.p) : "") + '</div>' +
+    '<div class="o-badges"><span class="bdg gen">Plus dans la liste (épuisé ou hors critères)</span></div></div></div>' +
+    '<div class="o-foot">' + (it.u ? '<a class="o-link" href="' + esc(it.u) + '" target="_blank" rel="noopener">Voir la page</a>' : "") +
+    '<button type="button" class="follow-btn on" data-unfollow="' + esc(key) + '">Retirer</button></div></article>';
+}
+function paintFollowed(list) {
+  const f = loadFollow();
+  const ghosts = Object.keys(f.items).filter(k => !offerByKey(k));
+  $("#offCount").textContent = list.length + " lot" + (list.length > 1 ? "s" : "") + " suivi" + (list.length > 1 ? "s" : "") + (ghosts.length ? " · " + ghosts.length + " plus dans la liste" : "");
+  let html = list.map((o, i) => offerCardHtml(o, i)).join("") + ghosts.map(k => ghostCardHtml(k, f.items[k])).join("");
+  if (!html) html = '<div class="card"><p class="note" style="margin:0">Aucun lot suivi pour l\'instant. Touche « ⭐ Suivre » sur une offre : tu verras ici, et sur l\'accueil, quand son prix baisse ou quand elle revient en stock.</p></div>';
+  $("#offers").innerHTML = html;
+}
+function isShipEstimated(o) {
+  if (!(Number(o.shipping) > 0)) return false;
+  return o.shipping_verified === false || (o.shipping_verified === undefined && /ESTIMATION/i.test(o.shipping_note || ""));
+}
+function shipRowHtml(o) {
+  const amount = o.import_taxes ? eur0(o.shipping) + " + taxes/douane " + eur0(o.import_taxes) : eur0(o.shipping);
+  const tag = o.shipping_verified === true ? '<span class="ship-ok">✔ tarif publié</span> ' : (o.shipping_verified === false ? '<span class="ship-est">≈ estimé</span> ' : "");
+  const src = /^https:\/\//.test(o.shipping_source || "") ? ' · <a href="' + esc(o.shipping_source) + '" target="_blank" rel="noopener">source</a>' : (o.shipping_source ? " · " + esc(o.shipping_source) : "");
+  return tag + amount + (o.shipping_note ? " · " + esc(o.shipping_note) : "") + src;
+}
+
 /* ---------- tabs ---------- */
 const NAV_OF = { marques: "plus", plan: "plus", calcul: "plus", photo: "plus" };
 function showTab(id) {
@@ -249,6 +407,14 @@ function filteredOffers() {
   const gender = $("#fGender") ? $("#fGender").value : "";
   const sort = $("#fSort").value;
   let list = (DATA.offers || []).slice();
+  if (flagMode === "follow") {
+    // Vue « Suivis » : tous les lots suivis encore listés, sans filtre de grade ni de budget.
+    const f = loadFollow();
+    const l = list.filter(o => f.items[o.track_key]);
+    const rank = o => (o.price_drop || o.back_in_stock ? 0 : 1);
+    l.sort((a, b) => rank(a) - rank(b) || defaultSort(a, b));
+    return l;
+  }
   if (budget) list = list.filter(o => o.total_price <= budget);
   if (src) list = list.filter(o => o.source === src);
   if (brand) list = list.filter(o => o.brands.includes(brand));
@@ -256,6 +422,7 @@ function filteredOffers() {
   if (gender === "homme") list = list.filter(o => o.gender === "homme" || o.gender === "mixte");
   list = list.filter(passesGradeA);
   list = list.filter(passesQuality);
+  if (flagMode === "drops") list = list.filter(o => o.price_drop || o.back_in_stock);
   if (flagMode === "season") list = list.filter(o => o.season === "in");
   if (flagMode === "net") list = list.filter(o => o.margin.net > 0);
   if (flagMode === "top" || flagMode === "third") list = list.filter(o => o.quality_level === "top" || o.margin.rule_one_third_ok);
@@ -303,8 +470,9 @@ function offerImageUrl(o) {
 function offerPhotoHtml(o) {
   const img = offerImageUrl(o);
   const ph = "ph" + (hashStr((o.brands && o.brands[0]) || o.source) % 6);
-  if (img) return '<div class="o-photo ' + ph + '"><img src="' + esc(img) + '" alt="" loading="lazy" referrerpolicy="no-referrer"></div>';
-  return '<div class="o-photo ' + ph + '"><div><span class="em" aria-hidden="true">' + offerEmoji(o) + '</span><span class="in">' + esc(brandInitials(o)) + '</span></div></div>';
+  const fb = '<div class="ph-fb"><span class="em" aria-hidden="true">' + offerEmoji(o) + '</span><span class="in">' + esc(brandInitials(o)) + '</span></div>';
+  return '<div class="o-photo ' + ph + (img ? " has-img" : "") + '">' + fb +
+    (img ? '<img src="' + esc(img) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' : "") + '</div>';
 }
 function genderLabel(g) { return g === "femme" ? "Femme" : g === "homme" ? "Homme" : "Mixte"; }
 
@@ -317,13 +485,14 @@ function offerCardHtml(o, i) {
   const st = offerStatus(o);
   const budget = DATA.budget || 100;
   const coeff = coeffOf(o);
-  const estShip = /ESTIMATION/i.test(o.shipping_note || "") && o.shipping;
+  const estShip = isShipEstimated(o);
   const badges = [
     '<span class="bdg ' + st.cls + '">' + st.label + '</span>',
     o.is_new ? '<span class="bdg new">Nouveau</span>' : "",
     o.total_price <= budget ? '<span class="bdg budget">≤ ' + eur0(budget).replace(/,00/, "") + '</span>' : "",
     '<span class="bdg gen">' + genderLabel(o.gender) + '</span>',
-    gradeBadge(o)
+    gradeBadge(o),
+    flagBadges(o)
   ].join("");
   return '<article class="offer st-' + st.cls + '" data-i="' + i + '" style="--d:' + Math.min(i, 10) + '" role="button" tabindex="0" aria-expanded="false">' +
     '<div class="o-top">' + offerPhotoHtml(o) +
@@ -334,7 +503,7 @@ function offerCardHtml(o, i) {
       '<div class="n1"><label>Tout compris</label><b>' + eur0(o.total_price) + '</b></div>' +
       '<div class="n2"><label>Net / pièce</label><b>' + eur0(m.net) + '</b></div>' +
       '<div class="n3"><label>Coeff.</label><b>×' + coeff.toFixed(1).replace(".", ",") + '</b></div></div>' +
-    '<div class="o-toggle">Détails du calcul <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>' +
+    '<div class="o-foot"><div class="o-toggle">Détails du calcul <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>' + (o.track_key ? followBtnHtml(o, "follow-btn") : "") + '</div>' +
     '<div class="o-det" hidden>' + offerDetailHtml(o, { estShip }) + '</div>' +
   '</article>';
 }
@@ -347,6 +516,7 @@ function renderOffers() {
 
 function paintOffers() {
   const list = offersList;
+  if (flagMode === "follow") { paintFollowed(list); return; }
   const nf = list.filter(o => o.gender === "femme").length;
   const nh = list.filter(o => o.gender === "homme").length;
   const nm = list.filter(o => o.gender === "mixte").length;
@@ -385,7 +555,9 @@ function offerDetailHtml(o, { estShip = false } = {}) {
   return '<div class="o-tags">' + tags + '</div>' +
     '<div class="kv">' +
       '<span>Prix + port' + (o.import_taxes ? " + taxes" : "") + '</span><b>' + eur0(o.total_price) + '</b>' +
-      '<span>dont port</span><b>' + (o.import_taxes ? eur0(o.shipping) + " + taxes/douane " + eur0(o.import_taxes) : eur0(o.shipping)) + (o.shipping_note ? " · " + esc(o.shipping_note) : "") + '</b>' +
+      '<span>dont port</span><b>' + shipRowHtml(o) + '</b>' +
+      (o.price_drop ? '<span>Prix en baisse</span><b class="pos">' + eur0(o.price_drop.from) + ' → ' + eur0(o.price_drop.to) + ' (−' + o.price_drop.pct + ' %) · ' + esc(dayFr(o.price_drop.date)) + '</b>' : "") +
+      (o.back_in_stock ? '<span>Disponibilité</span><b class="pos">de retour en stock le ' + esc(dayFr(o.back_in_stock.date)) + '</b>' : "") +
       '<span>Pièces</span><b>' + o.pieces + (o.pieces_estimated ? " (estimé)" : "") + '</b>' +
       '<span>Marques</span><b>' + esc((o.brands || []).join(", ") || "—") + '</b>' +
       '<span>Coût / pièce</span><b>' + eur0(m.cost_per_piece) + '</b>' +
@@ -404,12 +576,12 @@ function offerDetailHtml(o, { estShip = false } = {}) {
       '<span>Score</span><b>' + o.score + ' / 100</b>' +
     '</div>' +
     (o.margin_caution ? '<p class="note" style="margin-top:10px">' + esc(o.margin_caution) + '</p>' : "") +
-    '<div class="row-btns full"><a class="btn" href="' + esc(o.url) + '" target="_blank" rel="noopener">Voir l\'offre</a></div>' +
+    '<div class="row-btns full"><a class="btn" href="' + esc(o.url) + '" target="_blank" rel="noopener">Voir l\'offre</a>' + (o.track_key ? followBtnHtml(o, "btn ghost") : "") + '</div>' +
     '<p class="note" style="margin-top:10px">Vérifie le port et l\'état sur le site avant d\'acheter. Les mentions « estimation » ne sont pas un tarif officiel.</p>';
 }
 
 function openOffer(o) {
-  const est = /ESTIMATION/i.test(o.shipping_note || "") && o.shipping;
+  const est = isShipEstimated(o);
   $("#sheetBody").innerHTML = "<h3>" + esc(o.title) + "</h3><p class=\"muted\">" + esc(o.source) + "</p><div style=\"margin-top:12px\">" + offerDetailHtml(o, { estShip: !!est }) + "</div>";
   $("#sheet").hidden = false;
 }
@@ -427,6 +599,7 @@ function toggleOfferCard(card) {
 function monthKey(iso) { return String(iso || "").slice(0, 7); }
 function renderDash() {
   if (!DATA) return;
+  renderFollowBanner();
   const budget = DATA.budget || 100;
   const bTxt = eur0(budget).replace(/,00/, "");
   const items = loadStock().items || [];
@@ -1166,6 +1339,7 @@ async function boot() {
   populateFilters();
   syncGradeToggle();
   renderOffers();
+  updateFollowCount();
   renderManuals();
   renderPlan();
   renderCalc();
@@ -1195,6 +1369,15 @@ async function boot() {
 }
 
 document.addEventListener("click", e => {
+  const fb = e.target.closest("[data-follow]");
+  if (fb) { e.preventDefault(); e.stopPropagation(); toggleFollow(fb.dataset.follow); return; }
+  const ufb = e.target.closest("[data-unfollow]");
+  if (ufb) { e.preventDefault(); e.stopPropagation(); toggleFollow(ufb.dataset.unfollow); return; }
+  const seenB = e.target.closest("[data-follow-seen]");
+  if (seenB) { markFollowSeen(seenB.dataset.followSeen); return; }
+  const openB = e.target.closest("[data-open-offer]");
+  if (openB) { const oo = offerByKey(openB.dataset.openOffer); if (oo) openOffer(oo); return; }
+  if (e.target.closest("[data-follow-view]")) { showFollowView(); return; }
   if (e.target.closest("[data-grade-all]")) {
     const go = e.target.closest("[data-go]");
     setGradeAOnly(false);
@@ -1207,6 +1390,11 @@ document.addEventListener("click", e => {
   const card = e.target.closest("#offers .offer");
   if (card && !e.target.closest("a")) toggleOfferCard(card);
 });
+/* Photo du lot : si elle ne charge pas, on retire l'image et le dégradé avec la marque reste visible. */
+document.addEventListener("error", e => {
+  const t = e.target;
+  if (t && t.tagName === "IMG" && t.closest && t.closest(".o-photo")) t.remove();
+}, true);
 document.addEventListener("keydown", e => {
   if (e.key !== "Enter" && e.key !== " ") return;
   const card = e.target.closest && e.target.closest("#offers .offer");
