@@ -3,7 +3,7 @@
   "short_name": "Sourcing",
   "description": "Offres, marques, marges, achat éclair et suivi de stock pour l'achat-revente sur Vinted.",
   "id": "./",
-  "start_url": "./?source=pwa#offres",
+  "start_url": "./?source=pwa#accueil",
   "scope": "./",
   "display": "standalone",
   "display_override": [
@@ -11,8 +11,8 @@
     "minimal-ui"
   ],
   "orientation": "any",
-  "background_color": "#07060d",
-  "theme_color": "#07060d",
+  "background_color": "#f5f2ff",
+  "theme_color": "#7c3aed",
   "lang": "fr",
   "dir": "ltr",
   "categories": [

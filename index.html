@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#07060d">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#7c3aed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1030" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
 <meta name="robots" content="noindex">
 <meta name="description" content="Sourcing Vinted : marques qui se vendent, offres d'achat, marges, plan 100 €, suivi de stock, annonces et avis photo.">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Sourcing">
 <title>Sourcing — Vinted</title>
 <link rel="manifest" href="manifest.json">
@@ -18,35 +19,78 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<canvas id="sky" aria-hidden="true"></canvas>
-
 <header class="top">
-  <div class="brand">
-    <img class="logo" src="icons/icon-192.png" width="44" height="44" alt="">
-    <div>
-      <h1>SOURC<span>ING</span></h1>
-      <p class="sub">Vinted · achat-revente</p>
+  <div class="top-in">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="rgba(255,255,255,.22)"/><g transform="rotate(12 20 20)"><path d="M13 9h14a2 2 0 0 1 2 2v13l-9 8-9-8V11a2 2 0 0 1 2-2z" fill="#fff"/><circle cx="20" cy="14.5" r="2.2" fill="#ec4899"/><rect x="14.5" y="19" width="11" height="2.2" rx="1.1" fill="#7c3aed"/></g></svg>
+      <div>
+        <h1>Sourcing</h1>
+        <p class="sub">Vinted · achat-revente</p>
+      </div>
     </div>
+    <button type="button" class="pill alert-pill" id="alertBtn">Activer les alertes</button>
   </div>
   <div class="pills">
     <span class="pill mode" id="budgetPill">Budget 100 €</span>
     <span class="pill" id="livePill"><i class="dot"></i><b id="liveTxt">…</b></span>
-    <button type="button" class="pill alert-pill" id="alertBtn">Activer les alertes</button>
   </div>
 </header>
 
 <div id="installBar" class="install" hidden>
-  <span>Installe l'appli sur l'écran d'accueil pour l'ouvrir comme Vortex.</span>
+  <span>Installe l'appli sur l'écran d'accueil pour l'ouvrir comme une vraie appli.</span>
   <button type="button" id="installBtn">Installer</button>
   <button type="button" id="installHelp" class="ghost">Comment ?</button>
   <button type="button" id="installX" class="ghost" aria-label="Fermer">×</button>
 </div>
 
 <main>
+  <!-- ===== ACCUEIL ===== -->
+  <section class="tab active" id="t-accueil" data-tab="accueil">
+    <div class="greet">
+      <h2>Salut Kyllian <span aria-hidden="true">👋</span></h2>
+      <p id="hSub">Voici ton tableau de bord.</p>
+    </div>
+    <div id="bestCard" class="best"></div>
+    <div class="stats" id="dash">
+      <div class="stat s-violet"><span class="ico" aria-hidden="true">📦</span><label>Pièces en stock</label><b id="dStock">0</b><small id="dStockSub">en stock ou en ligne</small></div>
+      <div class="stat s-orange"><span class="ico" aria-hidden="true">💶</span><label>Argent immobilisé</label><b id="dCash">—</b><small>achats + ports non vendus</small></div>
+      <div class="stat s-teal"><span class="ico" aria-hidden="true">🛍️</span><label>Vendu ce mois-ci</label><b id="dSold">0</b><small id="dSoldSub">aucune vente</small></div>
+      <div class="stat s-pink"><span class="ico" aria-hidden="true">📈</span><label>Bénéfice du mois</label><b id="dProfit">—</b><small>net, après URSSAF</small></div>
+    </div>
+    <div class="stats two">
+      <button type="button" class="stat s-lime tapstat" data-go="offres"><span class="ico" aria-hidden="true">✨</span><label>Nouvelles offres</label><b id="dNew">0</b><small id="dNewSub">voir les offres</small></button>
+      <div class="stat s-blue"><span class="ico" aria-hidden="true">🕒</span><label>Dernière mise à jour</label><b id="dDate" class="small-b">—</b><small>heure de Paris</small></div>
+    </div>
+    <h3 class="sec">Raccourcis</h3>
+    <div class="quick">
+      <button type="button" data-go="annonce" class="q q-violet"><span aria-hidden="true">✍️</span>Créer une annonce</button>
+      <button type="button" data-go="photo" class="q q-pink"><span aria-hidden="true">📸</span>Achat éclair</button>
+      <button type="button" data-go="calcul" class="q q-orange"><span aria-hidden="true">🧮</span>Calculateur</button>
+      <button type="button" data-go="stock" class="q q-teal"><span aria-hidden="true">🧺</span>Ajouter un achat</button>
+    </div>
+  </section>
+
+  <!-- ===== PLUS ===== -->
+  <section class="tab" id="t-plus" data-tab="plus">
+    <div class="greet"><h2>Plus d'outils</h2><p>Marques, plan, calcul et achat éclair.</p></div>
+    <div class="menu">
+      <button type="button" data-go="marques" class="m m-violet"><span class="mi" aria-hidden="true">🏷️</span><b>Marques</b><small>Celles qui se vendent le mieux</small></button>
+      <button type="button" data-go="plan" class="m m-pink"><span class="mi" aria-hidden="true">🗺️</span><b>Plan 100 €</b><small>Comment démarrer</small></button>
+      <button type="button" data-go="calcul" class="m m-orange"><span class="mi" aria-hidden="true">🧮</span><b>Calcul</b><small>Marge d'une pièce ou d'un lot</small></button>
+      <button type="button" data-go="photo" class="m m-teal"><span class="mi" aria-hidden="true">📸</span><b>Achat éclair</b><small>Acheter ou passer, tout de suite</small></button>
+    </div>
+  </section>
+
   <!-- ===== OFFRES ===== -->
-  <section class="tab active" id="t-offres" data-tab="offres">
-    <div class="card">
+  <section class="tab" id="t-offres" data-tab="offres">
+    <div class="card filters-card">
       <div class="card-h"><h2>Filtres</h2><span class="muted" id="offCount"></span></div>
+      <div class="seg wide" id="fFlags">
+        <button type="button" data-flag="season">De saison</button>
+        <button type="button" data-flag="net" class="on">Toutes (rentables)</button>
+        <button type="button" data-flag="top">Top (1/3)</button>
+        <button type="button" data-flag="all">Tout voir</button>
+      </div>
       <div class="filters">
         <label class="f">Budget
           <select id="fBudget">
@@ -64,7 +108,7 @@
         </label>
         <label class="f">Genre
           <select id="fGender">
-            <option value="" selected>Tous (80 % femme)</option>
+            <option value="" selected>Tous</option>
             <option value="femme">Femme</option>
             <option value="homme">Homme</option>
           </select>
@@ -78,13 +122,7 @@
           </select>
         </label>
       </div>
-      <p class="note" id="qualityNote">Les offres listées sont encore bénéficiaires après port, emballage, 10 % d'invendus et URSSAF : coefficient revente/achat d'au moins x2 et marge nette d'au moins 3 € par pièce. Le niveau « top » suit la règle du 1/3 (idéal des revendeurs). Elles sont triées d'abord par la saison (hiver : doudounes, manteaux, pulls, polaires), puis par les marques du baromètre et la marge. Les pièces clairement hors saison (shorts, maillots, coupe-vent légers en novembre) sont écartées.</p>
-      <div class="seg wide" id="fFlags">
-        <button type="button" data-flag="season">De saison</button>
-        <button type="button" data-flag="net" class="on">Toutes (rentables)</button>
-        <button type="button" data-flag="top">Top (1/3)</button>
-        <button type="button" data-flag="all">Tout voir</button>
-      </div>
+      <details class="more"><summary>Comment les offres sont choisies</summary><p class="note" id="qualityNote">Les offres listées sont encore bénéficiaires après port, emballage, 10 % d'invendus et URSSAF : coefficient revente/achat d'au moins x2 et marge nette d'au moins 3 € par pièce. Le niveau « top » suit la règle du 1/3 (idéal des revendeurs). Elles sont triées d'abord par la saison (hiver : doudounes, manteaux, pulls, polaires), puis par les marques du baromètre et la marge. Les pièces clairement hors saison (shorts, maillots, coupe-vent légers en novembre) sont écartées.</p></details>
     </div>
     <div id="offers" class="list"></div>
     <div class="card">
@@ -96,6 +134,7 @@
 
   <!-- ===== MARQUES ===== -->
   <section class="tab" id="t-marques" data-tab="marques">
+    <button type="button" class="back" data-go="plus">‹ Plus d'outils</button>
     <div class="hero card glow">
       <div class="hero-l">
         <label>Budget de départ</label>
@@ -116,6 +155,7 @@
 
   <!-- ===== PLAN 100 € ===== -->
   <section class="tab" id="t-plan" data-tab="plan">
+    <button type="button" class="back" data-go="plus">‹ Plus d'outils</button>
     <div class="hero card glow">
       <div class="hero-l">
         <label>Objectif du 1<sup>er</sup> mois</label>
@@ -147,6 +187,7 @@
 
   <!-- ===== CALCULATEUR ===== -->
   <section class="tab" id="t-calcul" data-tab="calcul">
+    <button type="button" class="back" data-go="plus">‹ Plus d'outils</button>
     <div class="card">
       <div class="card-h"><h2>Calculateur de marge</h2></div>
       <p class="note">Même formule que le reste du système. Sur Vinted, l'acheteur paie les frais Vinted et le port : tu n'as pas de commission.</p>
@@ -215,6 +256,7 @@
 
   <!-- ===== PHOTO ===== -->
   <section class="tab" id="t-photo" data-tab="photo">
+    <button type="button" class="back" data-go="plus">‹ Plus d'outils</button>
     <div class="card">
       <div class="card-h"><h2>Achat éclair</h2></div>
       <p class="note">Trois infos suffisent : marque, type, état (le prix demandé est optionnel). Le verdict OUI ou NON s'affiche tout de suite, avec le prix d'achat max et la marge — d'après le baromètre Revendor, sans envoyer la photo nulle part. La photo sert d'aperçu ; pour un avis sur l'étiquette, les défauts ou la côte exacte, partage-la ensuite dans le chat (pas d'analyse IA dans le site).</p>
@@ -433,15 +475,15 @@
   <option value="acrylique">
 </datalist>
 
-<nav class="tabs" id="tabs">
-  <button data-t="offres" class="on"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Offres</span></button>
-  <button data-t="marques"><svg viewBox="0 0 24 24"><path d="M12 3l2.2 6.6H21l-5.4 4 2.1 6.4L12 16.8 6.3 20l2.1-6.4L3 9.6h6.8z"/></svg><span>Marques</span></button>
-  <button data-t="plan"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 10h8M8 14h5"/></svg><span>Plan</span></button>
-  <button data-t="calcul"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h3M13 12h3M8 16h3M13 16h3"/></svg><span>Calcul</span></button>
-  <button data-t="stock"><svg viewBox="0 0 24 24"><path d="M4 7h16l-1.5 13h-13z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg><span>Stock</span></button>
-  <button data-t="annonce"><svg viewBox="0 0 24 24"><path d="M20 13l-7 7-9-9V4h7l9 9z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg><span>Annonce</span></button>
-  <button data-t="photo"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo</span></button>
+<nav class="tabs" id="tabs" aria-label="Navigation principale">
+  <button type="button" data-t="accueil" class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg><span>Accueil</span></button>
+  <button type="button" data-t="offres"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Offres</span></button>
+  <button type="button" data-t="stock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16l-1.5 13h-13z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg><span>Stock</span></button>
+  <button type="button" data-t="annonce"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13l-7 7-9-9V4h7l9 9z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg><span>Annonce</span></button>
+  <button type="button" data-t="plus"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span>Plus</span></button>
 </nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <div class="sheet" id="sheet" hidden>
   <div class="sheet-in">

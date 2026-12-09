@@ -1,5 +1,5 @@
 /* Sourcing Vinted — application locale, pas de clé d'API, rien n'est envoyé. */
-const TZ = "Europe/Zurich";
+const TZ = "Europe/Paris";
 const STOCK_KEY = "sourcing-stock-v1";
 const SEEN_KEY = "sourcing-alert-seen-v1";
 const WEEKEND_NOTIF_KEY = "sourcing-weekend-notif";
@@ -11,7 +11,7 @@ const fmtDate = iso => {
   if (!iso) return "—";
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return iso;
-  return new Intl.DateTimeFormat("fr-FR", { dateStyle: "long", timeStyle: "short", timeZone: TZ }).format(d) + " (heure de Zurich)";
+  return new Intl.DateTimeFormat("fr-FR", { dateStyle: "long", timeStyle: "short", timeZone: TZ }).format(d) + " (heure de Paris)";
 };
 const todayISO = () => new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 const uid = () => "s" + Math.random().toString(36).slice(2, 9) + Date.now().toString(36).slice(-4);
@@ -90,11 +90,24 @@ function resaleFor(brandName, type, cond) {
 }
 
 /* ---------- tabs ---------- */
+const NAV_OF = { marques: "plus", plan: "plus", calcul: "plus", photo: "plus" };
 function showTab(id) {
+  if (!$("#t-" + id)) id = "accueil";
   $$(".tab").forEach(t => t.classList.toggle("active", t.dataset.tab === id));
-  $$("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.t === id));
+  const nav = NAV_OF[id] || id;
+  $$("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.t === nav));
   if (location.hash.replace("#", "") !== id) history.replaceState(null, "", "#" + id);
   window.scrollTo(0, 0);
+}
+
+let toastTimer = null;
+function toast(msg) {
+  const el = $("#toast");
+  if (!el) return;
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 1900);
 }
 
 /* ---------- brands ---------- */
@@ -181,6 +194,28 @@ function balanceGender(list) {
   return mixed.concat(M.slice(mi), restH, restM);
 }
 
+function qualityLimits() {
+  const q = DATA?.offer_quality || {};
+  return {
+    minN: Number.isFinite(Number(q.min_net_per_piece)) ? Number(q.min_net_per_piece) : minNet(),
+    minC: Number.isFinite(Number(q.min_coefficient)) ? Number(q.min_coefficient) : 2
+  };
+}
+function coeffOf(o) {
+  const m = o.margin || {};
+  return Number(m.coefficient) || (m.cost_per_piece ? m.resale / m.cost_per_piece : 0);
+}
+function passesQuality(o) {
+  const { minN, minC } = qualityLimits();
+  return o.margin.net >= minN && coeffOf(o) >= minC;
+}
+function defaultSort(a, b) {
+  const sa = {in:0, mid:1, off:2}[a.season] ?? 1;
+  const sb = {in:0, mid:1, off:2}[b.season] ?? 1;
+  if (sa !== sb) return sa - sb;
+  return prioritySort(a, b);
+}
+
 function filteredOffers() {
   const budget = Number($("#fBudget").value);
   const src = $("#fSource").value;
@@ -193,14 +228,7 @@ function filteredOffers() {
   if (brand) list = list.filter(o => o.brands.includes(brand));
   if (gender === "femme") list = list.filter(o => o.gender === "femme" || o.gender === "mixte");
   if (gender === "homme") list = list.filter(o => o.gender === "homme" || o.gender === "mixte");
-  const q = DATA?.offer_quality || {};
-  const minN = Number.isFinite(Number(q.min_net_per_piece)) ? Number(q.min_net_per_piece) : minNet();
-  const minC = Number.isFinite(Number(q.min_coefficient)) ? Number(q.min_coefficient) : 2;
-  list = list.filter(o => {
-    const m = o.margin || {};
-    const coeff = m.coefficient || (m.cost_per_piece ? m.resale / m.cost_per_piece : 0);
-    return m.net >= minN && coeff >= minC;
-  });
+  list = list.filter(passesQuality);
   if (flagMode === "season") list = list.filter(o => o.season === "in");
   if (flagMode === "net") list = list.filter(o => o.margin.net > 0);
   if (flagMode === "top" || flagMode === "third") list = list.filter(o => o.quality_level === "top" || o.margin.rule_one_third_ok);
@@ -208,88 +236,207 @@ function filteredOffers() {
     if (sort === "net") return b.margin.net - a.margin.net;
     if (sort === "total") return a.total_price - b.total_price;
     if (sort === "sales") return (b.brand_sales || 0) - (a.brand_sales || 0);
-    const sa = {in:0, mid:1, off:2}[a.season] ?? 1;
-    const sb = {in:0, mid:1, off:2}[b.season] ?? 1;
-    if (sa !== sb) return sa - sb;
-    return prioritySort(a, b);
+    return defaultSort(a, b);
   });
   if (!gender) list = balanceGender(list);
   return list;
 }
 
+/* statut d'une offre : vert « Rentable », orange « Limite », rouge si la règle échoue */
+const RENTABLE_NET = 8;
+function offerStatus(o) {
+  const { minN, minC } = qualityLimits();
+  const ruleOk = o.margin.net >= Math.max(minN, 3) && coeffOf(o) >= minC;
+  if (!ruleOk) return { cls: "bad", label: "Règle non respectée" };
+  if (o.margin.net >= RENTABLE_NET) return { cls: "good", label: "Rentable" };
+  return { cls: "mid", label: "Limite" };
+}
+function offerEmoji(o) {
+  const t = (o.title || "").toLowerCase();
+  if (/doudoune|manteau|veste|jacket|parka|blouson|coat|polaire|fleece|coupe-vent/.test(t)) return "🧥";
+  if (/pull|sweater|gilet|cardigan|tricot|knit/.test(t)) return "🧶";
+  if (/hoodie|sweat|capuche/.test(t)) return "🧥";
+  if (/polo|chemise|shirt|t-shirt|tee/.test(t)) return "👔";
+  if (/jean|pantalon|jogging|pant|short|trouser|denim|cargo/.test(t)) return "👖";
+  if (/robe|dress|jupe|skirt|playsuit|combinaison/.test(t)) return "👗";
+  if (/chaussure|sneaker|basket|shoe|boots/.test(t)) return "👟";
+  if (/sac|bag/.test(t)) return "👜";
+  return "🛍️";
+}
+function brandInitials(o) {
+  const b = ((o.brands && o.brands[0]) || o.source || "?").replace(/\s*\(.*\)/, "");
+  const w = b.split(/[\s&'-]+/).filter(Boolean);
+  return (w.length > 1 ? w[0][0] + w[1][0] : b.slice(0, 2)).toUpperCase();
+}
+function hashStr(s) { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; }
+function offerImageUrl(o) {
+  const u = o.image || o.image_url || o.img || o.photo || "";
+  return /^https:\/\//i.test(u) ? u : "";
+}
+function offerPhotoHtml(o) {
+  const img = offerImageUrl(o);
+  const ph = "ph" + (hashStr((o.brands && o.brands[0]) || o.source) % 6);
+  if (img) return '<div class="o-photo ' + ph + '"><img src="' + esc(img) + '" alt="" loading="lazy" referrerpolicy="no-referrer"></div>';
+  return '<div class="o-photo ' + ph + '"><div><span class="em" aria-hidden="true">' + offerEmoji(o) + '</span><span class="in">' + esc(brandInitials(o)) + '</span></div></div>';
+}
+function genderLabel(g) { return g === "femme" ? "Femme" : g === "homme" ? "Homme" : "Mixte"; }
+
+const OFFERS_PAGE = 30;
+let offersShown = OFFERS_PAGE;
+let offersList = [];
+
+function offerCardHtml(o, i) {
+  const m = o.margin;
+  const st = offerStatus(o);
+  const budget = DATA.budget || 100;
+  const coeff = coeffOf(o);
+  const estShip = /ESTIMATION/i.test(o.shipping_note || "") && o.shipping;
+  const badges = [
+    '<span class="bdg ' + st.cls + '">' + st.label + '</span>',
+    o.is_new ? '<span class="bdg new">Nouveau</span>' : "",
+    o.total_price <= budget ? '<span class="bdg budget">≤ ' + eur0(budget).replace(/,00/, "") + '</span>' : "",
+    '<span class="bdg gen">' + genderLabel(o.gender) + '</span>'
+  ].join("");
+  return '<article class="offer st-' + st.cls + '" data-i="' + i + '" style="--d:' + Math.min(i, 10) + '" role="button" tabindex="0" aria-expanded="false">' +
+    '<div class="o-top">' + offerPhotoHtml(o) +
+      '<div class="o-main"><div class="o-title">' + esc(o.title) + '</div>' +
+      '<div class="o-src">' + esc(o.source) + ' · ' + o.pieces + ' pièce' + (o.pieces > 1 ? "s" : "") + '</div>' +
+      '<div class="o-badges">' + badges + '</div></div></div>' +
+    '<div class="o-nums">' +
+      '<div class="n1"><label>Tout compris</label><b>' + eur0(o.total_price) + '</b></div>' +
+      '<div class="n2"><label>Net / pièce</label><b>' + eur0(m.net) + '</b></div>' +
+      '<div class="n3"><label>Coeff.</label><b>×' + coeff.toFixed(1).replace(".", ",") + '</b></div></div>' +
+    '<div class="o-toggle">Détails du calcul <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>' +
+    '<div class="o-det" hidden>' + offerDetailHtml(o, { estShip }) + '</div>' +
+  '</article>';
+}
+
 function renderOffers() {
-  const list = filteredOffers();
+  offersList = filteredOffers();
+  offersShown = OFFERS_PAGE;
+  paintOffers();
+}
+
+function paintOffers() {
+  const list = offersList;
   const nf = list.filter(o => o.gender === "femme").length;
   const nh = list.filter(o => o.gender === "homme").length;
   const nm = list.filter(o => o.gender === "mixte").length;
   const nNew = list.filter(o => o.is_new).length;
   $("#offCount").textContent = list.length + " offre" + (list.length > 1 ? "s" : "")
-    + (list.length ? ` · ${nf} femme / ${nh} homme / ${nm} mixte` : "")
-    + (nNew ? ` · ${nNew} nouvelle${nNew > 1 ? "s" : ""}` : "");
+    + (list.length ? " · " + nf + " femme / " + nh + " homme / " + nm + " mixte" : "")
+    + (nNew ? " · " + nNew + " nouvelle" + (nNew > 1 ? "s" : "") : "");
   if (!list.length) {
-    $("#offers").innerHTML = `<div class="card"><p class="note" style="margin:0">Aucune offre avec ces filtres. Avec 100 €, élargis à « Tous les prix » pour voir les lots, ou garde le cap friperie (onglet Plan).</p></div>`;
+    $("#offers").innerHTML = '<div class="card"><p class="note" style="margin:0">Aucune offre avec ces filtres. Avec 100 €, élargis à « Tous les prix » pour voir les lots, ou garde le cap friperie (onglet Plus, puis Plan 100 €).</p></div>';
     return;
   }
-  $("#offers").innerHTML = list.map((o, i) => {
-    const m = o.margin;
-    const netCls = m.net > 0 ? "pos" : "neg";
-    const g = o.gender === "femme" ? "Femme" : o.gender === "homme" ? "Homme" : "Mixte";
-    const gCls = o.gender === "femme" ? "femme" : o.gender === "homme" ? "homme" : "mixte";
-    const tags = [
-      `<span class="tag ${gCls}">${g}</span>`,
-      o.is_new ? `<span class="tag new">Nouveau</span>` : "",
-      o.season === "in" ? `<span class="tag saison">de saison</span>` : (o.season === "off" ? `<span class="tag off">hors saison</span>` : ""),
-      o.quality_level ? `<span class="tag ${o.quality_level}">${o.quality_level}</span>` : "",
-      `<span class="tag">score ${o.score}</span>`,
-      o.margin.rule_one_third_ok ? `<span class="tag ok">1/3 ok</span>` : "",
-      o.priority_brand ? "" : `<span class="tag">hors liste</span>`,
-      o.margin_caution ? `<span class="tag warn">à vérifier</span>` : "",
-      o.pieces_estimated ? `<span class="tag warn">pièces estimées</span>` : "",
-      /ESTIMATION/i.test(o.shipping_note || "") && o.shipping ? `<span class="tag warn">port estimé</span>` : ""
-    ].join("");
-    return `<article class="item tap" data-i="${i}" role="button" tabindex="0">
-      <div class="t">${esc(o.title)}</div>
-      <div class="v ${netCls}">${eur0(m.net)}<span class="muted"> / pc</span></div>
-      <div class="s">${esc(o.source)} · ${eur0(o.total_price)} · ${o.pieces} pc${o.pieces > 1 ? "s" : ""} · ${esc((o.brands || []).join(", "))}</div>
-      <div class="w">revente ${eur0(m.resale)}</div>
-      <div class="full">${tags}</div>
-    </article>`;
-  }).join("");
-  $$("#offers .item").forEach((el, i) => {
-    const open = () => openOffer(list[i]);
-    el.addEventListener("click", open);
-    el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
-  });
+  const shown = list.slice(0, offersShown);
+  $("#offers").innerHTML = shown.map((o, i) => offerCardHtml(o, i)).join("")
+    + (list.length > shown.length ? '<button type="button" class="btn ghost more-btn" id="moreOffers">Afficher plus (' + (list.length - shown.length) + ' restantes)</button>' : "");
+}
+
+function offerDetailHtml(o, { estShip = false } = {}) {
+  const m = o.margin;
+  const tags = [
+    '<span class="tag ' + (o.gender === "femme" ? "femme" : o.gender === "homme" ? "homme" : "mixte") + '">' + genderLabel(o.gender) + '</span>',
+    o.is_new ? '<span class="tag new">Nouveau</span>' : "",
+    o.season === "in" ? '<span class="tag saison">de saison</span>' : (o.season === "off" ? '<span class="tag off">hors saison</span>' : ""),
+    o.quality_level ? '<span class="tag ' + esc(o.quality_level) + '">' + esc(o.quality_level) + '</span>' : "",
+    '<span class="tag">score ' + o.score + '</span>',
+    m.rule_one_third_ok ? '<span class="tag ok">1/3 ok</span>' : "",
+    o.priority_brand ? "" : '<span class="tag">hors liste</span>',
+    o.margin_caution ? '<span class="tag warn">à vérifier</span>' : "",
+    o.pieces_estimated ? '<span class="tag warn">pièces estimées</span>' : "",
+    estShip ? '<span class="tag warn">port estimé</span>' : ""
+  ].join("");
+  const coeff = coeffOf(o);
+  return '<div class="o-tags">' + tags + '</div>' +
+    '<div class="kv">' +
+      '<span>Prix + port' + (o.import_taxes ? " + taxes" : "") + '</span><b>' + eur0(o.total_price) + '</b>' +
+      '<span>dont port</span><b>' + (o.import_taxes ? eur0(o.shipping) + " + taxes/douane " + eur0(o.import_taxes) : eur0(o.shipping)) + (o.shipping_note ? " · " + esc(o.shipping_note) : "") + '</b>' +
+      '<span>Pièces</span><b>' + o.pieces + (o.pieces_estimated ? " (estimé)" : "") + '</b>' +
+      '<span>Marques</span><b>' + esc((o.brands || []).join(", ") || "—") + '</b>' +
+      '<span>Coût / pièce</span><b>' + eur0(m.cost_per_piece) + '</b>' +
+      '<span>Revente attendue</span><b>' + eur0(m.resale) + '</b>' +
+      '<span>Base du prix</span><b>' + esc(o.resale_basis) + '</b>' +
+      '<span>Emballage</span><b>' + eur0(m.packaging) + '</b>' +
+      '<span>URSSAF (13,4 %)</span><b>' + eur0(m.urssaf) + '</b>' +
+      '<span>Coût effectif (invendus)</span><b>' + eur0(m.effective_cost) + '</b>' +
+      '<span>Marge nette / pièce</span><b class="' + (m.net > 0 ? "pos" : "neg") + '">' + eur0(m.net) + ' (' + m.net_pct + ' %)</b>' +
+      '<span>Marge nette du lot</span><b class="' + (o.net_total > 0 ? "pos" : "neg") + '">' + eur0(o.net_total) + '</b>' +
+      '<span>Coefficient revente/achat</span><b>×' + coeff.toFixed(2) + '</b>' +
+      '<span>Règle du 1/3</span><b>' + (m.rule_one_third_ok ? "oui" : "non") + ' (' + Math.round(m.cost_ratio * 100) + ' %)</b>' +
+      '<span>Niveau</span><b>' + (o.quality_level || "—") + '</b>' +
+      '<span>Saison</span><b>' + (o.season === "in" ? "de saison" : o.season === "off" ? "hors saison" : "toute année") + '</b>' +
+      '<span>Score</span><b>' + o.score + ' / 100</b>' +
+    '</div>' +
+    (o.margin_caution ? '<p class="note" style="margin-top:10px">' + esc(o.margin_caution) + '</p>' : "") +
+    '<div class="row-btns full"><a class="btn" href="' + esc(o.url) + '" target="_blank" rel="noopener">Voir l\'offre</a></div>' +
+    '<p class="note" style="margin-top:10px">Vérifie le port et l\'état sur le site avant d\'acheter. Les mentions « estimation » ne sont pas un tarif officiel.</p>';
 }
 
 function openOffer(o) {
-  const m = o.margin;
-  const body = $("#sheetBody");
-  body.innerHTML = `
-    <h3>${esc(o.title)}</h3>
-    <p class="muted">${esc(o.source)} · ${esc((o.brands || []).join(", "))} · ${esc(o.gender === "femme" ? "Femme" : o.gender === "homme" ? "Homme" : "Mixte")}${o.is_new ? " · Nouveau" : ""}</p>
-    <div class="kv" style="margin:14px 0">
-      <span>Prix + port${o.import_taxes ? " + taxes" : ""}</span><b>${eur0(o.total_price)}</b>
-      <span>dont port</span><b>${o.import_taxes ? eur0(o.shipping) + " + taxes/douane " + eur0(o.import_taxes) : eur0(o.shipping)}${o.shipping_note ? " · " + esc(o.shipping_note) : ""}</b>
-      <span>Pièces</span><b>${o.pieces}${o.pieces_estimated ? " (estimé)" : ""}</b>
-      <span>Coût / pièce</span><b>${eur0(m.cost_per_piece)}</b>
-      <span>Revente attendue</span><b>${eur0(m.resale)}</b>
-      <span>Base du prix</span><b>${esc(o.resale_basis)}</b>
-      <span>Emballage</span><b>${eur0(m.packaging)}</b>
-      <span>URSSAF (13,4 %)</span><b>${eur0(m.urssaf)}</b>
-      <span>Coût effectif (invendus)</span><b>${eur0(m.effective_cost)}</b>
-      <span>Marge nette / pièce</span><b class="${m.net > 0 ? "pos" : "neg"}">${eur0(m.net)} (${m.net_pct} %)</b>
-      <span>Marge nette du lot</span><b class="${o.net_total > 0 ? "pos" : "neg"}">${eur0(o.net_total)}</b>
-      <span>Coefficient revente/achat</span><b>×${(m.coefficient || (m.cost_per_piece ? m.resale / m.cost_per_piece : 0)).toFixed ? (m.coefficient || (m.resale / m.cost_per_piece)).toFixed(2) : m.coefficient}</b>
-      <span>Règle du 1/3</span><b>${m.rule_one_third_ok ? "oui" : "non"} (${Math.round(m.cost_ratio * 100)} %)</b>
-      <span>Niveau</span><b>${o.quality_level || "—"}</b>
-      <span>Saison</span><b>${o.season === "in" ? "de saison" : o.season === "off" ? "hors saison" : "toute année"}</b>
-      <span>Score</span><b>${o.score} / 100</b>
-    </div>
-    ${o.margin_caution ? `<p class="note">${esc(o.margin_caution)}</p>` : ""}
-    <a class="btn" href="${esc(o.url)}" target="_blank" rel="noopener">Voir l'offre</a>
-    <p class="note">Vérifie le port et l'état sur le site avant d'acheter. Les mentions « estimation » ne sont pas un tarif officiel.</p>`;
+  const est = /ESTIMATION/i.test(o.shipping_note || "") && o.shipping;
+  $("#sheetBody").innerHTML = "<h3>" + esc(o.title) + "</h3><p class=\"muted\">" + esc(o.source) + "</p><div style=\"margin-top:12px\">" + offerDetailHtml(o, { estShip: !!est }) + "</div>";
   $("#sheet").hidden = false;
+}
+
+function toggleOfferCard(card) {
+  const det = $(".o-det", card);
+  if (!det) return;
+  const open = det.hidden;
+  det.hidden = !open;
+  card.classList.toggle("open", open);
+  card.setAttribute("aria-expanded", open ? "true" : "false");
+}
+
+/* ---------- accueil (tableau de bord) ---------- */
+function monthKey(iso) { return String(iso || "").slice(0, 7); }
+function renderDash() {
+  if (!DATA) return;
+  const budget = DATA.budget || 100;
+  const bTxt = eur0(budget).replace(/,00/, "");
+  const items = loadStock().items || [];
+  const unsold = items.filter(i => i.statut !== "vendu");
+  const cash = unsold.reduce((s, i) => s + (Number(i.prix_achat) || 0) + (Number(i.port_achat) || 0), 0);
+  const month = monthKey(todayISO());
+  const soldMonth = items.filter(i => i.statut === "vendu" && monthKey(i.date_vente) === month);
+  const profit = soldMonth.reduce((s, i) => s + (itemNet(i) || 0), 0);
+  const nStock = items.filter(i => i.statut === "en stock").length;
+  const nLive = items.filter(i => i.statut === "en ligne").length;
+  $("#dStock").textContent = String(unsold.length);
+  $("#dStockSub").textContent = unsold.length ? nStock + " en stock · " + nLive + " en ligne" : "aucune pièce suivie";
+  $("#dCash").textContent = unsold.length ? eur0(cash) : "—";
+  $("#dSold").textContent = String(soldMonth.length);
+  $("#dSoldSub").textContent = soldMonth.length ? "pièce" + (soldMonth.length > 1 ? "s" : "") + " vendue" + (soldMonth.length > 1 ? "s" : "") : "aucune vente ce mois-ci";
+  $("#dProfit").textContent = soldMonth.length ? eur0(profit) : "—";
+  $("#dProfit").className = soldMonth.length ? (profit >= 0 ? "pos" : "neg") : "";
+
+  const offs = DATA.offers || [];
+  const newOnes = offs.filter(o => o.is_new && passesQuality(o) && o.season !== "off");
+  $("#dNew").textContent = String(newOnes.length);
+  $("#dNewSub").textContent = newOnes.length ? "touche pour les voir" : "rien de nouveau aujourd'hui";
+  const d = new Date(DATA.generated_at);
+  $("#dDate").textContent = Number.isNaN(d.getTime()) ? "—" : new Intl.DateTimeFormat("fr-FR", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: TZ }).format(d);
+
+  const inB = offs.filter(o => passesQuality(o) && o.season !== "off" && o.total_price <= budget).sort(defaultSort);
+  const box = $("#bestCard");
+  const total = offs.filter(o => o.total_price <= budget).length;
+  $("#hSub").textContent = offs.length.toLocaleString("fr-FR") + " offres suivies · " + total.toLocaleString("fr-FR") + " dans ton budget de " + bTxt;
+  if (!inB.length) {
+    box.className = "best empty";
+    box.innerHTML = '<div class="kick">🏆 Meilleure offre du jour</div><div class="bt">Aucune offre rentable à ' + bTxt + ' ou moins aujourd\'hui.</div><button type="button" class="btn" data-go="offres">Voir toutes les offres</button>';
+    return;
+  }
+  const o = inB[0];
+  const st = offerStatus(o);
+  box.className = "best";
+  box.innerHTML = '<div class="kick">🏆 Meilleure offre à ' + bTxt + ' ou moins</div>' +
+    '<div class="bt">' + esc(o.title) + '</div>' +
+    '<div class="bn"><b>' + eur0(o.margin.net) + '</b><span>net / pièce</span></div>' +
+    '<div class="chips2"><span>' + eur0(o.total_price) + ' tout compris</span><span>×' + coeffOf(o).toFixed(1).replace(".", ",") + '</span><span>' + esc(o.source) + '</span><span>' + st.label + '</span>' + (o.is_new ? '<span>Nouveau</span>' : "") + '</div>' +
+    '<button type="button" class="btn" id="bestOpen">Voir le détail</button>';
+  $("#bestOpen").onclick = () => openOffer(o);
 }
 
 function renderManuals() {
@@ -378,7 +525,7 @@ function daysBetween(a, b) {
   return Math.round((db - da) / 86400000);
 }
 
-function zurichNowParts() {
+function localNowParts() {
   const parts = new Intl.DateTimeFormat("en-GB", { timeZone: TZ, weekday: "short", hour: "2-digit", hour12: false }).formatToParts(new Date());
   const wd = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[parts.find(p => p.type === "weekday").value];
   const hour = Number(parts.find(p => p.type === "hour").value) % 24;
@@ -386,7 +533,7 @@ function zurichNowParts() {
 }
 
 function isWeekendWindow() {
-  const { wd, hour } = zurichNowParts();
+  const { wd, hour } = localNowParts();
   return (wd === 5 && hour >= 17) || wd === 6 || wd === 0;
 }
 
@@ -437,6 +584,7 @@ async function maybeWeekendNotification() {
 
 function renderStock() {
   renderWeekendBanner();
+  renderDash();
   const data = loadStock();
   const items = data.items || [];
   const sold = items.filter(i => i.statut === "vendu");
@@ -725,12 +873,12 @@ function showInstall(forceHelp = false) {
 function installHelp() {
   openSheetHtml(`
     <h3>Installer l'appli sur Samsung</h3>
-    <p>Ce n'est pas une appli du Play Store : c'est un site installable, comme Vortex et Nexus. Utilise <b>Chrome</b> (pas Samsung Internet, qui colle parfois un badge sur l'icône).</p>
-    <ol style="color:var(--mute);padding-left:18px;line-height:1.6">
+    <p>Ce n'est pas une appli du Play Store : c'est un site installable, qui s'ouvre ensuite comme une vraie appli. Utilise <b>Chrome</b> (pas Samsung Internet, qui colle parfois un badge sur l'icône).</p>
+    <ol style="color:var(--mute);padding-left:20px;line-height:1.7">
       <li>Ouvre ce site dans <b>Chrome</b>.</li>
       <li>Appuie sur le menu en haut à droite (les trois points verticaux).</li>
       <li>Choisis <b>Installer l'application</b> ou <b>Ajouter à l'écran d'accueil</b>.</li>
-      <li>Valide. L'icône Sourcing (étiquette or) s'ouvre en plein écran, sans barre d'adresse.</li>
+      <li>Valide. L'icône Sourcing (étiquette blanche sur fond violet-rose) s'ouvre en plein écran, sans barre d'adresse.</li>
     </ol>
     <p class="note">Sur ordinateur, Chrome propose aussi « Installer » dans la barre d'adresse. Les données de stock restent dans ce navigateur : installe depuis le téléphone que tu emmèneras en friperie.</p>`);
 }
@@ -738,37 +886,6 @@ function installHelp() {
 function openSheetHtml(html) {
   $("#sheetBody").innerHTML = html;
   $("#sheet").hidden = false;
-}
-
-/* ---------- sky (fond discret, style observatoire) ---------- */
-function sky() {
-  const c = $("#sky");
-  if (!c || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const ctx = c.getContext("2d");
-  const stars = [];
-  function resize() {
-    c.width = innerWidth; c.height = innerHeight;
-    stars.length = 0;
-    const n = Math.min(90, Math.floor(innerWidth * innerHeight / 18000));
-    for (let i = 0; i < n; i++) stars.push({
-      x: Math.random() * c.width, y: Math.random() * c.height,
-      r: Math.random() * 1.2 + 0.2, a: Math.random() * 0.35 + 0.05, s: Math.random() * 0.4 + 0.1
-    });
-  }
-  let t = 0, raf;
-  function draw() {
-    t += 0.01;
-    ctx.clearRect(0, 0, c.width, c.height);
-    for (const s of stars) {
-      ctx.beginPath();
-      ctx.fillStyle = `rgba(239,234,249,${s.a + Math.sin(t * s.s + s.x) * 0.08})`;
-      ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-      ctx.fill();
-    }
-    raf = requestAnimationFrame(draw);
-  }
-  resize(); draw();
-  addEventListener("resize", resize, { passive: true });
 }
 
 /* ---------- alertes ---------- */
@@ -960,7 +1077,7 @@ function renderAnnonce() {
   saveAnnonce();
 }
 
-async function copyAnnonce(text, btn) {
+async function copyAnnonce(text, btn, label) {
   const value = text || "";
   try {
     await navigator.clipboard.writeText(value);
@@ -975,6 +1092,7 @@ async function copyAnnonce(text, btn) {
     document.execCommand("copy");
     ta.remove();
   }
+  toast(label ? label + " copié ✓" : "Copié ✓");
   if (!btn) return;
   const prev = btn.textContent;
   btn.classList.add("copied");
@@ -993,7 +1111,6 @@ function initAnnonce() {
 
 /* ---------- boot ---------- */
 async function boot() {
-  sky();
   try {
     const [offers, brands] = await Promise.all([
       fetch("data/offers.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw r; return r.json(); }),
@@ -1010,6 +1127,7 @@ async function boot() {
   }
 
   renderHero();
+  renderDash();
   renderBrands();
   populateFilters();
   renderOffers();
@@ -1022,8 +1140,8 @@ async function boot() {
   renderPhoto();
   initAnnonce();
 
-  const tab = (location.hash || "#offres").replace("#", "");
-  showTab($(`#t-${tab}`) ? tab : "offres");
+  const tab = (location.hash || "#accueil").replace("#", "");
+  showTab($("#t-" + tab) ? tab : "accueil");
 
   if ("serviceWorker" in navigator) {
     try {
@@ -1041,6 +1159,18 @@ async function boot() {
   maybeWeekendNotification();
 }
 
+document.addEventListener("click", e => {
+  const g = e.target.closest("[data-go]");
+  if (g) { showTab(g.dataset.go); return; }
+  if (e.target.closest("#moreOffers")) { offersShown += OFFERS_PAGE; paintOffers(); return; }
+  const card = e.target.closest("#offers .offer");
+  if (card && !e.target.closest("a")) toggleOfferCard(card);
+});
+document.addEventListener("keydown", e => {
+  if (e.key !== "Enter" && e.key !== " ") return;
+  const card = e.target.closest && e.target.closest("#offers .offer");
+  if (card && e.target === card) { e.preventDefault(); toggleOfferCard(card); }
+});
 $("#tabs").addEventListener("click", e => {
   const b = e.target.closest("button");
   if (b && b.dataset.t) showTab(b.dataset.t);
@@ -1138,14 +1268,14 @@ $$(".a-copy").forEach(btn => {
   btn.addEventListener("click", () => {
     const id = btn.dataset.copy;
     const el = id && $("#" + id);
-    copyAnnonce(el ? el.textContent : "", btn);
+    copyAnnonce(el ? el.textContent : "", btn, { aTitle: "Titre", aDesc: "Description", aHash: "Hashtags" }[id] || "");
   });
 });
 $("#aCopyAll")?.addEventListener("click", e => {
   const title = $("#aTitle")?.textContent || "";
   const desc = $("#aDesc")?.textContent || "";
   const hash = $("#aHash")?.textContent || "";
-  copyAnnonce([title, desc, hash].filter(Boolean).join("\n\n"), e.currentTarget);
+  copyAnnonce([title, desc, hash].filter(Boolean).join("\n\n"), e.currentTarget, "Annonce");
 });
 if (!$("#t-annonce")?.classList.contains("active")) {
   // Formulaire prêt même si le chargement des offres échoue.
