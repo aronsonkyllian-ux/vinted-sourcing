@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T08:16+01:00",
+ "generated_at": "2026-12-12T08:17+01:00",
  "budget": 100,
  "assumptions": {
   "packaging_per_item": 0.4,
@@ -378,6 +378,56 @@
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
    "matches_criteria": true
+  },
+  {
+   "source": "United Vintage",
+   "title": "CHRISTMAS DROP  100x Pull Branded Homme (FAST DISPATCH) X100 PIÈCES",
+   "url": "https://united-vintage.com/products/autumn-drop-100x-pull-branded-homme-72h-dispatch",
+   "price": 349.95,
+   "shipping": 36.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Expédition DPD ; frais calculés au paiement selon le pays, le poids et le transporteur, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 40 kg : grille de référence 36.00 €.",
+   "total_price": 385.95,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "The North Face"
+   ],
+   "brand_sales": 414,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 22.0,
+    "cost_per_piece": 3.86,
+    "effective_cost": 4.29,
+    "packaging": 0.4,
+    "urssaf": 2.95,
+    "net": 14.36,
+    "net_pct": 65.3,
+    "cost_ratio": 0.175,
+    "coefficient": 5.7,
+    "rule_one_third_ok": true
+   },
+   "gender": "homme",
+   "priority_brand": true,
+   "season": "in",
+   "avoid": false,
+   "net_total": 1436.0,
+   "shipping_verified": false,
+   "shipping_source": "https://www.united-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/pulbrandedhomme_1_1_ea0a94a5-473a-43bb-866a-82138d52d1b7.png?v=1790887005&width=480",
+   "track_key": "98e6b327a2fe",
+   "quality_level": "top",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "b4ae86a5c1434b9a",
+   "score": 100,
+   "first_seen": "2026-12-12T08:17+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-12"
+   }
   },
   {
    "source": "US Fripe",
@@ -1412,7 +1462,7 @@
    "id": "0928aee0f005e7fb",
    "score": 100,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2181,7 +2231,7 @@
    "id": "c8da428bbe138c96",
    "score": 82,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2227,7 +2277,7 @@
    "id": "fb90e57fdc0914c8",
    "score": 82,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2273,7 +2323,7 @@
    "id": "c8495c2150e85f55",
    "score": 87,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2515,7 +2565,7 @@
    "id": "753134b25f06b8bf",
    "score": 100,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2607,7 +2657,7 @@
    "id": "20518f393650f47b",
    "score": 100,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2653,7 +2703,7 @@
    "id": "3eebd0d86bd3f95d",
    "score": 100,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2699,7 +2749,7 @@
    "id": "637b9fa24910639a",
    "score": 82,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2745,7 +2795,7 @@
    "id": "335572f89a82c22b",
    "score": 100,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2791,7 +2841,7 @@
    "id": "eca7f3a81150ef36",
    "score": 78,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2837,7 +2887,7 @@
    "id": "5d076207f2d5ca5a",
    "score": 86,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2882,53 +2932,6 @@
    "clothing_grade_note": "grade non précisé",
    "id": "91ad4e5e021be231",
    "score": 90,
-   "first_seen": "2026-11-26T16:29+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "Skull Wholesale",
-   "title": "Box Adidas · 15 pcs 15",
-   "url": "https://skullwholesale.com/products/box-adidas",
-   "price": 119.0,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Tarif France publié selon le poids : 11,60 € jusqu'à 11 kg, 18 € de 11 à 20 kg, 27 € de 20 à 30 kg, 36 € de 30 à 40 kg, 45 € de 40 à 50 kg, 55,80 € au-delà ; offert dès 300 € (relevé 09/12/2026). La tranche est déduite du poids indiqué sur la fiche produit (peut différer du poids réel du colis).",
-   "total_price": 130.6,
-   "pieces": 15,
-   "pieces_estimated": false,
-   "brands": [
-    "Nike",
-    "adidas"
-   ],
-   "brand_sales": 1405,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 17.5,
-    "cost_per_piece": 8.71,
-    "effective_cost": 9.67,
-    "packaging": 0.4,
-    "urssaf": 2.35,
-    "net": 5.08,
-    "net_pct": 29.0,
-    "cost_ratio": 0.498,
-    "coefficient": 2.01,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 76.2,
-   "shipping_verified": true,
-   "shipping_source": "https://skullwholesale.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0874/8466/2101/files/WhatsApp_Image_2026-04-29_at_01.25.50.jpg?v=1777419006&width=480",
-   "track_key": "ba7fce584e59",
-   "quality_level": "correct",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "id": "29a31ce8ba63eb1e",
-   "score": 100,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
    "matches_criteria": true
@@ -3144,53 +3147,6 @@
     "date": "2026-12-11",
     "pct": 20
    }
-  },
-  {
-   "source": "Ironbale",
-   "title": "Pull Homme - Marque Accessible x30",
-   "url": "https://ironbale.fr/products/pull-homme-marque-accessible-x30",
-   "price": 117.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Livraison gratuite en France et en Europe (bandeau de la page d'accueil, relevé 09/12/2026). Un supplément éventuel (Corse, zones de montagne) est calculé au panier.",
-   "total_price": 117.0,
-   "pieces": 30,
-   "pieces_estimated": false,
-   "brands": [
-    "marques non précisées"
-   ],
-   "brand_sales": 0,
-   "resale_basis": "estimation lot sans marque précise",
-   "margin": {
-    "resale": 15.0,
-    "cost_per_piece": 3.9,
-    "effective_cost": 4.33,
-    "packaging": 0.4,
-    "urssaf": 2.01,
-    "net": 8.26,
-    "net_pct": 55.0,
-    "cost_ratio": 0.26,
-    "coefficient": 3.85,
-    "rule_one_third_ok": true
-   },
-   "gender": "homme",
-   "priority_brand": false,
-   "season": "in",
-   "avoid": false,
-   "net_total": 247.8,
-   "shipping_verified": true,
-   "shipping_source": "https://ironbale.fr/",
-   "image": "https://cdn.shopify.com/s/files/1/0985/6270/3702/files/lot-pulls-marque-grade-a-fond-blanc.jpg?v=1796822151&width=480",
-   "track_key": "2574e5d85f4c",
-   "quality_level": "top",
-   "clothing_grade": "unknown",
-   "clothing_grade_note": "grade non précisé",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "1a75e1b2617cf80c",
-   "score": 55,
-   "first_seen": "2026-12-08T08:19+01:00",
-   "is_new": false,
-   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -4306,7 +4262,7 @@
    "id": "e4193bbf93596a8d",
    "score": 40,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4352,7 +4308,7 @@
    "id": "2dfc151d281b5e3b",
    "score": 40,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4398,7 +4354,7 @@
    "id": "6460a3cc16dd66b0",
    "score": 31,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4444,7 +4400,7 @@
    "id": "549b76dc5aef01e3",
    "score": 31,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4536,7 +4492,7 @@
    "id": "d9f26276e5c70cf4",
    "score": 31,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4582,7 +4538,7 @@
    "id": "285377e1eaf94baf",
    "score": 31,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4628,7 +4584,7 @@
    "id": "32d59dc088854d72",
    "score": 31,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4674,7 +4630,7 @@
    "id": "6b94d88462ad28ce",
    "score": 31,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4766,7 +4722,7 @@
    "id": "2e4e093f959a6dce",
    "score": 32,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4812,7 +4768,7 @@
    "id": "d4688f7eed09e47d",
    "score": 35,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4858,7 +4814,7 @@
    "id": "992947485ec48d95",
    "score": 35,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4904,7 +4860,7 @@
    "id": "d4e8e0723e028639",
    "score": 35,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4950,7 +4906,7 @@
    "id": "63fb39959a9b76e3",
    "score": 29,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -5042,7 +4998,7 @@
    "id": "c134f17989149d49",
    "score": 29,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -5088,7 +5044,7 @@
    "id": "de1d7abdc023ae03",
    "score": 29,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -5134,7 +5090,7 @@
    "id": "7f5f33c467ef2f19",
    "score": 29,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -5180,7 +5136,7 @@
    "id": "6187d63200c54a70",
    "score": 28,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -5232,6 +5188,53 @@
   },
   {
    "source": "DHEM",
+   "title": "Jupe courte SANDRO Taille 34 / XS Marron 34 / XS",
+   "url": "https://dhem-france.com/products/sandro-140583",
+   "price": 6.0,
+   "shipping": 5.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Mondial Relay 5 € (Colissimo à domicile 9 €), offert dès 50 € (politique d'expédition et bandeau « Livraison gratuite dès 50€ », relevé 09/12/2026). Bandeau « −20 % sur les robes » vu le 09/12/2026 : aucun prix barré dans le flux produits, donc la remise n'est pas déduite — vérifie le panier. Remise grossiste −30 % dès 50 pièces avec le code GROSSISTE (non appliquée ici).",
+   "total_price": 11.0,
+   "pieces": 1,
+   "pieces_estimated": false,
+   "brands": [
+    "Sandro"
+   ],
+   "brand_sales": 204,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 45.0,
+    "cost_per_piece": 11.0,
+    "effective_cost": 12.22,
+    "packaging": 0.4,
+    "urssaf": 6.03,
+    "net": 26.35,
+    "net_pct": 58.6,
+    "cost_ratio": 0.244,
+    "coefficient": 4.09,
+    "rule_one_third_ok": true
+   },
+   "gender": "femme",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 26.35,
+   "shipping_verified": true,
+   "shipping_source": "https://dhem-france.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0891/7686/7162/files/140583_vton_1.png?v=1796985800&width=480",
+   "track_key": "46f2edb7de97",
+   "quality_level": "top",
+   "clothing_grade": "A",
+   "clothing_grade_note": "état annoncé : Très bon état",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "0bd50feb8a7d2487",
+   "score": 100,
+   "first_seen": "2026-12-12T08:17+01:00",
+   "is_new": true,
+   "matches_criteria": true
+  },
+  {
+   "source": "DHEM",
    "title": "Jupe courte MAJE Taille 38 / M Noir 38 / M",
    "url": "https://dhem-france.com/products/maje-149609",
    "price": 6.0,
@@ -5274,7 +5277,7 @@
    "id": "ce91ca15ae5ede1d",
    "score": 100,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -5415,53 +5418,6 @@
    "id": "fcfe7030fba7052e",
    "score": 100,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
-   "matches_criteria": true
-  },
-  {
-   "source": "DHEM",
-   "title": "Jean droit SANDRO Taille 36 / S Gris 36 / S",
-   "url": "https://dhem-france.com/products/sandro-121002",
-   "price": 8.0,
-   "shipping": 5.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Mondial Relay 5 € (Colissimo à domicile 9 €), offert dès 50 € (politique d'expédition et bandeau « Livraison gratuite dès 50€ », relevé 09/12/2026). Bandeau « −20 % sur les robes » vu le 09/12/2026 : aucun prix barré dans le flux produits, donc la remise n'est pas déduite — vérifie le panier. Remise grossiste −30 % dès 50 pièces avec le code GROSSISTE (non appliquée ici).",
-   "total_price": 13.0,
-   "pieces": 1,
-   "pieces_estimated": false,
-   "brands": [
-    "Sandro"
-   ],
-   "brand_sales": 204,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 45.0,
-    "cost_per_piece": 13.0,
-    "effective_cost": 14.44,
-    "packaging": 0.4,
-    "urssaf": 6.03,
-    "net": 24.13,
-    "net_pct": 53.6,
-    "cost_ratio": 0.289,
-    "coefficient": 3.46,
-    "rule_one_third_ok": true
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 24.13,
-   "shipping_verified": true,
-   "shipping_source": "https://dhem-france.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0891/7686/7162/files/121002_vton_1.png?v=1795681691&width=480",
-   "track_key": "68219970eccb",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "état annoncé : Très bon état",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "e5bd79799c24173e",
-   "score": 100,
-   "first_seen": "2026-12-02T08:13+01:00",
    "is_new": false,
    "matches_criteria": true
   },
@@ -8273,6 +8229,56 @@
    }
   },
   {
+   "source": "Place Wholesale",
+   "title": "Box – Pulls Ralph Lauren & Tommy femme 40",
+   "url": "https://place-wholesale.com/products/box-pull-ralph-lauren-tommy-femme",
+   "price": 325.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
+   "total_price": 325.0,
+   "pieces": 40,
+   "pieces_estimated": false,
+   "brands": [
+    "Ralph Lauren",
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1665,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 20.6,
+    "cost_per_piece": 8.12,
+    "effective_cost": 9.03,
+    "packaging": 0.4,
+    "urssaf": 2.76,
+    "net": 8.41,
+    "net_pct": 40.8,
+    "cost_ratio": 0.394,
+    "coefficient": 2.54,
+    "rule_one_third_ok": false
+   },
+   "gender": "femme",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 336.4,
+   "shipping_verified": true,
+   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-pull-Ralph-Lauren-femme-grossiste.jpg?v=1781865846&width=480",
+   "track_key": "77fbc283e808",
+   "quality_level": "bon",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A",
+   "id": "c23fd742109165db",
+   "score": 89,
+   "first_seen": "2026-12-12T08:17+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-12"
+   }
+  },
+  {
    "source": "TAGZ",
    "title": "Mix de pantalons de marque au kilo 200 Kg",
    "url": "https://tagz.now/products/mix-de-pantalons-de-marque-au-kilo",
@@ -9113,7 +9119,7 @@
    "id": "732688245a5bfa5d",
    "score": 100,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -9589,7 +9595,7 @@
    "id": "5645af67e26d09f7",
    "score": 100,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -10144,7 +10150,7 @@
    "id": "f5049a544591abfb",
    "score": 61,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -10190,7 +10196,7 @@
    "id": "c9b02b69de7bf29f",
    "score": 57,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -10623,52 +10629,6 @@
    "matches_criteria": true
   },
   {
-   "source": "DHEM",
-   "title": "Blouse RALPH LAUREN Taille 34 / XS Bleu 34 / XS",
-   "url": "https://dhem-france.com/products/ralph-lauren-124966",
-   "price": 6.0,
-   "shipping": 5.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Mondial Relay 5 € (Colissimo à domicile 9 €), offert dès 50 € (politique d'expédition et bandeau « Livraison gratuite dès 50€ », relevé 09/12/2026). Bandeau « −20 % sur les robes » vu le 09/12/2026 : aucun prix barré dans le flux produits, donc la remise n'est pas déduite — vérifie le panier. Remise grossiste −30 % dès 50 pièces avec le code GROSSISTE (non appliquée ici).",
-   "total_price": 11.0,
-   "pieces": 1,
-   "pieces_estimated": false,
-   "brands": [
-    "Ralph Lauren"
-   ],
-   "brand_sales": 1665,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 23.2,
-    "cost_per_piece": 11.0,
-    "effective_cost": 12.22,
-    "packaging": 0.4,
-    "urssaf": 3.11,
-    "net": 7.47,
-    "net_pct": 32.2,
-    "cost_ratio": 0.474,
-    "coefficient": 2.11,
-    "rule_one_third_ok": false
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 7.47,
-   "shipping_verified": true,
-   "shipping_source": "https://dhem-france.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0891/7686/7162/files/124966_vton_1.png?v=1796051184&width=480",
-   "track_key": "498be81eacc8",
-   "quality_level": "correct",
-   "clothing_grade": "A",
-   "clothing_grade_note": "état annoncé : Très bon état",
-   "id": "064d86d34c7b17af",
-   "score": 91,
-   "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
    "source": "Place Wholesale",
    "title": "Box – Pulls Ralph Lauren & Tommy femme 10",
    "url": "https://place-wholesale.com/products/box-pull-ralph-lauren-tommy-femme",
@@ -10805,7 +10765,7 @@
    "id": "66198685d1ed9508",
    "score": 94,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -10897,7 +10857,7 @@
    "id": "f240ef625dcbf6ad",
    "score": 73,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -10943,7 +10903,7 @@
    "id": "56a53d94125b4bdf",
    "score": 93,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-11"
@@ -10992,7 +10952,7 @@
    "id": "fb3e6d74e6ec534d",
    "score": 87,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11222,7 +11182,7 @@
    "id": "7e659b6d3845ca9c",
    "score": 86,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11268,7 +11228,7 @@
    "id": "c4595aebbc0d0684",
    "score": 69,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11407,7 +11367,7 @@
    "id": "03c239f965522cf3",
    "score": 77,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11453,7 +11413,7 @@
    "id": "eba61264f58f145d",
    "score": 74,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11551,7 +11511,7 @@
    "id": "e2b4fc7c910ee3cf",
    "score": 87,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11647,6 +11607,61 @@
    "matches_criteria": true
   },
   {
+   "source": "Place Wholesale",
+   "title": "Box – Tommy Hilfiger mix vintage x40",
+   "url": "https://place-wholesale.com/products/box-tommy-hilfiger-mix-vintage",
+   "price": 330.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
+   "total_price": 330.0,
+   "pieces": 40,
+   "pieces_estimated": false,
+   "brands": [
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1174,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 18.0,
+    "cost_per_piece": 8.25,
+    "effective_cost": 9.17,
+    "packaging": 0.4,
+    "urssaf": 2.41,
+    "net": 6.02,
+    "net_pct": 33.5,
+    "cost_ratio": 0.458,
+    "coefficient": 2.18,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 240.8,
+   "shipping_verified": true,
+   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-vintage-tommy-hilfiger-mix.jpg?v=1749202723&width=480",
+   "track_key": "b25d02fce86d",
+   "quality_level": "correct",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A",
+   "id": "a4fa851e4e9afb8c",
+   "score": 71,
+   "first_seen": "2026-12-12T08:17+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "price_drop": {
+    "from": 350.0,
+    "to": 330.0,
+    "date": "2026-12-12",
+    "pct": 6
+   },
+   "back_in_stock": {
+    "date": "2026-12-12"
+   }
+  },
+  {
    "source": "Vintage Wholesale Spain",
    "title": "MIX PANTALONES PARACHUTE ADIDAS 50 U",
    "url": "https://vintagewholesalespain.com/products/mix-pantalones-parachute-adidas",
@@ -11689,7 +11704,7 @@
    "id": "5ee8c53e9cd79ed7",
    "score": 69,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11735,7 +11750,7 @@
    "id": "376a4c57b8a977e2",
    "score": 74,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11875,6 +11890,58 @@
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
    "matches_criteria": true
+  },
+  {
+   "source": "Place Wholesale",
+   "title": "Box – Tommy Hilfiger mix vintage x20",
+   "url": "https://place-wholesale.com/products/box-tommy-hilfiger-mix-vintage",
+   "price": 170.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
+   "total_price": 170.0,
+   "pieces": 20,
+   "pieces_estimated": false,
+   "brands": [
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1174,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 18.0,
+    "cost_per_piece": 8.5,
+    "effective_cost": 9.44,
+    "packaging": 0.4,
+    "urssaf": 2.41,
+    "net": 5.74,
+    "net_pct": 31.9,
+    "cost_ratio": 0.472,
+    "coefficient": 2.12,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 114.8,
+   "shipping_verified": true,
+   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-vintage-tommy-hilfiger-mix.jpg?v=1749202723&width=480",
+   "track_key": "14c8fc8c9779",
+   "quality_level": "correct",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A",
+   "id": "21419f2f9c826e35",
+   "score": 77,
+   "first_seen": "2026-12-05T08:22+01:00",
+   "is_new": false,
+   "matches_criteria": true,
+   "price_drop": {
+    "from": 180.0,
+    "to": 170.0,
+    "date": "2026-12-12",
+    "pct": 6
+   }
   },
   {
    "source": "TAGZ",
@@ -12157,14 +12224,14 @@
   },
   {
    "source": "Place Wholesale",
-   "title": "Box – Tommy Hilfiger mix vintage x20",
+   "title": "Box – Tommy Hilfiger mix vintage x10",
    "url": "https://place-wholesale.com/products/box-tommy-hilfiger-mix-vintage",
-   "price": 180.0,
+   "price": 90.0,
    "shipping": 0.0,
    "import_taxes": 0.0,
    "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
-   "total_price": 180.0,
-   "pieces": 20,
+   "total_price": 90.0,
+   "pieces": 10,
    "pieces_estimated": false,
    "brands": [
     "Tommy Hilfiger"
@@ -12187,18 +12254,18 @@
    "priority_brand": true,
    "season": "mid",
    "avoid": false,
-   "net_total": 103.8,
+   "net_total": 51.9,
    "shipping_verified": true,
    "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-vintage-tommy-hilfiger-mix.jpg?v=1749202723&width=480",
-   "track_key": "14c8fc8c9779",
+   "track_key": "0ff21fb14c1e",
    "quality_level": "correct",
    "clothing_grade": "A",
    "clothing_grade_note": "description : 90 % grade A",
-   "id": "cfd71d313812d393",
-   "score": 72,
-   "first_seen": "2026-12-05T08:22+01:00",
-   "is_new": false,
+   "id": "04d60cf1352c7a7b",
+   "score": 80,
+   "first_seen": "2026-12-12T08:17+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -12290,7 +12357,7 @@
    "id": "962fb098c7246465",
    "score": 70,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -12429,7 +12496,7 @@
    "id": "da146ca2e589ed97",
    "score": 83,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -12475,7 +12542,7 @@
    "id": "b2e42035ea161cc4",
    "score": 83,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -12521,7 +12588,7 @@
    "id": "7604316c52a65034",
    "score": 66,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -12614,7 +12681,7 @@
    "id": "4c406786c33505be",
    "score": 64,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -12800,7 +12867,7 @@
    "id": "fc64b5cda826b6d0",
    "score": 70,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -13279,53 +13346,6 @@
     "date": "2026-12-11",
     "pct": 20
    }
-  },
-  {
-   "source": "Skull Wholesale",
-   "title": "Box Pantalons de marque · 15 ou 30 pcs 15",
-   "url": "https://skullwholesale.com/products/box-pantalons-de-marque",
-   "price": 99.0,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Tarif France publié selon le poids : 11,60 € jusqu'à 11 kg, 18 € de 11 à 20 kg, 27 € de 20 à 30 kg, 36 € de 30 à 40 kg, 45 € de 40 à 50 kg, 55,80 € au-delà ; offert dès 300 € (relevé 09/12/2026). La tranche est déduite du poids indiqué sur la fiche produit (peut différer du poids réel du colis).",
-   "total_price": 110.6,
-   "pieces": 30,
-   "pieces_estimated": false,
-   "brands": [
-    "marques non précisées"
-   ],
-   "brand_sales": 0,
-   "resale_basis": "estimation lot sans marque précise",
-   "margin": {
-    "resale": 15.0,
-    "cost_per_piece": 3.69,
-    "effective_cost": 4.1,
-    "packaging": 0.4,
-    "urssaf": 2.01,
-    "net": 8.49,
-    "net_pct": 56.6,
-    "cost_ratio": 0.246,
-    "coefficient": 4.07,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": false,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 254.7,
-   "shipping_verified": true,
-   "shipping_source": "https://skullwholesale.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0874/8466/2101/files/BIENTOT_EN_RUPTURE_2.png?v=1791564989&width=480",
-   "track_key": "5716e3c85bb5",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "ad114a4d37cded81",
-   "score": 32,
-   "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
-   "matches_criteria": true
   },
   {
    "source": "Premium Vintage Wholesale",
@@ -14036,6 +14056,53 @@
    "id": "86ec99faa8fc6c5f",
    "score": 19,
    "first_seen": "2026-12-09T18:28+01:00",
+   "is_new": false,
+   "matches_criteria": true
+  },
+  {
+   "source": "Skull Wholesale",
+   "title": "Box Pantalons de marque · 15 ou 30 pcs 15",
+   "url": "https://skullwholesale.com/products/box-pantalons-de-marque",
+   "price": 119.0,
+   "shipping": 11.6,
+   "import_taxes": 0.0,
+   "shipping_note": "Tarif France publié selon le poids : 11,60 € jusqu'à 11 kg, 18 € de 11 à 20 kg, 27 € de 20 à 30 kg, 36 € de 30 à 40 kg, 45 € de 40 à 50 kg, 55,80 € au-delà ; offert dès 300 € (relevé 09/12/2026). La tranche est déduite du poids indiqué sur la fiche produit (peut différer du poids réel du colis).",
+   "total_price": 130.6,
+   "pieces": 30,
+   "pieces_estimated": false,
+   "brands": [
+    "marques non précisées"
+   ],
+   "brand_sales": 0,
+   "resale_basis": "estimation lot sans marque précise",
+   "margin": {
+    "resale": 15.0,
+    "cost_per_piece": 4.35,
+    "effective_cost": 4.84,
+    "packaging": 0.4,
+    "urssaf": 2.01,
+    "net": 7.75,
+    "net_pct": 51.7,
+    "cost_ratio": 0.29,
+    "coefficient": 3.45,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": false,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 232.5,
+   "shipping_verified": true,
+   "shipping_source": "https://skullwholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0874/8466/2101/files/BIENTOT_EN_RUPTURE_2.png?v=1791564989&width=480",
+   "track_key": "5716e3c85bb5",
+   "quality_level": "bon",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "e3092c722f063a8d",
+   "score": 27,
+   "first_seen": "2026-12-11T08:16+01:00",
    "is_new": false,
    "matches_criteria": true
   },
@@ -16998,7 +17065,7 @@
    "id": "3d5e043f457a86f8",
    "score": 15,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17044,7 +17111,7 @@
    "id": "41c37efaec4bc86f",
    "score": 15,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17596,7 +17663,7 @@
    "id": "0fe92cc46197ba83",
    "score": 9,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17642,7 +17709,7 @@
    "id": "d0fb5de79757e13a",
    "score": 7,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17918,7 +17985,7 @@
    "id": "420b9409a204b74b",
    "score": 6,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17964,7 +18031,7 @@
    "id": "7d3433a6f2d44a74",
    "score": 6,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18194,7 +18261,7 @@
    "id": "4c3666676e2d4a62",
    "score": 6,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18240,7 +18307,7 @@
    "id": "834e93bed4d548cd",
    "score": 6,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18470,7 +18537,7 @@
    "id": "b5d2d71d66ca4d18",
    "score": 5,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18700,7 +18767,7 @@
    "id": "936e04150a1f310c",
    "score": 7,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18792,7 +18859,7 @@
    "id": "3d78f556a4bec4d5",
    "score": 12,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18838,7 +18905,7 @@
    "id": "a2667d2530302ef1",
    "score": 10,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18884,7 +18951,7 @@
    "id": "58110fdd7f7c26e9",
    "score": 10,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18930,7 +18997,7 @@
    "id": "66ea339984a115cc",
    "score": 10,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -19022,7 +19089,7 @@
    "id": "f5284cc263445872",
    "score": 10,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -19206,7 +19273,7 @@
    "id": "75e571cc6503fe4b",
    "score": 4,
    "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
