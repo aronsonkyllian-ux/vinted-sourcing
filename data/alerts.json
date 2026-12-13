@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T08:17+01:00",
+ "generated_at": "2026-12-13T08:13+01:00",
  "note": "Nouvelles offres depuis le dernier rafraîchissement qui correspondent aux critères (marque prioritaire du baromètre avec marge nette > 0, ou autre marque au-dessus du seuil de 3 € nets/pièce et règle du 1/3). Tri : marques prioritaires d'abord (par volume de ventes), répartition visée 80 % femme / 20 % homme. Aucune donnée n'est lue sur Vinted, Leboncoin ou eBay.",
  "gender_mix": {
   "femme": 0.8,
@@ -17,9 +17,9 @@
   "exclude_off_season": true,
   "note": "Règle paramétrable, calée sur les pratiques publiques des revendeurs : viser un coefficient revente/achat d'au moins x2 (cible courante, x2,5 à x3 étant l'idéal) et une marge nette d'au moins 3 € par pièce après port, emballage, 10 % d'invendus et URSSAF. Sources : FripDrop (coefficients constatés souvent entre x1,9 et x3,5 sur des box de marque), reseller20-ecosysteme.com (viser x2, idéalement x2,5 à x3), Revendor et Pikmatic (règle du tiers = niveau « top »). Les offres à marge nette ≤ 0 sont exclues. Le 1/3 n'est plus un filtre dur : c'est le niveau « top ». Tri : pièces de saison d'abord, puis marques du baromètre, puis marge nette."
  },
- "count": 10,
+ "count": 9,
  "by_gender": {
-  "femme": 7,
+  "femme": 6,
   "homme": 1,
   "mixte": 2
  },
@@ -185,58 +185,6 @@
   },
   {
    "source": "Vintage Wholesale Spain",
-   "title": "MIX JERSEYS TOMMY HILFIGER DE MUJER 10 pcs",
-   "url": "https://vintagewholesalespain.com/products/jerseys-tommy-hilfiger-mujer",
-   "price": 55.68,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Société espagnole (Vintage Wholesale Spain SL), livraison UE par DHL Parcel en 2 à 7 jours ouvrés ; frais calculés au panier, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Prix du flux public (marché Espagne) : vérifie le prix et la TVA au panier pour la France. Poids déclaré 3 kg : grille de référence 11.60 €.",
-   "total_price": 67.28,
-   "pieces": 10,
-   "pieces_estimated": false,
-   "brands": [
-    "Tommy Hilfiger"
-   ],
-   "brand_sales": 1174,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 18.0,
-    "cost_per_piece": 6.73,
-    "effective_cost": 7.48,
-    "packaging": 0.4,
-    "urssaf": 2.41,
-    "net": 7.71,
-    "net_pct": 42.8,
-    "cost_ratio": 0.374,
-    "coefficient": 2.68,
-    "rule_one_third_ok": false
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 77.1,
-   "shipping_verified": false,
-   "shipping_source": "https://vintagewholesalespain.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0606/8620/5085/files/01_01_concrete_pile_25c5d296-f0e8-4c95-91d7-58cbd911a88e.jpg?v=1781683513&width=480",
-   "track_key": "9beff9615418",
-   "quality_level": "bon",
-   "clothing_grade": "unknown",
-   "clothing_grade_note": "grade non précisé",
-   "id": "a4bdf34ac9fdd26b",
-   "score": 100,
-   "first_seen": "2026-12-09T18:28+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 69.6,
-    "to": 55.68,
-    "date": "2026-12-11",
-    "pct": 20
-   }
-  },
-  {
-   "source": "Vintage Wholesale Spain",
    "title": "MIX CHAQUETAS ESTILO CARHARTT 45 Kg",
    "url": "https://vintagewholesalespain.com/products/mix-chaquetas-estilo-carhartt",
    "price": 547.52,
@@ -289,6 +237,58 @@
    }
   },
   {
+   "source": "Vintage Wholesale Spain",
+   "title": "MIX JERSEYS TOMMY HILFIGER DE MUJER 10 pcs",
+   "url": "https://vintagewholesalespain.com/products/jerseys-tommy-hilfiger-mujer",
+   "price": 55.68,
+   "shipping": 11.6,
+   "import_taxes": 0.0,
+   "shipping_note": "Société espagnole (Vintage Wholesale Spain SL), livraison UE par DHL Parcel en 2 à 7 jours ouvrés ; frais calculés au panier, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Prix du flux public (marché Espagne) : vérifie le prix et la TVA au panier pour la France. Poids déclaré 3 kg : grille de référence 11.60 €.",
+   "total_price": 67.28,
+   "pieces": 10,
+   "pieces_estimated": false,
+   "brands": [
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1174,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 18.0,
+    "cost_per_piece": 6.73,
+    "effective_cost": 7.48,
+    "packaging": 0.4,
+    "urssaf": 2.41,
+    "net": 7.71,
+    "net_pct": 42.8,
+    "cost_ratio": 0.374,
+    "coefficient": 2.68,
+    "rule_one_third_ok": false
+   },
+   "gender": "femme",
+   "priority_brand": true,
+   "season": "in",
+   "avoid": false,
+   "net_total": 77.1,
+   "shipping_verified": false,
+   "shipping_source": "https://vintagewholesalespain.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0606/8620/5085/files/01_01_concrete_pile_25c5d296-f0e8-4c95-91d7-58cbd911a88e.jpg?v=1781683513&width=480",
+   "track_key": "9beff9615418",
+   "quality_level": "bon",
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé",
+   "id": "a4bdf34ac9fdd26b",
+   "score": 100,
+   "first_seen": "2026-12-09T18:28+01:00",
+   "is_new": false,
+   "matches_criteria": true,
+   "price_drop": {
+    "from": 69.6,
+    "to": 55.68,
+    "date": "2026-12-11",
+    "pct": 20
+   }
+  },
+  {
    "source": "United Vintage",
    "title": "CHRISTMAS DROP  100x Pull Branded Homme (FAST DISPATCH) X100 PIÈCES",
    "url": "https://united-vintage.com/products/autumn-drop-100x-pull-branded-homme-72h-dispatch",
@@ -332,58 +332,11 @@
    "id": "b4ae86a5c1434b9a",
    "score": 100,
    "first_seen": "2026-12-12T08:17+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-12"
    }
-  },
-  {
-   "source": "DHEM",
-   "title": "Jupe courte SANDRO Taille 34 / XS Marron 34 / XS",
-   "url": "https://dhem-france.com/products/sandro-140583",
-   "price": 6.0,
-   "shipping": 5.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Mondial Relay 5 € (Colissimo à domicile 9 €), offert dès 50 € (politique d'expédition et bandeau « Livraison gratuite dès 50€ », relevé 09/12/2026). Bandeau « −20 % sur les robes » vu le 09/12/2026 : aucun prix barré dans le flux produits, donc la remise n'est pas déduite — vérifie le panier. Remise grossiste −30 % dès 50 pièces avec le code GROSSISTE (non appliquée ici).",
-   "total_price": 11.0,
-   "pieces": 1,
-   "pieces_estimated": false,
-   "brands": [
-    "Sandro"
-   ],
-   "brand_sales": 204,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 45.0,
-    "cost_per_piece": 11.0,
-    "effective_cost": 12.22,
-    "packaging": 0.4,
-    "urssaf": 6.03,
-    "net": 26.35,
-    "net_pct": 58.6,
-    "cost_ratio": 0.244,
-    "coefficient": 4.09,
-    "rule_one_third_ok": true
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 26.35,
-   "shipping_verified": true,
-   "shipping_source": "https://dhem-france.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0891/7686/7162/files/140583_vton_1.png?v=1796985800&width=480",
-   "track_key": "46f2edb7de97",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "état annoncé : Très bon état",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "0bd50feb8a7d2487",
-   "score": 100,
-   "first_seen": "2026-12-12T08:17+01:00",
-   "is_new": true,
-   "matches_criteria": true
   },
   {
    "source": "Place Wholesale",
@@ -429,59 +382,10 @@
    "id": "c23fd742109165db",
    "score": 89,
    "first_seen": "2026-12-12T08:17+01:00",
-   "is_new": true,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-12"
-   }
-  },
-  {
-   "source": "Place Wholesale",
-   "title": "Box – Pulls Tommy Hilfiger femme vintage 10",
-   "url": "https://place-wholesale.com/products/box-pulls-tommy-hilfiger-femme",
-   "price": 75.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
-   "total_price": 75.0,
-   "pieces": 10,
-   "pieces_estimated": false,
-   "brands": [
-    "Tommy Hilfiger"
-   ],
-   "brand_sales": 1174,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 18.0,
-    "cost_per_piece": 7.5,
-    "effective_cost": 8.33,
-    "packaging": 0.4,
-    "urssaf": 2.41,
-    "net": 6.85,
-    "net_pct": 38.1,
-    "cost_ratio": 0.417,
-    "coefficient": 2.4,
-    "rule_one_third_ok": false
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 68.5,
-   "shipping_verified": true,
-   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-pulls-tommy-hilfiger-femme-vintage-grossiste.jpg?v=1789661649&width=480",
-   "track_key": "71909f0a85c9",
-   "quality_level": "correct",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 90 % grade A",
-   "id": "56a53d94125b4bdf",
-   "score": 93,
-   "first_seen": "2026-12-11T08:16+01:00",
    "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   },
   {
@@ -535,6 +439,55 @@
     "to": 278.4,
     "date": "2026-12-11",
     "pct": 20
+   }
+  },
+  {
+   "source": "Place Wholesale",
+   "title": "Box – Pulls Tommy Hilfiger femme vintage 10",
+   "url": "https://place-wholesale.com/products/box-pulls-tommy-hilfiger-femme",
+   "price": 75.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
+   "total_price": 75.0,
+   "pieces": 10,
+   "pieces_estimated": false,
+   "brands": [
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1174,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 18.0,
+    "cost_per_piece": 7.5,
+    "effective_cost": 8.33,
+    "packaging": 0.4,
+    "urssaf": 2.41,
+    "net": 6.85,
+    "net_pct": 38.1,
+    "cost_ratio": 0.417,
+    "coefficient": 2.4,
+    "rule_one_third_ok": false
+   },
+   "gender": "femme",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 68.5,
+   "shipping_verified": true,
+   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-pulls-tommy-hilfiger-femme-vintage-grossiste.jpg?v=1789661649&width=480",
+   "track_key": "71909f0a85c9",
+   "quality_level": "correct",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A",
+   "id": "56a53d94125b4bdf",
+   "score": 93,
+   "first_seen": "2026-12-11T08:16+01:00",
+   "is_new": false,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-11"
    }
   }
  ]
