@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:19+01:00",
+ "generated_at": "2026-12-15T08:14+01:00",
  "note": "Nouvelles offres depuis le dernier rafraîchissement qui correspondent aux critères (marque prioritaire du baromètre avec marge nette > 0, ou autre marque au-dessus du seuil de 3 € nets/pièce et règle du 1/3). Tri : marques prioritaires d'abord (par volume de ventes), répartition visée 80 % femme / 20 % homme. Aucune donnée n'est lue sur Vinted, Leboncoin ou eBay.",
  "gender_mix": {
   "femme": 0.8,
@@ -17,9 +17,9 @@
   "exclude_off_season": true,
   "note": "Règle paramétrable, calée sur les pratiques publiques des revendeurs : viser un coefficient revente/achat d'au moins x2 (cible courante, x2,5 à x3 étant l'idéal) et une marge nette d'au moins 3 € par pièce après port, emballage, 10 % d'invendus et URSSAF. Sources : FripDrop (coefficients constatés souvent entre x1,9 et x3,5 sur des box de marque), reseller20-ecosysteme.com (viser x2, idéalement x2,5 à x3), Revendor et Pikmatic (règle du tiers = niveau « top »). Les offres à marge nette ≤ 0 sont exclues. Le 1/3 n'est plus un filtre dur : c'est le niveau « top ». Tri : pièces de saison d'abord, puis marques du baromètre, puis marge nette."
  },
- "count": 9,
+ "count": 8,
  "by_gender": {
-  "femme": 6,
+  "femme": 5,
   "homme": 1,
   "mixte": 2
  },
@@ -439,55 +439,6 @@
     "to": 278.4,
     "date": "2026-12-11",
     "pct": 20
-   }
-  },
-  {
-   "source": "Place Wholesale",
-   "title": "Box – Pulls Tommy Hilfiger femme vintage 10",
-   "url": "https://place-wholesale.com/products/box-pulls-tommy-hilfiger-femme",
-   "price": 75.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
-   "total_price": 75.0,
-   "pieces": 10,
-   "pieces_estimated": false,
-   "brands": [
-    "Tommy Hilfiger"
-   ],
-   "brand_sales": 1174,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 18.0,
-    "cost_per_piece": 7.5,
-    "effective_cost": 8.33,
-    "packaging": 0.4,
-    "urssaf": 2.41,
-    "net": 6.85,
-    "net_pct": 38.1,
-    "cost_ratio": 0.417,
-    "coefficient": 2.4,
-    "rule_one_third_ok": false
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 68.5,
-   "shipping_verified": true,
-   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-pulls-tommy-hilfiger-femme-vintage-grossiste.jpg?v=1789661649&width=480",
-   "track_key": "71909f0a85c9",
-   "quality_level": "correct",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 90 % grade A",
-   "id": "56a53d94125b4bdf",
-   "score": 93,
-   "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-11"
    }
   }
  ]
