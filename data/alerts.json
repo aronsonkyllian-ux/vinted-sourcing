@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:14+01:00",
+ "generated_at": "2026-12-16T08:27+01:00",
  "note": "Nouvelles offres depuis le dernier rafraîchissement qui correspondent aux critères (marque prioritaire du baromètre avec marge nette > 0, ou autre marque au-dessus du seuil de 3 € nets/pièce et règle du 1/3). Tri : marques prioritaires d'abord (par volume de ventes), répartition visée 80 % femme / 20 % homme. Aucune donnée n'est lue sur Vinted, Leboncoin ou eBay.",
  "gender_mix": {
   "femme": 0.8,
@@ -17,9 +17,9 @@
   "exclude_off_season": true,
   "note": "Règle paramétrable, calée sur les pratiques publiques des revendeurs : viser un coefficient revente/achat d'au moins x2 (cible courante, x2,5 à x3 étant l'idéal) et une marge nette d'au moins 3 € par pièce après port, emballage, 10 % d'invendus et URSSAF. Sources : FripDrop (coefficients constatés souvent entre x1,9 et x3,5 sur des box de marque), reseller20-ecosysteme.com (viser x2, idéalement x2,5 à x3), Revendor et Pikmatic (règle du tiers = niveau « top »). Les offres à marge nette ≤ 0 sont exclues. Le 1/3 n'est plus un filtre dur : c'est le niveau « top ». Tri : pièces de saison d'abord, puis marques du baromètre, puis marge nette."
  },
- "count": 8,
+ "count": 9,
  "by_gender": {
-  "femme": 5,
+  "femme": 6,
   "homme": 1,
   "mixte": 2
  },
@@ -339,53 +339,52 @@
    }
   },
   {
-   "source": "Place Wholesale",
-   "title": "Box – Pulls Ralph Lauren & Tommy femme 40",
-   "url": "https://place-wholesale.com/products/box-pull-ralph-lauren-tommy-femme",
-   "price": 325.0,
-   "shipping": 0.0,
+   "source": "United Vintage",
+   "title": "Mix 20kg Pull Branded Femme 20 kg",
+   "url": "https://united-vintage.com/products/mix-20kg-pull-branded-femme",
+   "price": 169.95,
+   "shipping": 18.0,
    "import_taxes": 0.0,
-   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
-   "total_price": 325.0,
+   "shipping_note": "Expédition DPD ; frais calculés au paiement selon le pays, le poids et le transporteur, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 20 kg : grille de référence 18.00 €.",
+   "total_price": 187.95,
    "pieces": 40,
-   "pieces_estimated": false,
+   "pieces_estimated": true,
    "brands": [
-    "Ralph Lauren",
-    "Tommy Hilfiger"
+    "marques non précisées"
    ],
-   "brand_sales": 1665,
-   "resale_basis": "médiane Revendor",
+   "brand_sales": 0,
+   "resale_basis": "estimation lot sans marque précise",
    "margin": {
-    "resale": 20.6,
-    "cost_per_piece": 8.12,
-    "effective_cost": 9.03,
+    "resale": 15.0,
+    "cost_per_piece": 4.7,
+    "effective_cost": 5.22,
     "packaging": 0.4,
-    "urssaf": 2.76,
-    "net": 8.41,
-    "net_pct": 40.8,
-    "cost_ratio": 0.394,
-    "coefficient": 2.54,
-    "rule_one_third_ok": false
+    "urssaf": 2.01,
+    "net": 7.37,
+    "net_pct": 49.1,
+    "cost_ratio": 0.313,
+    "coefficient": 3.19,
+    "rule_one_third_ok": true
    },
    "gender": "femme",
-   "priority_brand": true,
-   "season": "mid",
+   "priority_brand": false,
+   "season": "in",
    "avoid": false,
-   "net_total": 336.4,
-   "shipping_verified": true,
-   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-pull-Ralph-Lauren-femme-grossiste.jpg?v=1781865846&width=480",
-   "track_key": "77fbc283e808",
+   "net_total": 294.8,
+   "shipping_verified": false,
+   "shipping_source": "https://www.united-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/mixpullfemme_1.png?v=1787835465&width=480",
+   "track_key": "0dd3ff933501",
    "quality_level": "bon",
    "clothing_grade": "A",
-   "clothing_grade_note": "description : 90 % grade A",
-   "id": "c23fd742109165db",
-   "score": 89,
-   "first_seen": "2026-12-12T08:17+01:00",
-   "is_new": false,
+   "clothing_grade_note": "description : 80 % grade A",
+   "id": "7bf37a8560a62688",
+   "score": 45,
+   "first_seen": "2026-12-16T08:27+01:00",
+   "is_new": true,
    "matches_criteria": true,
    "back_in_stock": {
-    "date": "2026-12-12"
+    "date": "2026-12-16"
    }
   },
   {
@@ -439,6 +438,56 @@
     "to": 278.4,
     "date": "2026-12-11",
     "pct": 20
+   }
+  },
+  {
+   "source": "Place Wholesale",
+   "title": "Box – Pulls Ralph Lauren & Tommy femme 40",
+   "url": "https://place-wholesale.com/products/box-pull-ralph-lauren-tommy-femme",
+   "price": 325.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
+   "total_price": 325.0,
+   "pieces": 40,
+   "pieces_estimated": false,
+   "brands": [
+    "Ralph Lauren",
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1665,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 20.6,
+    "cost_per_piece": 8.12,
+    "effective_cost": 9.03,
+    "packaging": 0.4,
+    "urssaf": 2.76,
+    "net": 8.41,
+    "net_pct": 40.8,
+    "cost_ratio": 0.394,
+    "coefficient": 2.54,
+    "rule_one_third_ok": false
+   },
+   "gender": "femme",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 336.4,
+   "shipping_verified": true,
+   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-pull-Ralph-Lauren-femme-grossiste.jpg?v=1781865846&width=480",
+   "track_key": "77fbc283e808",
+   "quality_level": "bon",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A",
+   "id": "c23fd742109165db",
+   "score": 89,
+   "first_seen": "2026-12-12T08:17+01:00",
+   "is_new": false,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-12"
    }
   }
  ]
