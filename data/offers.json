@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T08:13+01:00",
+ "generated_at": "2026-12-19T08:17+01:00",
  "budget": 100,
  "assumptions": {
   "packaging_per_item": 0.4,
@@ -129,13 +129,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 684.4,
-    "to": 547.52,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -182,13 +176,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 348.0,
-    "to": 278.4,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Authentique Vintage",
@@ -668,59 +656,6 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 406.0,
-    "to": 324.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
-  },
-  {
-   "source": "Authentique Vintage",
-   "title": "Déstockage - Pulls & Sweats de Marques Sport Ellesse, Reebok, Champion, Adidas - Lot de 50 pièces 50",
-   "url": "https://authentique-vintage.com/products/destockage-pulls-sweats-ellesse-reebok-champion-adidas",
-   "price": 250.0,
-   "shipping": 18.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 17.5 kg : grille de référence 18.00 €.",
-   "total_price": 268.0,
-   "pieces": 50,
-   "pieces_estimated": false,
-   "brands": [
-    "adidas"
-   ],
-   "brand_sales": 1362,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 20.0,
-    "cost_per_piece": 5.36,
-    "effective_cost": 5.96,
-    "packaging": 0.4,
-    "urssaf": 2.68,
-    "net": 10.96,
-    "net_pct": 54.8,
-    "cost_ratio": 0.268,
-    "coefficient": 3.73,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 548.0,
-   "shipping_verified": false,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/shootintpulldemarqueauthentiquevintage.jpg?v=1792662961&width=480",
-   "track_key": "9cec5dba7621",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "4eded5f1a804998f",
-   "score": 100,
-   "first_seen": "2026-11-26T08:03+01:00",
-   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -768,13 +703,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 232.0,
-    "to": 185.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "US Fripe",
@@ -924,13 +853,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 116.0,
-    "to": 92.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Authentique Vintage",
@@ -1023,13 +946,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 232.0,
-    "to": 185.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Ventor Box",
@@ -1166,7 +1083,7 @@
    "id": "e1418ece6c2652d5",
    "score": 100,
    "first_seen": "2026-12-18T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-18"
@@ -1216,13 +1133,7 @@
    "score": 99,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1856.0,
-    "to": 1484.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "United Vintage",
@@ -1374,7 +1285,7 @@
   },
   {
    "source": "United Vintage",
-   "title": "CHRISTMAS DROP 25x Pièces Pull Ralph Lauren Femme (FAST DIPSATCH) X25 PIÈCES",
+   "title": "CHRISTMAS DROP 25x Pièces Pull Ralph Lauren Femme (FAST DISPATCH) X25 PIÈCES",
    "url": "https://united-vintage.com/products/summer-drop-100x-pieces-pull-ralph-lauren-femme-48h-dispatch",
    "price": 174.95,
    "shipping": 18.0,
@@ -1409,22 +1320,19 @@
    "shipping_verified": false,
    "shipping_source": "https://www.united-vintage.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/pulllaurenfemme_8bcb5529-b81c-4de9-b9de-b8e057394cfa.png?v=1762789175&width=480",
-   "track_key": "e9b29ac03d8f",
+   "track_key": "3cd7986d724d",
    "quality_level": "bon",
    "clothing_grade": "A",
    "clothing_grade_note": "description/tags : grade A",
-   "id": "07ea64be8f82e434",
+   "id": "c5affa2a4fe9f8c5",
    "score": 100,
-   "first_seen": "2026-12-17T08:16+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-17"
-   }
+   "first_seen": "2026-12-19T08:17+01:00",
+   "is_new": true,
+   "matches_criteria": true
   },
   {
    "source": "United Vintage",
-   "title": "CHRISTMAS DROP 30x Pièces Pull Tommy Hilfiger Femme (FAST DIPSATCH) X30 PIÈCES",
+   "title": "CHRISTMAS DROP 30x Pièces Pull Tommy Hilfiger Femme (FAST DISPATCH) X30 PIÈCES",
    "url": "https://united-vintage.com/products/summer-drop-100x-pieces-pull-tommy-hilfiger-femme-48h-dispatch",
    "price": 164.95,
    "shipping": 18.0,
@@ -1458,14 +1366,14 @@
    "shipping_verified": false,
    "shipping_source": "https://www.united-vintage.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/THpullfemme_c0cef390-32da-40b6-ade7-76c764b1a2db.png?v=1766511409&width=480",
-   "track_key": "a74a3b49d638",
+   "track_key": "98058e41f0fb",
    "quality_level": "bon",
    "clothing_grade": "A",
    "clothing_grade_note": "description/tags : grade A",
-   "id": "647eb146c2635a94",
+   "id": "01c1b4e0b1685914",
    "score": 100,
-   "first_seen": "2026-12-09T18:28+01:00",
-   "is_new": false,
+   "first_seen": "2026-12-19T08:17+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -1558,13 +1466,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 754.0,
-    "to": 603.2,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -1610,13 +1512,7 @@
    "score": 99,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1392.0,
-    "to": 1113.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -1662,13 +1558,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 69.6,
-    "to": 55.68,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -1714,13 +1604,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 812.0,
-    "to": 649.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Authentique Vintage",
@@ -1813,13 +1697,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 406.0,
-    "to": 324.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Authentique Vintage",
@@ -3042,13 +2920,7 @@
    "score": 46,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 928.0,
-    "to": 742.4,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -3142,13 +3014,7 @@
    "score": 44,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1044.0,
-    "to": 835.2,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -3194,13 +3060,7 @@
    "score": 43,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 469.8,
-    "to": 375.84,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "United Vintage",
@@ -3240,8 +3100,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/mixpullfemme_1.png?v=1787835465&width=480",
    "track_key": "0dd3ff933501",
    "quality_level": "bon",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
+   "clothing_grade": "B",
+   "clothing_grade_note": "description : grade B/C",
    "id": "7bf37a8560a62688",
    "score": 45,
    "first_seen": "2026-12-16T08:27+01:00",
@@ -3387,13 +3247,7 @@
    "score": 44,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 232.0,
-    "to": 185.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -3485,13 +3339,7 @@
    "score": 41,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1160.0,
-    "to": 928.0,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -3537,13 +3385,7 @@
    "score": 40,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 522.0,
-    "to": 417.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Skull Wholesale",
@@ -3635,13 +3477,7 @@
    "score": 39,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1276.0,
-    "to": 1020.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -3687,13 +3523,7 @@
    "score": 37,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 580.0,
-    "to": 464.0,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -3739,13 +3569,7 @@
    "score": 36,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1392.0,
-    "to": 1113.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -3791,13 +3615,7 @@
    "score": 36,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1392.0,
-    "to": 1113.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -3843,13 +3661,7 @@
    "score": 36,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1392.0,
-    "to": 1113.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -3895,13 +3707,7 @@
    "score": 36,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 278.4,
-    "to": 222.72,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -3947,13 +3753,7 @@
    "score": 36,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 278.4,
-    "to": 222.72,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Skull Wholesale",
@@ -4045,13 +3845,7 @@
    "score": 35,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 626.4,
-    "to": 501.12,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -4097,13 +3891,7 @@
    "score": 35,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 626.4,
-    "to": 501.12,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -4149,13 +3937,7 @@
    "score": 35,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 626.4,
-    "to": 501.12,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -4195,12 +3977,12 @@
    "image": "https://cdn.shopify.com/s/files/1/0606/8620/5085/files/01_01_concrete_pile_af869e59-e0c8-4d21-a71a-fd23134b3022.jpg?v=1781690673&width=480",
    "track_key": "3e17eb1b6666",
    "quality_level": "correct",
-   "clothing_grade": "unknown",
-   "clothing_grade_note": "grade non précisé",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A",
    "id": "a6d4182380067d7c",
    "score": 35,
    "first_seen": "2026-12-18T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4333,12 +4115,12 @@
    "image": "https://cdn.shopify.com/s/files/1/0606/8620/5085/files/01_01_concrete_pile_af869e59-e0c8-4d21-a71a-fd23134b3022.jpg?v=1781690673&width=480",
    "track_key": "2a15138d2c4c",
    "quality_level": "correct",
-   "clothing_grade": "unknown",
-   "clothing_grade_note": "grade non précisé",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A",
    "id": "ba8d668e14ec83a7",
    "score": 31,
    "first_seen": "2026-12-18T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4471,12 +4253,12 @@
    "image": "https://cdn.shopify.com/s/files/1/0606/8620/5085/files/01_01_concrete_pile_af869e59-e0c8-4d21-a71a-fd23134b3022.jpg?v=1781690673&width=480",
    "track_key": "2edf59800b0f",
    "quality_level": "correct",
-   "clothing_grade": "unknown",
-   "clothing_grade_note": "grade non précisé",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A",
    "id": "24c0a08c00a712d4",
    "score": 31,
    "first_seen": "2026-12-18T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -5172,53 +4954,6 @@
   },
   {
    "source": "DHEM",
-   "title": "Jupe courte MAJE Taille 38 / M Noir 38 / M",
-   "url": "https://dhem-france.com/products/maje-149609",
-   "price": 6.0,
-   "shipping": 5.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Mondial Relay 5 € (Colissimo à domicile 9 €), offert dès 50 € (politique d'expédition et bandeau « Livraison gratuite dès 50€ », relevé 09/12/2026). Bandeau « −20 % sur les robes » vu le 09/12/2026 : aucun prix barré dans le flux produits, donc la remise n'est pas déduite — vérifie le panier. Remise grossiste −30 % dès 50 pièces avec le code GROSSISTE (non appliquée ici).",
-   "total_price": 11.0,
-   "pieces": 1,
-   "pieces_estimated": false,
-   "brands": [
-    "Maje"
-   ],
-   "brand_sales": 159,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 45.0,
-    "cost_per_piece": 11.0,
-    "effective_cost": 12.22,
-    "packaging": 0.4,
-    "urssaf": 6.03,
-    "net": 26.35,
-    "net_pct": 58.6,
-    "cost_ratio": 0.244,
-    "coefficient": 4.09,
-    "rule_one_third_ok": true
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 26.35,
-   "shipping_verified": true,
-   "shipping_source": "https://dhem-france.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0891/7686/7162/files/149609_vton_1.png?v=1796904723&width=480",
-   "track_key": "b5c412c01402",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "état annoncé : Très bon état",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "ce91ca15ae5ede1d",
-   "score": 100,
-   "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "DHEM",
    "title": "Jean ajusté (slim & skinny) SANDRO Taille 34 / XS Bleu 34 / XS",
    "url": "https://dhem-france.com/products/sandro-147666",
    "price": 8.0,
@@ -5360,53 +5095,6 @@
   },
   {
    "source": "Authentique Vintage",
-   "title": "Pantalons Carhartt - Lot 20, 50, 100 pièces | Carpenter, Double Knee & Work Pants 20",
-   "url": "https://authentique-vintage.com/products/pantalons-carhartt-lot-20-50-100-pieces-carpenter-double-knee-work-pants",
-   "price": 290.0,
-   "shipping": 9.9,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION.",
-   "total_price": 299.9,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Carhartt"
-   ],
-   "brand_sales": 441,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 27.0,
-    "cost_per_piece": 3.0,
-    "effective_cost": 3.33,
-    "packaging": 0.4,
-    "urssaf": 3.62,
-    "net": 19.65,
-    "net_pct": 72.8,
-    "cost_ratio": 0.111,
-    "coefficient": 9.0,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 1965.0,
-   "shipping_verified": false,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/lot-pantalons-carhartt-seconde-main.jpg?v=1794554776&width=480",
-   "track_key": "d8379ed2a30c",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 70 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "9bdbe676cc279fa9",
-   "score": 100,
-   "first_seen": "2026-12-06T12:36+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "Authentique Vintage",
    "title": "Chemises Chaps - Lot 20, 50, 100 pièces | Heritage by Ralph Lauren | Vintage 20",
    "url": "https://authentique-vintage.com/products/chemises-chaps-lot-20-50-100-pieces-heritage-by-ralph-lauren-vintage-grade-a",
    "price": 60.0,
@@ -5500,53 +5188,6 @@
    "matches_criteria": true
   },
   {
-   "source": "Authentique Vintage",
-   "title": "Pantalons Carhartt - Lot 20, 50, 100 pièces | Carpenter, Double Knee & Work Pants 50",
-   "url": "https://authentique-vintage.com/products/pantalons-carhartt-lot-20-50-100-pieces-carpenter-double-knee-work-pants",
-   "price": 725.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € (source : https://authentique-vintage.com/policies/shipping-policy, relevé 09/12/2026).",
-   "total_price": 725.0,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Carhartt"
-   ],
-   "brand_sales": 441,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 27.0,
-    "cost_per_piece": 7.25,
-    "effective_cost": 8.06,
-    "packaging": 0.4,
-    "urssaf": 3.62,
-    "net": 14.93,
-    "net_pct": 55.3,
-    "cost_ratio": 0.269,
-    "coefficient": 3.72,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 1493.0,
-   "shipping_verified": true,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/lot-pantalons-carhartt-seconde-main.jpg?v=1794554776&width=480",
-   "track_key": "728cfc51a003",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 70 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "f5579c1659333b8f",
-   "score": 94,
-   "first_seen": "2026-12-06T12:36+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
    "source": "Vintage Wholesale Spain",
    "title": "MIX PANTALONES CHINOS DE MARCA 100 Kg",
    "url": "https://vintagewholesalespain.com/products/mix-pantalones-chinos-de-marca",
@@ -5592,13 +5233,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 696.0,
-    "to": 556.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -5646,13 +5281,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 290.0,
-    "to": 232.0,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "US Fripe",
@@ -5706,59 +5335,6 @@
    "first_seen": "2026-12-09T08:09+01:00",
    "is_new": false,
    "matches_criteria": true
-  },
-  {
-   "source": "French Pick",
-   "title": "JEAN LEVI'S 501 VINTAGE",
-   "url": "https://french-pick.com/products/jean-levis-501-15kg-vintage",
-   "price": 240.0,
-   "shipping": 18.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Politique d'expédition : « les frais de livraison peuvent varier », calculés à l'étape du paiement, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 15 kg : grille de référence 18.00 €.",
-   "total_price": 258.0,
-   "pieces": 501,
-   "pieces_estimated": false,
-   "brands": [
-    "Levi's"
-   ],
-   "brand_sales": 1353,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 17.0,
-    "cost_per_piece": 0.51,
-    "effective_cost": 0.57,
-    "packaging": 0.4,
-    "urssaf": 2.28,
-    "net": 13.75,
-    "net_pct": 80.9,
-    "cost_ratio": 0.03,
-    "coefficient": 33.01,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 6888.75,
-   "shipping_verified": false,
-   "shipping_source": "https://french-pick.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/Jean_Levi_s_501_vintage_site_c66e92a0-5179-4865-bfa1-f6af2e92fc96.jpg?v=1775654306&width=480",
-   "track_key": "53632234eb62",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description/tags : grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "dadcf57a26fde0e5",
-   "score": 100,
-   "first_seen": "2026-12-06T12:36+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 270.0,
-    "to": 240.0,
-    "date": "2026-12-16",
-    "pct": 11
-   }
   },
   {
    "source": "Authentique Vintage",
@@ -5903,7 +5479,7 @@
   },
   {
    "source": "United Vintage",
-   "title": "CHRISTMAS DROP 50x Pièces Polo Branded (FAST DIPSATCH) X50 PIÈCES",
+   "title": "CHRISTMAS DROP 50x Pièces Polo Branded (FAST DISPATCH) X50 PIÈCES",
    "url": "https://united-vintage.com/products/summer-drop-100x-pieces-polo-branded-48h-dispatch",
    "price": 219.95,
    "shipping": 27.0,
@@ -5937,23 +5513,20 @@
    "shipping_verified": false,
    "shipping_source": "https://www.united-vintage.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/CopiedeCopiedeCopiedeCopiedeCopiedeCopiedevesteendaim_1.png?v=1773670704&width=480",
-   "track_key": "aad386559dc9",
+   "track_key": "2b322933c54d",
    "quality_level": "top",
    "clothing_grade": "A",
    "clothing_grade_note": "description/tags : grade A",
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "d49b10cd21ed93e3",
+   "id": "e9a9e93aa60da8ee",
    "score": 100,
-   "first_seen": "2026-12-17T08:16+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-17"
-   }
+   "first_seen": "2026-12-19T08:17+01:00",
+   "is_new": true,
+   "matches_criteria": true
   },
   {
    "source": "United Vintage",
-   "title": "CHRISTMAS DROP 50x Pièces Chemise Branded (FAST DIPSATCH) X50 PIÈCES",
+   "title": "CHRISTMAS DROP 50x Pièces Chemise Branded (FAST DISPATCH) X50 PIÈCES",
    "url": "https://united-vintage.com/products/summer-drop-100x-pieces-chemise-branded",
    "price": 229.95,
    "shipping": 18.0,
@@ -5987,15 +5560,15 @@
    "shipping_verified": false,
    "shipping_source": "https://www.united-vintage.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/chemisebranded.png?v=1787830581&width=480",
-   "track_key": "00c5bb48c6dc",
+   "track_key": "41704a7679ff",
    "quality_level": "top",
    "clothing_grade": "A",
    "clothing_grade_note": "description/tags : grade A",
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "4cf25484a21787fe",
+   "id": "2e060670842acadc",
    "score": 100,
-   "first_seen": "2026-12-09T18:28+01:00",
-   "is_new": false,
+   "first_seen": "2026-12-19T08:17+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -6185,13 +5758,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 232.0,
-    "to": 185.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -6239,13 +5806,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 116.0,
-    "to": 92.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Box Market",
@@ -6868,13 +6429,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 348.0,
-    "to": 278.4,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -6921,13 +6476,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 812.0,
-    "to": 649.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "TAGZ",
@@ -7021,13 +6570,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 464.0,
-    "to": 371.2,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Box Market",
@@ -7170,13 +6713,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 609.0,
-    "to": 487.2,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -7223,13 +6760,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 261.0,
-    "to": 208.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vinqa",
@@ -7280,7 +6811,7 @@
   },
   {
    "source": "United Vintage",
-   "title": "CHRISTMAS DROP 50x Pièces Tee-Shirt Branded (FAST DIPSATCH) X50 PIÈCES",
+   "title": "CHRISTMAS DROP 50x Pièces Tee-Shirt Branded (FAST DISPATCH) X50 PIÈCES",
    "url": "https://united-vintage.com/products/summer-drop-50x-pieces-tee-shirt-branded-48h-dispatch",
    "price": 189.95,
    "shipping": 11.6,
@@ -7314,15 +6845,15 @@
    "shipping_verified": false,
    "shipping_source": "https://www.united-vintage.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/CopiedeCopiedeCopiedeCopiedeCopiedeCopiedeCopiedevesteendaim.png?v=1773509128&width=480",
-   "track_key": "500d6014daa0",
+   "track_key": "ce7a1e409265",
    "quality_level": "top",
    "clothing_grade": "A",
    "clothing_grade_note": "description/tags : grade A",
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "9326db2334aa931a",
+   "id": "055be918d3aae3ba",
    "score": 100,
-   "first_seen": "2026-12-09T18:28+01:00",
-   "is_new": false,
+   "first_seen": "2026-12-19T08:17+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -7465,13 +6996,7 @@
    "score": 95,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 348.0,
-    "to": 278.4,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "United Vintage",
@@ -7565,13 +7090,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 116.0,
-    "to": 92.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vinqa",
@@ -7756,13 +7275,7 @@
    "score": 94,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1276.0,
-    "to": 1020.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Italian Vintage Wholesale",
@@ -7995,13 +7508,7 @@
    "score": 65,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 2610.0,
-    "to": 2088.0,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Authentique Vintage",
@@ -8099,7 +7606,7 @@
   },
   {
    "source": "United Vintage",
-   "title": "CHRISTMAS DROP 25x Pièces Chemise Tommy Hilfiger (FAST DIPSATCH) X25 PIÈCES",
+   "title": "CHRISTMAS DROP 25x Pièces Chemise Tommy Hilfiger (FAST DISPATCH) X25 PIÈCES",
    "url": "https://united-vintage.com/products/june-drop-100x-pieces-chemise-tommy-hilfiger",
    "price": 174.95,
    "shipping": 11.6,
@@ -8134,18 +7641,15 @@
    "shipping_verified": false,
    "shipping_source": "https://www.united-vintage.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/CopiedeCopiedeCopiedeCopiedeCopiedeCopiedeCopiedeCopiedeCopiedevesteendaim.png?v=1773509784&width=480",
-   "track_key": "dad4bfd67844",
+   "track_key": "fc3b9ac9a911",
    "quality_level": "bon",
    "clothing_grade": "A",
    "clothing_grade_note": "description/tags : grade A",
-   "id": "90da902c5c7175e7",
+   "id": "9f3ce44f369805cc",
    "score": 92,
-   "first_seen": "2026-12-17T08:16+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-17"
-   }
+   "first_seen": "2026-12-19T08:17+01:00",
+   "is_new": true,
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -8191,63 +7695,7 @@
    "score": 93,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 545.2,
-    "to": 436.16,
-    "date": "2026-12-11",
-    "pct": 20
-   }
-  },
-  {
-   "source": "Place Wholesale",
-   "title": "Box – Pulls Ralph Lauren & Tommy femme 40",
-   "url": "https://place-wholesale.com/products/box-pull-ralph-lauren-tommy-femme",
-   "price": 325.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
-   "total_price": 325.0,
-   "pieces": 40,
-   "pieces_estimated": false,
-   "brands": [
-    "Ralph Lauren",
-    "Tommy Hilfiger"
-   ],
-   "brand_sales": 1665,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 20.6,
-    "cost_per_piece": 8.12,
-    "effective_cost": 9.03,
-    "packaging": 0.4,
-    "urssaf": 2.76,
-    "net": 8.41,
-    "net_pct": 40.8,
-    "cost_ratio": 0.394,
-    "coefficient": 2.54,
-    "rule_one_third_ok": false
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 336.4,
-   "shipping_verified": true,
-   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-pull-Ralph-Lauren-femme-grossiste.jpg?v=1781865846&width=480",
-   "track_key": "77fbc283e808",
-   "quality_level": "bon",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 90 % grade A",
-   "id": "c23fd742109165db",
-   "score": 89,
-   "first_seen": "2026-12-12T08:17+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-12"
-   }
+   "matches_criteria": true
   },
   {
    "source": "TAGZ",
@@ -8339,13 +7787,7 @@
    "score": 94,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 174.0,
-    "to": 139.2,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -8391,13 +7833,7 @@
    "score": 87,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 185.6,
-    "to": 148.48,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -8443,13 +7879,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 145.0,
-    "to": 116.0,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vinqa",
@@ -8649,6 +8079,55 @@
    "matches_criteria": true
   },
   {
+   "source": "Place Wholesale",
+   "title": "Box – Pulls Tommy Hilfiger femme vintage 40",
+   "url": "https://place-wholesale.com/products/box-pulls-tommy-hilfiger-femme",
+   "price": 270.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
+   "total_price": 270.0,
+   "pieces": 40,
+   "pieces_estimated": false,
+   "brands": [
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1174,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 18.0,
+    "cost_per_piece": 6.75,
+    "effective_cost": 7.5,
+    "packaging": 0.4,
+    "urssaf": 2.41,
+    "net": 7.69,
+    "net_pct": 42.7,
+    "cost_ratio": 0.375,
+    "coefficient": 2.67,
+    "rule_one_third_ok": false
+   },
+   "gender": "femme",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 307.6,
+   "shipping_verified": true,
+   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-pulls-tommy-hilfiger-femme-vintage-grossiste.jpg?v=1789661649&width=480",
+   "track_key": "f9c94b205546",
+   "quality_level": "bon",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A",
+   "id": "f7d621d82532d907",
+   "score": 85,
+   "first_seen": "2026-12-19T08:17+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-19"
+   }
+  },
+  {
    "source": "Vintage Wholesale Spain",
    "title": "MIX TOMMY HILFIGER 100 Kg",
    "url": "https://vintagewholesalespain.com/products/mix-tommy-hilfiger",
@@ -8692,13 +8171,7 @@
    "score": 80,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1624.0,
-    "to": 1299.2,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -8744,13 +8217,7 @@
    "score": 88,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 278.4,
-    "to": 222.72,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -8796,13 +8263,7 @@
    "score": 86,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 626.4,
-    "to": 501.12,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "TAGZ",
@@ -8994,7 +8455,7 @@
    "id": "80c1be2422f08244",
    "score": 94,
    "first_seen": "2026-12-18T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-18"
@@ -9044,13 +8505,7 @@
    "score": 99,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 580.0,
-    "to": 464.0,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Authentique Vintage",
@@ -9142,52 +8597,6 @@
    "id": "c6e36da171de036b",
    "score": 86,
    "first_seen": "2026-12-06T12:36+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "French Pick",
-   "title": "JEAN LEVI'S MIXTE MODERNE",
-   "url": "https://french-pick.com/products/jean-levis-15kg-moderne",
-   "price": 180.0,
-   "shipping": 18.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Politique d'expédition : « les frais de livraison peuvent varier », calculés à l'étape du paiement, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 15 kg : grille de référence 18.00 €.",
-   "total_price": 198.0,
-   "pieces": 30,
-   "pieces_estimated": true,
-   "brands": [
-    "Levi's"
-   ],
-   "brand_sales": 1353,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 17.0,
-    "cost_per_piece": 6.6,
-    "effective_cost": 7.33,
-    "packaging": 0.4,
-    "urssaf": 2.28,
-    "net": 6.99,
-    "net_pct": 41.1,
-    "cost_ratio": 0.388,
-    "coefficient": 2.58,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 209.7,
-   "shipping_verified": false,
-   "shipping_source": "https://french-pick.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/Jean_levi_s_mixte_moderne_site.jpg?v=1775728027&width=480",
-   "track_key": "2d27d01e7a69",
-   "quality_level": "bon",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description/tags : grade A",
-   "id": "8b56c5ee7c5b0506",
-   "score": 86,
-   "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
    "matches_criteria": true
   },
@@ -9379,13 +8788,7 @@
    "score": 86,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 348.0,
-    "to": 278.4,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "TAGZ",
@@ -10271,7 +9674,7 @@
   },
   {
    "source": "United Vintage",
-   "title": "CHRISTMAS DROP 10KG Veste Branded (FAST DIPSATCH) 10 kg",
+   "title": "CHRISTMAS DROP 10KG Veste Branded (FAST DISPATCH) 10 kg",
    "url": "https://united-vintage.com/products/summer-drop-50x-pieces-veste-branded",
    "price": 179.95,
    "shipping": 11.6,
@@ -10305,61 +9708,60 @@
    "shipping_verified": false,
    "shipping_source": "https://www.united-vintage.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/CopiedeCopiedebarbour_7c52af2f-322c-4a9d-873e-12b8d37bc01d.png?v=1773577815&width=480",
-   "track_key": "7137482e33c3",
+   "track_key": "b95bf25dba8b",
    "quality_level": "correct",
    "clothing_grade": "A",
    "clothing_grade_note": "description/tags : grade A",
-   "id": "8cdf9860cf5c0177",
+   "id": "d52d511fde1f1756",
    "score": 64,
-   "first_seen": "2026-12-09T18:28+01:00",
-   "is_new": false,
+   "first_seen": "2026-12-19T08:17+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
-   "source": "Place Wholesale",
-   "title": "Box – Pulls Ralph Lauren & Tommy femme 20",
-   "url": "https://place-wholesale.com/products/box-pull-ralph-lauren-tommy-femme",
-   "price": 170.0,
-   "shipping": 0.0,
+   "source": "United Vintage",
+   "title": "CHRISTMAS DROP 10KG Veste Crazy Colour (FAST DISPATCH) 10 Kg",
+   "url": "https://united-vintage.com/products/autumn-drop-25x-pieces-veste-crazy-colour-48h-dispatch",
+   "price": 179.95,
+   "shipping": 11.6,
    "import_taxes": 0.0,
-   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
-   "total_price": 170.0,
+   "shipping_note": "Expédition DPD ; frais calculés au paiement selon le pays, le poids et le transporteur, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 10 kg : grille de référence 11.60 €.",
+   "total_price": 191.55,
    "pieces": 20,
-   "pieces_estimated": false,
+   "pieces_estimated": true,
    "brands": [
-    "Ralph Lauren",
-    "Tommy Hilfiger"
+    "The North Face"
    ],
-   "brand_sales": 1665,
+   "brand_sales": 414,
    "resale_basis": "médiane Revendor",
    "margin": {
-    "resale": 20.6,
-    "cost_per_piece": 8.5,
-    "effective_cost": 9.44,
+    "resale": 22.0,
+    "cost_per_piece": 9.58,
+    "effective_cost": 10.64,
     "packaging": 0.4,
-    "urssaf": 2.76,
-    "net": 8.0,
-    "net_pct": 38.8,
-    "cost_ratio": 0.413,
-    "coefficient": 2.42,
+    "urssaf": 2.95,
+    "net": 8.01,
+    "net_pct": 36.4,
+    "cost_ratio": 0.435,
+    "coefficient": 2.3,
     "rule_one_third_ok": false
    },
-   "gender": "femme",
+   "gender": "mixte",
    "priority_brand": true,
    "season": "mid",
    "avoid": false,
-   "net_total": 160.0,
-   "shipping_verified": true,
-   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-pull-Ralph-Lauren-femme-grossiste.jpg?v=1781865846&width=480",
-   "track_key": "a36af0a6c4dd",
+   "net_total": 160.2,
+   "shipping_verified": false,
+   "shipping_source": "https://www.united-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/crazyjacket.png?v=1787481818&width=480",
+   "track_key": "5a942caafa84",
    "quality_level": "correct",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 90 % grade A",
-   "id": "7c1ebab5c08f5cb3",
-   "score": 94,
-   "first_seen": "2026-12-09T18:28+01:00",
-   "is_new": false,
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé",
+   "id": "7327603100da8384",
+   "score": 64,
+   "first_seen": "2026-12-19T08:17+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -10411,53 +9813,51 @@
    "matches_criteria": true
   },
   {
-   "source": "United Vintage",
-   "title": "CHRISTMAS DROP 10KG Veste Crazy Colour (FAST DIPSATCH) 10 Kg",
-   "url": "https://united-vintage.com/products/autumn-drop-25x-pieces-veste-crazy-colour-48h-dispatch",
-   "price": 179.95,
-   "shipping": 18.0,
+   "source": "Place Wholesale",
+   "title": "Box – Pulls Ralph Lauren & Tommy femme 40",
+   "url": "https://place-wholesale.com/products/box-pull-ralph-lauren-tommy-femme",
+   "price": 350.0,
+   "shipping": 0.0,
    "import_taxes": 0.0,
-   "shipping_note": "Expédition DPD ; frais calculés au paiement selon le pays, le poids et le transporteur, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 17 kg : grille de référence 18.00 €.",
-   "total_price": 197.95,
-   "pieces": 20,
-   "pieces_estimated": true,
+   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
+   "total_price": 350.0,
+   "pieces": 40,
+   "pieces_estimated": false,
    "brands": [
-    "The North Face"
+    "Ralph Lauren",
+    "Tommy Hilfiger"
    ],
-   "brand_sales": 414,
+   "brand_sales": 1665,
    "resale_basis": "médiane Revendor",
    "margin": {
-    "resale": 22.0,
-    "cost_per_piece": 9.9,
-    "effective_cost": 11.0,
+    "resale": 20.6,
+    "cost_per_piece": 8.75,
+    "effective_cost": 9.72,
     "packaging": 0.4,
-    "urssaf": 2.95,
-    "net": 7.65,
-    "net_pct": 34.8,
-    "cost_ratio": 0.45,
-    "coefficient": 2.22,
+    "urssaf": 2.76,
+    "net": 7.72,
+    "net_pct": 37.5,
+    "cost_ratio": 0.425,
+    "coefficient": 2.35,
     "rule_one_third_ok": false
    },
-   "gender": "mixte",
+   "gender": "femme",
    "priority_brand": true,
    "season": "mid",
    "avoid": false,
-   "net_total": 153.0,
-   "shipping_verified": false,
-   "shipping_source": "https://www.united-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/crazyjacket.png?v=1787481818&width=480",
-   "track_key": "44c865f59fd4",
+   "net_total": 308.8,
+   "shipping_verified": true,
+   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-pull-Ralph-Lauren-femme-grossiste.jpg?v=1781865846&width=480",
+   "track_key": "77fbc283e808",
    "quality_level": "correct",
-   "clothing_grade": "unknown",
-   "clothing_grade_note": "grade non précisé",
-   "id": "423584bb61fcf39b",
-   "score": 61,
-   "first_seen": "2026-12-17T08:16+01:00",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A",
+   "id": "37a57b0213b4be0d",
+   "score": 84,
+   "first_seen": "2026-12-12T08:17+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-17"
-   }
+   "matches_criteria": true
   },
   {
    "source": "US Fripe",
@@ -10513,8 +9913,55 @@
    "matches_criteria": true
   },
   {
+   "source": "Place Wholesale",
+   "title": "Box – Pulls Ralph Lauren & Tommy femme 20",
+   "url": "https://place-wholesale.com/products/box-pull-ralph-lauren-tommy-femme",
+   "price": 180.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
+   "total_price": 180.0,
+   "pieces": 20,
+   "pieces_estimated": false,
+   "brands": [
+    "Ralph Lauren",
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1665,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 20.6,
+    "cost_per_piece": 9.0,
+    "effective_cost": 10.0,
+    "packaging": 0.4,
+    "urssaf": 2.76,
+    "net": 7.44,
+    "net_pct": 36.1,
+    "cost_ratio": 0.437,
+    "coefficient": 2.29,
+    "rule_one_third_ok": false
+   },
+   "gender": "femme",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 148.8,
+   "shipping_verified": true,
+   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-pull-Ralph-Lauren-femme-grossiste.jpg?v=1781865846&width=480",
+   "track_key": "a36af0a6c4dd",
+   "quality_level": "correct",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A",
+   "id": "a0f95b67dc9effe2",
+   "score": 89,
+   "first_seen": "2026-12-09T18:28+01:00",
+   "is_new": false,
+   "matches_criteria": true
+  },
+  {
    "source": "United Vintage",
-   "title": "CHRISTMAS DROP 10KG Pantalon Carpenter Branded (FAST DIPSATCH) 10 kg",
+   "title": "CHRISTMAS DROP 10KG Pantalon Carpenter Branded (FAST DISPATCH) 10 kg",
    "url": "https://united-vintage.com/products/mix-10kg-branded-pantalon-cargo-carpenter",
    "price": 174.95,
    "shipping": 11.6,
@@ -10549,14 +9996,14 @@
    "shipping_verified": false,
    "shipping_source": "https://www.united-vintage.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/Mix-10kg-Carpenter-Pantalon-United-Vintage-54270299668813.png?v=1754551876&width=480",
-   "track_key": "237328db4f6b",
+   "track_key": "358223798eca",
    "quality_level": "correct",
    "clothing_grade": "unknown",
    "clothing_grade_note": "grade non précisé",
-   "id": "a47cfa52ff39fa93",
+   "id": "097a0d3c840bef7d",
    "score": 64,
-   "first_seen": "2026-12-09T18:28+01:00",
-   "is_new": false,
+   "first_seen": "2026-12-19T08:17+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -10699,6 +10146,56 @@
   },
   {
    "source": "Place Wholesale",
+   "title": "Box – Pulls Ralph Lauren & Tommy femme 10",
+   "url": "https://place-wholesale.com/products/box-pull-ralph-lauren-tommy-femme",
+   "price": 95.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
+   "total_price": 95.0,
+   "pieces": 10,
+   "pieces_estimated": false,
+   "brands": [
+    "Ralph Lauren",
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1665,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 20.6,
+    "cost_per_piece": 9.5,
+    "effective_cost": 10.56,
+    "packaging": 0.4,
+    "urssaf": 2.76,
+    "net": 6.88,
+    "net_pct": 33.4,
+    "cost_ratio": 0.461,
+    "coefficient": 2.17,
+    "rule_one_third_ok": false
+   },
+   "gender": "femme",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 68.8,
+   "shipping_verified": true,
+   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-pull-Ralph-Lauren-femme-grossiste.jpg?v=1781865846&width=480",
+   "track_key": "3983467edd01",
+   "quality_level": "correct",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A",
+   "id": "ff8ac915e8e03a87",
+   "score": 93,
+   "first_seen": "2026-12-19T08:17+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "source": "Place Wholesale",
    "title": "Box – Pulls Tommy Hilfiger femme vintage 10",
    "url": "https://place-wholesale.com/products/box-pulls-tommy-hilfiger-femme",
    "price": 75.0,
@@ -10740,7 +10237,7 @@
    "id": "56a53d94125b4bdf",
    "score": 93,
    "first_seen": "2026-12-18T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-18"
@@ -11390,13 +10887,7 @@
    "score": 100,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 69.6,
-    "to": 55.68,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -11779,52 +11270,6 @@
    "matches_criteria": true
   },
   {
-   "source": "French Pick",
-   "title": "JEAN LEVI'S COUPE DROITE VINTAGE",
-   "url": "https://french-pick.com/products/jean-levis-coupe-droite-vintage-15kg",
-   "price": 210.0,
-   "shipping": 18.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Politique d'expédition : « les frais de livraison peuvent varier », calculés à l'étape du paiement, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 15 kg : grille de référence 18.00 €.",
-   "total_price": 228.0,
-   "pieces": 30,
-   "pieces_estimated": true,
-   "brands": [
-    "Levi's"
-   ],
-   "brand_sales": 1353,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 17.0,
-    "cost_per_piece": 7.6,
-    "effective_cost": 8.44,
-    "packaging": 0.4,
-    "urssaf": 2.28,
-    "net": 5.88,
-    "net_pct": 34.6,
-    "cost_ratio": 0.447,
-    "coefficient": 2.24,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 176.4,
-   "shipping_verified": false,
-   "shipping_source": "https://french-pick.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/Jean_levi_s_coupe_droite_vintage_site.jpg?v=1775659496&width=480",
-   "track_key": "d2f30a5fe2a5",
-   "quality_level": "correct",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description/tags : grade A",
-   "id": "36c028d41c728836",
-   "score": 73,
-   "first_seen": "2026-12-02T08:13+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
    "source": "Place Wholesale",
    "title": "Box – Tommy Hilfiger mix vintage x20",
    "url": "https://place-wholesale.com/products/box-tommy-hilfiger-mix-vintage",
@@ -11920,52 +11365,6 @@
    "clothing_grade_note": "grade non précisé",
    "id": "860c86556bc1c704",
    "score": 74,
-   "first_seen": "2026-11-26T16:29+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "French Pick",
-   "title": "VESTE EN JEAN LEVI'S, LEE, WRANGLER",
-   "url": "https://french-pick.com/products/veste-en-jean-levis-lee-wrangler-20kg-mix",
-   "price": 300.0,
-   "shipping": 18.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Politique d'expédition : « les frais de livraison peuvent varier », calculés à l'étape du paiement, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 20 kg : grille de référence 18.00 €.",
-   "total_price": 318.0,
-   "pieces": 40,
-   "pieces_estimated": true,
-   "brands": [
-    "Levi's"
-   ],
-   "brand_sales": 1353,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 17.0,
-    "cost_per_piece": 7.95,
-    "effective_cost": 8.83,
-    "packaging": 0.4,
-    "urssaf": 2.28,
-    "net": 5.49,
-    "net_pct": 32.3,
-    "cost_ratio": 0.468,
-    "coefficient": 2.14,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 219.6,
-   "shipping_verified": false,
-   "shipping_source": "https://french-pick.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/Veste_en_jean_Levi_s_Lee_Wrangler_mix_site_2.jpg?v=1780395216&width=480",
-   "track_key": "c45572b0f2d6",
-   "quality_level": "correct",
-   "clothing_grade": "mix",
-   "clothing_grade_note": "description : grade A et B",
-   "id": "8ef3c2c6b6f0b94a",
-   "score": 67,
    "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
    "matches_criteria": true
@@ -12756,13 +12155,7 @@
    "score": 29,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 2320.0,
-    "to": 1856.0,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -12809,13 +12202,7 @@
    "score": 29,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1392.0,
-    "to": 1113.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -12862,13 +12249,7 @@
    "score": 29,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1160.0,
-    "to": 928.0,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -12915,13 +12296,7 @@
    "score": 29,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1160.0,
-    "to": 928.0,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -12968,13 +12343,7 @@
    "score": 29,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 580.0,
-    "to": 464.0,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -13021,13 +12390,7 @@
    "score": 29,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 638.0,
-    "to": 510.4,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -13074,13 +12437,7 @@
    "score": 27,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 348.0,
-    "to": 278.4,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -13127,13 +12484,7 @@
    "score": 30,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 174.0,
-    "to": 139.2,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -13180,13 +12531,7 @@
    "score": 28,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 406.0,
-    "to": 324.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Premium Vintage Wholesale",
@@ -13280,13 +12625,7 @@
    "score": 23,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 5568.0,
-    "to": 4454.4,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -13333,13 +12672,7 @@
    "score": 23,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 4640.0,
-    "to": 3712.0,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -13386,13 +12719,7 @@
    "score": 23,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 3712.0,
-    "to": 2969.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -13439,13 +12766,7 @@
    "score": 29,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 81.2,
-    "to": 64.96,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "United Vintage",
@@ -13539,13 +12860,7 @@
    "score": 26,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 232.0,
-    "to": 185.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -13592,13 +12907,7 @@
    "score": 21,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 928.0,
-    "to": 742.4,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Premium Vintage Wholesale",
@@ -13692,13 +13001,7 @@
    "score": 20,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 417.6,
-    "to": 334.08,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -13745,13 +13048,7 @@
    "score": 20,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 3132.0,
-    "to": 2505.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Premium Vintage Wholesale",
@@ -13845,13 +13142,7 @@
    "score": 19,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 2088.0,
-    "to": 1670.4,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Premium Vintage Wholesale",
@@ -14133,13 +13424,7 @@
    "score": 19,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1044.0,
-    "to": 835.2,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -14186,13 +13471,7 @@
    "score": 19,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1044.0,
-    "to": 835.2,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Premium Vintage Wholesale",
@@ -14424,13 +13703,7 @@
    "score": 16,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1160.0,
-    "to": 928.0,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Premium Vintage Wholesale",
@@ -14752,13 +14025,7 @@
    "score": 18,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 232.0,
-    "to": 185.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -14850,13 +14117,7 @@
    "score": 15,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 522.0,
-    "to": 417.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -14902,13 +14163,7 @@
    "score": 15,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 522.0,
-    "to": 417.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -15000,13 +14255,7 @@
    "score": 15,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 522.0,
-    "to": 417.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -15052,13 +14301,7 @@
    "score": 15,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 522.0,
-    "to": 417.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -15104,13 +14347,7 @@
    "score": 15,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 406.0,
-    "to": 324.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Premium Vintage Wholesale",
@@ -15202,13 +14439,7 @@
    "score": 23,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 116.0,
-    "to": 92.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -15254,13 +14485,7 @@
    "score": 21,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 116.0,
-    "to": 92.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vinqa",
@@ -15675,13 +14900,7 @@
    "score": 15,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1392.0,
-    "to": 1113.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Premium Vintage Wholesale",
@@ -15773,7 +14992,7 @@
    "id": "def0f0dffc21e1fc",
    "score": 12,
    "first_seen": "2026-12-18T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -16005,13 +15224,7 @@
    "score": 11,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 1392.0,
-    "to": 1113.6,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -16057,13 +15270,7 @@
    "score": 13,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 348.0,
-    "to": 278.4,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Premium Vintage Wholesale",
@@ -16294,7 +15501,7 @@
    "id": "4d6f420009308e82",
    "score": 38,
    "first_seen": "2026-12-18T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -16341,13 +15548,7 @@
    "score": 12,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 696.0,
-    "to": 556.8,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -16392,7 +15593,7 @@
    "id": "b801eae870d5d079",
    "score": 11,
    "first_seen": "2026-12-18T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -16439,13 +15640,7 @@
    "score": 11,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 278.4,
-    "to": 222.72,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -16491,13 +15686,7 @@
    "score": 11,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 278.4,
-    "to": 222.72,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -16543,13 +15732,7 @@
    "score": 11,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 278.4,
-    "to": 222.72,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -16595,13 +15778,7 @@
    "score": 11,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 278.4,
-    "to": 222.72,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -16647,13 +15824,7 @@
    "score": 17,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 174.0,
-    "to": 139.2,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -16699,13 +15870,7 @@
    "score": 10,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 626.4,
-    "to": 501.12,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Premium Vintage Wholesale",
@@ -16889,13 +16054,7 @@
    "score": 10,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 348.0,
-    "to": 278.4,
-    "date": "2026-12-11",
-    "pct": 20
-   }
+   "matches_criteria": true
   },
   {
    "source": "Authentique Vintage",
@@ -19149,7 +18308,7 @@
    "id": "1a640cacd6abc9dc",
    "score": 30,
    "first_seen": "2026-12-18T08:13+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
