@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:19+01:00",
+ "generated_at": "2026-12-24T08:11+01:00",
  "budget": 100,
  "assumptions": {
   "packaging_per_item": 0.4,
@@ -81,7 +81,7 @@
    "id": "7d689a1a1fdc4e64",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -128,7 +128,7 @@
    "id": "85b05c6d7a3192b5",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -175,7 +175,7 @@
    "id": "37b80fe5495749b6",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -269,6 +269,53 @@
    "id": "f6c19c798e08d353",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
+   "is_new": false,
+   "matches_criteria": true
+  },
+  {
+   "source": "Authentique Vintage",
+   "title": "Polaires The North Face Femme - Lot de 10, 20 ou 50 pièces 10",
+   "url": "https://authentique-vintage.com/products/polaires-the-north-face-femme-lot-de-20-ou-50-pieces",
+   "price": 120.0,
+   "shipping": 9.9,
+   "import_taxes": 0.0,
+   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION.",
+   "total_price": 129.9,
+   "pieces": 50,
+   "pieces_estimated": false,
+   "brands": [
+    "The North Face"
+   ],
+   "brand_sales": 414,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 22.0,
+    "cost_per_piece": 2.6,
+    "effective_cost": 2.89,
+    "packaging": 0.4,
+    "urssaf": 2.95,
+    "net": 15.77,
+    "net_pct": 71.7,
+    "cost_ratio": 0.118,
+    "coefficient": 8.47,
+    "rule_one_third_ok": true
+   },
+   "gender": "femme",
+   "priority_brand": true,
+   "season": "in",
+   "avoid": false,
+   "net_total": 788.5,
+   "shipping_verified": false,
+   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/Gemini_Generated_Image_xfj99uxfj99uxfj9.jpg?v=1789553871&width=480",
+   "track_key": "32d3acac2d61",
+   "quality_level": "top",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "7a163f6a05f47253",
+   "score": 100,
+   "first_seen": "2026-12-24T08:11+01:00",
    "is_new": true,
    "matches_criteria": true
   },
@@ -363,7 +410,7 @@
    "id": "5eeae8743ae8cef0",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -410,7 +457,7 @@
    "id": "516fe527054bc624",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-23"
@@ -512,6 +559,56 @@
   },
   {
    "source": "Authentique Vintage",
+   "title": "Sweat & Hoodie ADIDAS Vintage - Lot 20, 50, 100 pièces | 100% Adidas 20",
+   "url": "https://authentique-vintage.com/products/sweat-hoodie-adidas-vintage-lot-20-50-100-pieces-100-nike-grade-a",
+   "price": 198.0,
+   "shipping": 11.6,
+   "import_taxes": 0.0,
+   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 8 kg : grille de référence 11.60 €.",
+   "total_price": 209.6,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "adidas"
+   ],
+   "brand_sales": 1362,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 20.0,
+    "cost_per_piece": 2.1,
+    "effective_cost": 2.33,
+    "packaging": 0.4,
+    "urssaf": 2.68,
+    "net": 14.59,
+    "net_pct": 73.0,
+    "cost_ratio": 0.105,
+    "coefficient": 9.54,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "in",
+   "avoid": false,
+   "net_total": 1459.0,
+   "shipping_verified": false,
+   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-1-sweat-shirt-adidas-d-occasion-sans-tache-sur-fond-noir-de-face-un-produit-phare-qui-donne-envie-d-acheter-met-des-produits-qui-ressorte-bien-couleur-sur-fond-noir-de-face.png?v=1772371289&width=480",
+   "track_key": "2f87d97f41a7",
+   "quality_level": "top",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "3df3547f885ca5c3",
+   "score": 100,
+   "first_seen": "2026-12-24T08:11+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-24"
+   }
+  },
+  {
+   "source": "Authentique Vintage",
    "title": "Pull Mix Marques US - Lot 20, 50, 100 pièces | Carhartt, Dickies, Wrangler, Timberland 20",
    "url": "https://authentique-vintage.com/products/pull-mix-marques-us-lot-20-50-100-pieces-carhartt-dickies-wrangler-timberland",
    "price": 280.0,
@@ -602,7 +699,7 @@
    "id": "66dea6754139192c",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -696,8 +793,58 @@
    "id": "0f50c0a191cafa3d",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
+  },
+  {
+   "source": "Authentique Vintage",
+   "title": "Pull Tommy Hilfiger - Lot 20, 50, 100 pièces | Maille Vintage & Premium 20",
+   "url": "https://authentique-vintage.com/products/pull-tommy-hilfiger-lot-20-50-100-pieces-maille-vintage-premium-grade-a",
+   "price": 198.0,
+   "shipping": 11.6,
+   "import_taxes": 0.0,
+   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 7 kg : grille de référence 11.60 €.",
+   "total_price": 209.6,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1174,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 18.0,
+    "cost_per_piece": 2.1,
+    "effective_cost": 2.33,
+    "packaging": 0.4,
+    "urssaf": 2.41,
+    "net": 12.86,
+    "net_pct": 71.4,
+    "cost_ratio": 0.116,
+    "coefficient": 8.59,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "in",
+   "avoid": false,
+   "net_total": 1286.0,
+   "shipping_verified": false,
+   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-1-pull-tommy-hilfigher-d-occasion-sans-tache-sur-noir-de-face-un-produit-phare-qui-donne-envie-d-acheter-met-des-produits-qui-ressorte-bien-couleur-sur-fond-noir.png?v=1772372031&width=480",
+   "track_key": "3a34dbadd8cb",
+   "quality_level": "top",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "d8e87e9d3405f698",
+   "score": 100,
+   "first_seen": "2026-12-24T08:11+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-24"
+   }
   },
   {
    "source": "TAGZ",
@@ -794,6 +941,56 @@
    "matches_criteria": true
   },
   {
+   "source": "Authentique Vintage",
+   "title": "Pull Lacoste Vintage & Moderne - Lot 20, 50, 100 pièces 20",
+   "url": "https://authentique-vintage.com/products/pull-lacoste-vintage-moderne-lot-20-50-100-pieces-grade-a",
+   "price": 420.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Port offert dès 300 € (source : https://authentique-vintage.com/policies/shipping-policy, relevé 09/12/2026).",
+   "total_price": 420.0,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "Lacoste"
+   ],
+   "brand_sales": 715,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 20.0,
+    "cost_per_piece": 4.2,
+    "effective_cost": 4.67,
+    "packaging": 0.4,
+    "urssaf": 2.68,
+    "net": 12.25,
+    "net_pct": 61.3,
+    "cost_ratio": 0.21,
+    "coefficient": 4.76,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "in",
+   "avoid": false,
+   "net_total": 1225.0,
+   "shipping_verified": true,
+   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-1-pull-lacoste-vintage-d-occasion-sans-tache-sur-noir-de-face-un-produit-phare-qui-donne-envie-d-acheter-met-un-produits-de-couleur-qui-ressorte-bien-sur-fond-noir.png?v=1772440894&width=480",
+   "track_key": "18c5dac8faee",
+   "quality_level": "top",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "f8b9dd7735ab5e47",
+   "score": 100,
+   "first_seen": "2026-12-24T08:11+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-24"
+   }
+  },
+  {
    "source": "Bee Wholesale",
    "title": "Lot de doudounes The North Face 10",
    "url": "https://bee-wholesale.com/products/lot-doudoune-the-north-face",
@@ -837,7 +1034,7 @@
    "id": "9cc889a7a194ec44",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -884,10 +1081,60 @@
    "id": "747bded141ff5e4d",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-23"
+   }
+  },
+  {
+   "source": "Authentique Vintage",
+   "title": "Box Levi's \"Full Denim\" - Lot 20, 50, 100 pièces | Mix Vestes, Chemises, Sweats ... 20",
+   "url": "https://authentique-vintage.com/products/box-levis-full-denim-lot-20-50-100-pieces-mix-vestes-chemises-sweats-grade-a",
+   "price": 220.0,
+   "shipping": 11.6,
+   "import_taxes": 0.0,
+   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 8 kg : grille de référence 11.60 €.",
+   "total_price": 231.6,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "Levi's"
+   ],
+   "brand_sales": 1353,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 17.0,
+    "cost_per_piece": 2.32,
+    "effective_cost": 2.57,
+    "packaging": 0.4,
+    "urssaf": 2.28,
+    "net": 11.75,
+    "net_pct": 69.1,
+    "cost_ratio": 0.136,
+    "coefficient": 7.34,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "in",
+   "avoid": false,
+   "net_total": 1175.0,
+   "shipping_verified": false,
+   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-2-veste-levis-d-occasion-en-haut-1-chemise-levis-d-occasion-au-centre-et-2-t-shirt-levis-d-occasion-en-bas-de-face-sur-fond-noir-met-des-mod-les-phare-et-des-mod-les-diff-rent.png?v=1772555775&width=480",
+   "track_key": "fa9701965ab7",
+   "quality_level": "top",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "5294d29ddbd7d2aa",
+   "score": 100,
+   "first_seen": "2026-12-24T08:11+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-24"
    }
   },
   {
@@ -1028,7 +1275,7 @@
    "id": "ac03a8dcd485ecda",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -1122,7 +1369,7 @@
    "id": "55ddce050472e20b",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -1216,7 +1463,7 @@
    "id": "f6c54902b54be301",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -1644,6 +1891,55 @@
    "matches_criteria": true
   },
   {
+   "source": "United Vintage",
+   "title": "CHRISTMAS DROP 25x Pieces Hoodie/Sweatshirt Zippé (FAST DISPATCH) X25 PIÈCES",
+   "url": "https://united-vintage.com/products/summer-drop-50x-pieces-hoodie-sweatshirt-zippe-48h-dispatch",
+   "price": 199.95,
+   "shipping": 18.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Expédition DPD ; frais calculés au paiement selon le pays, le poids et le transporteur, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 13 kg : grille de référence 18.00 €.",
+   "total_price": 217.95,
+   "pieces": 25,
+   "pieces_estimated": false,
+   "brands": [
+    "The North Face"
+   ],
+   "brand_sales": 414,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 22.0,
+    "cost_per_piece": 8.72,
+    "effective_cost": 9.69,
+    "packaging": 0.4,
+    "urssaf": 2.95,
+    "net": 8.97,
+    "net_pct": 40.8,
+    "cost_ratio": 0.396,
+    "coefficient": 2.52,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "in",
+   "avoid": false,
+   "net_total": 224.25,
+   "shipping_verified": false,
+   "shipping_source": "https://www.united-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/hszip_42050152-5aad-4b57-8084-94f436960449.png?v=1787928609&width=480",
+   "track_key": "d9cc7cd4c591",
+   "quality_level": "bon",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A",
+   "id": "2f2c7a3c83821f28",
+   "score": 98,
+   "first_seen": "2026-12-24T08:11+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-24"
+   }
+  },
+  {
    "source": "TAGZ",
    "title": "Lot de 10 kg de vestes US Premium",
    "url": "https://tagz.now/products/lot-10-kg-vestes-us-premium",
@@ -2065,6 +2361,56 @@
    "matches_criteria": true
   },
   {
+   "source": "Authentique Vintage",
+   "title": "Box Lacoste - Lot 20, 50, 100 pièces | Mix Homme & Femme | Sweat, T-shirt, Chemise, Pantalon 20",
+   "url": "https://authentique-vintage.com/products/box-lacoste-off-the-wall-lot-20-50-100-pieces-mix-homme-femme-sweat-t-shirt-chemise-pantalon-grade-a",
+   "price": 380.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Port offert dès 300 € (source : https://authentique-vintage.com/policies/shipping-policy, relevé 09/12/2026).",
+   "total_price": 380.0,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "Lacoste"
+   ],
+   "brand_sales": 715,
+   "resale_basis": "bas de fourchette Revendor (t-shirt/short/accessoire)",
+   "margin": {
+    "resale": 14.0,
+    "cost_per_piece": 3.8,
+    "effective_cost": 4.22,
+    "packaging": 0.4,
+    "urssaf": 1.88,
+    "net": 7.5,
+    "net_pct": 53.6,
+    "cost_ratio": 0.271,
+    "coefficient": 3.68,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "in",
+   "avoid": false,
+   "net_total": 750.0,
+   "shipping_verified": true,
+   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-2-polo-lacoste-d-occasion-en-haut-1-veste-lacoste-d-occasion-au-centre-et-2-pantalons-lacoste-d-occasion-en-bas-de-face-sur-fond-noir-met-des-mod-les-phare-et-des-mod-les-diff.png?v=1772619590&width=480",
+   "track_key": "6eb2a6b02d6d",
+   "quality_level": "bon",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "ad29dee5ee30a49a",
+   "score": 100,
+   "first_seen": "2026-12-24T08:11+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-24"
+   }
+  },
+  {
    "source": "Vintage Wholesale Spain",
    "title": "MIX JERSEYS TOMMY HILFIGER 50 U",
    "url": "https://vintagewholesalespain.com/products/mix-jerseys-tommy-hilfiger",
@@ -2247,7 +2593,7 @@
    "id": "c6c84431d86ad8e1",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2619,7 +2965,7 @@
    "id": "3f32080b2d77a727",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2669,7 +3015,7 @@
    "id": "846130e75f5c6a0a",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2719,7 +3065,7 @@
    "id": "507cdc327d7a6355",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -2864,7 +3210,7 @@
    "id": "cc932abb9215a65f",
    "score": 79,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -3233,7 +3579,7 @@
    "id": "28b739e0286f3b0e",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-23"
@@ -3470,10 +3816,7 @@
    "score": 45,
    "first_seen": "2026-12-16T08:27+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-16"
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -3749,52 +4092,6 @@
    "score": 40,
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "Skull Wholesale",
-   "title": "Box Pantalons velours · 15 pcs 15",
-   "url": "https://skullwholesale.com/products/box-pantalons-velours-15-pcs",
-   "price": 69.0,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Tarif France publié selon le poids : 11,60 € jusqu'à 11 kg, 18 € de 11 à 20 kg, 27 € de 20 à 30 kg, 36 € de 30 à 40 kg, 45 € de 40 à 50 kg, 55,80 € au-delà ; offert dès 300 € (relevé 09/12/2026). La tranche est déduite du poids indiqué sur la fiche produit (peut différer du poids réel du colis).",
-   "total_price": 80.6,
-   "pieces": 15,
-   "pieces_estimated": false,
-   "brands": [
-    "marques non précisées"
-   ],
-   "brand_sales": 0,
-   "resale_basis": "estimation lot sans marque précise",
-   "margin": {
-    "resale": 15.0,
-    "cost_per_piece": 5.37,
-    "effective_cost": 5.97,
-    "packaging": 0.4,
-    "urssaf": 2.01,
-    "net": 6.62,
-    "net_pct": 44.1,
-    "cost_ratio": 0.358,
-    "coefficient": 2.79,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": false,
-   "season": "in",
-   "avoid": false,
-   "net_total": 99.3,
-   "shipping_verified": true,
-   "shipping_source": "https://skullwholesale.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0874/8466/2101/files/ChatGPTImage8sept.2026_21_44_06.png?v=1788896779&width=480",
-   "track_key": "31d0723df520",
-   "quality_level": "bon",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "id": "370c7617d088fb7e",
-   "score": 48,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -4162,7 +4459,7 @@
    "id": "6da9381fd8a0f0b7",
    "score": 44,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -4576,7 +4873,7 @@
    "id": "4a66b51ae16e42a6",
    "score": 50,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -5317,56 +5614,6 @@
    "matches_criteria": true
   },
   {
-   "source": "DHEM",
-   "title": "Jean ajusté (slim & skinny) SANDRO Taille 34 / XS Bleu 34 / XS",
-   "url": "https://dhem-france.com/products/sandro-147666",
-   "price": 8.0,
-   "shipping": 5.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Mondial Relay 5 € (Colissimo à domicile 9 €), offert dès 50 € (politique d'expédition et bandeau « Livraison gratuite dès 50€ », relevé 09/12/2026). Bandeau « −20 % sur les robes » vu le 09/12/2026 : aucun prix barré dans le flux produits, donc la remise n'est pas déduite — vérifie le panier. Remise grossiste −30 % dès 50 pièces avec le code GROSSISTE (non appliquée ici).",
-   "total_price": 13.0,
-   "pieces": 1,
-   "pieces_estimated": false,
-   "brands": [
-    "Sandro"
-   ],
-   "brand_sales": 204,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 45.0,
-    "cost_per_piece": 13.0,
-    "effective_cost": 14.44,
-    "packaging": 0.4,
-    "urssaf": 6.03,
-    "net": 24.13,
-    "net_pct": 53.6,
-    "cost_ratio": 0.289,
-    "coefficient": 3.46,
-    "rule_one_third_ok": true
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 24.13,
-   "shipping_verified": true,
-   "shipping_source": "https://dhem-france.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0891/7686/7162/files/147666_vton_1.png?v=1796893135&width=480",
-   "track_key": "7b724d18694a",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "état annoncé : Très bon état",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "fcfe7030fba7052e",
-   "score": 100,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-23"
-   }
-  },
-  {
    "source": "Label Emmaüs",
    "title": "Jupe Bleue Marine SANDRO T1.",
    "url": "https://www.label-emmaus.co/fr/jupe-bleue-marine-sandro-t1-55555037/",
@@ -5694,7 +5941,7 @@
    "id": "e29347cdf566583b",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -5741,7 +5988,7 @@
    "id": "dadcf57a26fde0e5",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-23"
@@ -5838,7 +6085,7 @@
    "id": "5cb484fa5a6f3e45",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -6026,7 +6273,7 @@
    "id": "3ac48f8298a6d838",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -6173,6 +6420,56 @@
    "matches_criteria": true
   },
   {
+   "source": "Authentique Vintage",
+   "title": "Déstockage - Pulls Tommy Hilfiger Femme - Lot de 20 ou 50 pièces 20",
+   "url": "https://authentique-vintage.com/products/destockage-pulls-tommy-hilfiger-femme",
+   "price": 158.0,
+   "shipping": 11.6,
+   "import_taxes": 0.0,
+   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 6 kg : grille de référence 11.60 €.",
+   "total_price": 169.6,
+   "pieces": 50,
+   "pieces_estimated": false,
+   "brands": [
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1174,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 18.0,
+    "cost_per_piece": 3.39,
+    "effective_cost": 3.77,
+    "packaging": 0.4,
+    "urssaf": 2.41,
+    "net": 11.42,
+    "net_pct": 63.4,
+    "cost_ratio": 0.188,
+    "coefficient": 5.31,
+    "rule_one_third_ok": true
+   },
+   "gender": "femme",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 571.0,
+   "shipping_verified": false,
+   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/shootingpulltommyfemme.jpg?v=1792665143&width=480",
+   "track_key": "90c48ee88782",
+   "quality_level": "top",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 75 % grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "9df42547a6d38a28",
+   "score": 100,
+   "first_seen": "2026-12-24T08:11+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-24"
+   }
+  },
+  {
    "source": "Vintage Box Market",
    "title": "Tshirt Marque Au Kilo 10 kilos (environ 55 pièces)",
    "url": "https://vintageboxmarket.com/products/tshirt-marque-au-kilo",
@@ -6220,7 +6517,7 @@
    "id": "52751bc0a7d02a35",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -6271,7 +6568,7 @@
    "id": "c9e529aaf85206e4",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -6322,7 +6619,7 @@
    "id": "668ccc1f67a67494",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -6650,7 +6947,7 @@
    "id": "223e03301d2e88d7",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -6839,7 +7136,7 @@
    "id": "d8766abe5fe94837",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -6888,6 +7185,58 @@
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
    "matches_criteria": true
+  },
+  {
+   "source": "Authentique Vintage",
+   "title": "T-shirts Mix Marques Premium - Lot 20, 50, 100 pièces | Ralph Lauren, Lacoste, Tommy, Guess 20",
+   "url": "https://authentique-vintage.com/products/lot-de-20-t-shirts-premium-ralph-lauren-lacoste-tommy-hilfiger-grade-a",
+   "price": 130.0,
+   "shipping": 11.6,
+   "import_taxes": 0.0,
+   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 4 kg : grille de référence 11.60 €.",
+   "total_price": 141.6,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "Ralph Lauren",
+    "Tommy Hilfiger",
+    "Lacoste"
+   ],
+   "brand_sales": 1665,
+   "resale_basis": "bas de fourchette Revendor (t-shirt/short/accessoire)",
+   "margin": {
+    "resale": 13.67,
+    "cost_per_piece": 1.42,
+    "effective_cost": 1.57,
+    "packaging": 0.4,
+    "urssaf": 1.83,
+    "net": 9.86,
+    "net_pct": 72.2,
+    "cost_ratio": 0.104,
+    "coefficient": 9.65,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 986.0,
+   "shipping_verified": false,
+   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-2-t-shirt-ralph-lauren-d-occasion-en-haut-1-t-shirt-guess-d-occasion-au-centre-et-2-t-shirt-lacoste-d-occasion-en-bas-de-face-sur-fond-noir-met-des-mod-les-phare-et-des-mod-le_1d74edd1-0544-461d-b13f-95da351d0f2a.png?v=1772369107&width=480",
+   "track_key": "f0d26884bf0e",
+   "quality_level": "top",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "b58c53c7aef5e84f",
+   "score": 100,
+   "first_seen": "2026-12-24T08:11+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-24"
+   }
   },
   {
    "source": "TAGZ",
@@ -7029,7 +7378,7 @@
    "id": "e2a233b2961d188a",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -7311,7 +7660,7 @@
    "id": "d30646fc28d13e6b",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -8343,6 +8692,58 @@
    "matches_criteria": true
   },
   {
+   "source": "Authentique Vintage",
+   "title": "T-shirts Mix Marques Premium - Lot 20, 50, 100 pièces | Ralph Lauren, Lacoste, Tommy, Guess 50",
+   "url": "https://authentique-vintage.com/products/lot-de-20-t-shirts-premium-ralph-lauren-lacoste-tommy-hilfiger-grade-a",
+   "price": 325.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Port offert dès 300 € (source : https://authentique-vintage.com/policies/shipping-policy, relevé 09/12/2026).",
+   "total_price": 325.0,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "Ralph Lauren",
+    "Tommy Hilfiger",
+    "Lacoste"
+   ],
+   "brand_sales": 1665,
+   "resale_basis": "bas de fourchette Revendor (t-shirt/short/accessoire)",
+   "margin": {
+    "resale": 13.67,
+    "cost_per_piece": 3.25,
+    "effective_cost": 3.61,
+    "packaging": 0.4,
+    "urssaf": 1.83,
+    "net": 7.83,
+    "net_pct": 57.3,
+    "cost_ratio": 0.238,
+    "coefficient": 4.21,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 783.0,
+   "shipping_verified": true,
+   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-2-t-shirt-ralph-lauren-d-occasion-en-haut-1-t-shirt-guess-d-occasion-au-centre-et-2-t-shirt-lacoste-d-occasion-en-bas-de-face-sur-fond-noir-met-des-mod-les-phare-et-des-mod-le_1d74edd1-0544-461d-b13f-95da351d0f2a.png?v=1772369107&width=480",
+   "track_key": "f3da89350622",
+   "quality_level": "bon",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "175963c94c801624",
+   "score": 100,
+   "first_seen": "2026-12-24T08:11+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-24"
+   }
+  },
+  {
    "source": "Place Wholesale",
    "title": "Box – Pulls Tommy Hilfiger femme vintage 40",
    "url": "https://place-wholesale.com/products/box-pulls-tommy-hilfiger-femme",
@@ -8385,7 +8786,7 @@
    "id": "f7d621d82532d907",
    "score": 85,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-19"
@@ -8719,7 +9120,7 @@
    "id": "80c1be2422f08244",
    "score": 94,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-18"
@@ -8907,7 +9308,7 @@
    "id": "8b56c5ee7c5b0506",
    "score": 86,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-23"
@@ -9054,7 +9455,7 @@
    "id": "c91d02b56af77d6c",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-23"
@@ -9249,6 +9650,53 @@
    "matches_criteria": true
   },
   {
+   "source": "Authentique Vintage",
+   "title": "Déstockage - T-shirts Under Armour Sport - Lot de 20, 50 ou 100 pièces 20",
+   "url": "https://authentique-vintage.com/products/destockage-t-shirts-under-armour",
+   "price": 78.0,
+   "shipping": 9.9,
+   "import_taxes": 0.0,
+   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION.",
+   "total_price": 87.9,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "Under Armour"
+   ],
+   "brand_sales": 214,
+   "resale_basis": "bas de fourchette Revendor (t-shirt/short/accessoire)",
+   "margin": {
+    "resale": 8.0,
+    "cost_per_piece": 0.88,
+    "effective_cost": 0.98,
+    "packaging": 0.4,
+    "urssaf": 1.07,
+    "net": 5.55,
+    "net_pct": 69.4,
+    "cost_ratio": 0.11,
+    "coefficient": 9.1,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 555.0,
+   "shipping_verified": false,
+   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/shootingtshirtunderarmourvintage.jpg?v=1792665628&width=480",
+   "track_key": "dd0e3f382a40",
+   "quality_level": "bon",
+   "clothing_grade": "mix",
+   "clothing_grade_note": "description : 50 % grade A seulement",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "20027232a28eaa61",
+   "score": 100,
+   "first_seen": "2026-12-24T08:11+01:00",
+   "is_new": true,
+   "matches_criteria": true
+  },
+  {
    "source": "Ironbale",
    "title": "Mix Nike Sport Femme Grade B x60",
    "url": "https://ironbale.fr/products/mix-nike-femme-grade-b",
@@ -9292,7 +9740,7 @@
    "id": "c2ab36941f0b63e0",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -9339,7 +9787,7 @@
    "id": "c34db205e66d8342",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -9893,7 +10341,7 @@
    "id": "41afd8f354f9a0c4",
    "score": 86,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -9987,7 +10435,7 @@
    "id": "ca1c6ae9de6ff613",
    "score": 81,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -10267,7 +10715,7 @@
    "id": "e6e8aca57349b13f",
    "score": 79,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -10314,7 +10762,7 @@
    "id": "37a57b0213b4be0d",
    "score": 84,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -10367,7 +10815,7 @@
    "id": "086c8f82a474617b",
    "score": 88,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -10414,7 +10862,7 @@
    "id": "a0f95b67dc9effe2",
    "score": 89,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -10511,6 +10959,55 @@
    "matches_criteria": true
   },
   {
+   "source": "Authentique Vintage",
+   "title": "Pulls Ralph Lauren Quarter Zip / Half Zip en lot - 20 ou 50 pièces 20",
+   "url": "https://authentique-vintage.com/products/pull-ralph-lauren-half-zip-quarter-zip-lot-20-50-100-100-authentique-grade-a",
+   "price": 560.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Port offert dès 300 € (source : https://authentique-vintage.com/policies/shipping-policy, relevé 09/12/2026).",
+   "total_price": 560.0,
+   "pieces": 50,
+   "pieces_estimated": false,
+   "brands": [
+    "Ralph Lauren"
+   ],
+   "brand_sales": 1665,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 23.2,
+    "cost_per_piece": 11.2,
+    "effective_cost": 12.44,
+    "packaging": 0.4,
+    "urssaf": 3.11,
+    "net": 7.25,
+    "net_pct": 31.2,
+    "cost_ratio": 0.483,
+    "coefficient": 2.07,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 362.5,
+   "shipping_verified": true,
+   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-1-quart-zip-ralph-lauren-rare-d-occasion-sans-tache-sur-noir-de-face-un-produit-phare-qui-donne-envie-d-acheter-met-un-produits-de-couleur-qui-ressorte-bien-sur-fond-noir.png?v=1772617483&width=480",
+   "track_key": "cb98bec19927",
+   "quality_level": "correct",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "id": "072ed2bcc022012c",
+   "score": 75,
+   "first_seen": "2026-12-24T08:11+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-24"
+   }
+  },
+  {
    "source": "Bee Wholesale",
    "title": "Box polos Ralph Lauren 10",
    "url": "https://bee-wholesale.com/products/box-polos-ralph-lauren",
@@ -10554,7 +11051,7 @@
    "id": "4b3f58ed77b336df",
    "score": 86,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -10693,7 +11190,7 @@
    "id": "ff8ac915e8e03a87",
    "score": 93,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-19"
@@ -10742,7 +11239,7 @@
    "id": "56a53d94125b4bdf",
    "score": 93,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-18"
@@ -10885,7 +11382,7 @@
    "id": "1b04d461c7b68dfd",
    "score": 58,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11023,7 +11520,7 @@
    "id": "0895672f55e847db",
    "score": 76,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11069,7 +11566,7 @@
    "id": "9ea000d796952bfd",
    "score": 76,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11115,7 +11612,7 @@
    "id": "ed4bc4638fcd31c4",
    "score": 76,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11211,6 +11708,52 @@
    "matches_criteria": true
   },
   {
+   "source": "Label Emmaüs",
+   "title": "Sac à bandoulière noire style croco - Femme - Auchan - Dimension 22 x 8 x 16 cm",
+   "url": "https://www.label-emmaus.co/fr/sac-a-bandouliere-noire-style-croco-femme-auchan-110072607/",
+   "price": 4.02,
+   "shipping": 5.5,
+   "import_taxes": 0.0,
+   "shipping_note": "ESTIMATION : frais de port Label Emmaüs (calculés par boutique et chargés après coup sur la fiche, non lisibles sans panier ; CGV : « frais précisés lors de la validation de la commande », relevé 09/12/2026). Frais de service 0.59 € inclus dans le prix.",
+   "total_price": 9.52,
+   "pieces": 1,
+   "pieces_estimated": false,
+   "brands": [
+    "Lacoste"
+   ],
+   "brand_sales": 715,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 20.0,
+    "cost_per_piece": 9.52,
+    "effective_cost": 10.58,
+    "packaging": 0.4,
+    "urssaf": 2.68,
+    "net": 6.34,
+    "net_pct": 31.7,
+    "cost_ratio": 0.476,
+    "coefficient": 2.1,
+    "rule_one_third_ok": false
+   },
+   "gender": "femme",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 6.34,
+   "image": "https://www.label-emmaus.co/media/ext/500x500/d1kvfoyrif6wzg.cloudfront.net/assets/images/56/main/097b89aad68ce1cd2645fc56da2fd856_f6c4ac0.jpeg.webp",
+   "shipping_verified": false,
+   "shipping_source": "https://www.label-emmaus.co/fr/cgv/",
+   "track_key": "e001cd651474",
+   "quality_level": "correct",
+   "clothing_grade": "B",
+   "clothing_grade_note": "Label Emmaüs : Bon état",
+   "id": "516ad6cff733bd90",
+   "score": 77,
+   "first_seen": "2026-12-24T08:11+01:00",
+   "is_new": true,
+   "matches_criteria": true
+  },
+  {
    "source": "Vintage Box Market",
    "title": "Mix Ralph Lauren x Tommy Hilfiger Au Kilo 10 kilos (environ 38 pièces)",
    "url": "https://vintageboxmarket.com/products/mix-ralph-lauren-x-tommy-hilfiger",
@@ -11254,7 +11797,7 @@
    "id": "c8ab2d6a392b22e0",
    "score": 74,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11300,7 +11843,7 @@
    "id": "42fa6d0f89561bf8",
    "score": 74,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11530,7 +12073,7 @@
    "id": "6c0c84acd9986d69",
    "score": 73,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11576,7 +12119,7 @@
    "id": "718b5d1c6f835a86",
    "score": 87,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11622,7 +12165,7 @@
    "id": "a4fa851e4e9afb8c",
    "score": 71,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11763,7 +12306,7 @@
    "id": "c3e1e4bae38a6c80",
    "score": 71,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11855,7 +12398,7 @@
    "id": "6054b9fd2ce72b0c",
    "score": 94,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -11901,7 +12444,7 @@
    "id": "36c028d41c728836",
    "score": 73,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-23"
@@ -11953,7 +12496,7 @@
    "id": "522c503afe9ba76c",
    "score": 93,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-23"
@@ -12002,7 +12545,7 @@
    "id": "bb0f168512a3806e",
    "score": 58,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -12096,7 +12639,7 @@
    "id": "8ef3c2c6b6f0b94a",
    "score": 67,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-23"
@@ -12145,7 +12688,7 @@
    "id": "8c047518ca07b20f",
    "score": 67,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -12191,7 +12734,7 @@
    "id": "cee0541f523238a5",
    "score": 75,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -12237,7 +12780,7 @@
    "id": "4390c450a6155eb1",
    "score": 66,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -12376,7 +12919,7 @@
    "id": "04d60cf1352c7a7b",
    "score": 80,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -12422,7 +12965,7 @@
    "id": "e30df05ff7aadbb1",
    "score": 72,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -12886,7 +13429,7 @@
    "id": "fc64b5cda826b6d0",
    "score": 70,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -13356,7 +13899,7 @@
    "id": "bda3e9da30ca204e",
    "score": 25,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -13732,7 +14275,7 @@
    "id": "41afbe9428f7ac20",
    "score": 23,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -13873,7 +14416,7 @@
    "id": "62e61e25fdf27bb9",
    "score": 22,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -13967,7 +14510,7 @@
    "id": "86ec99faa8fc6c5f",
    "score": 19,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -14005,7 +14548,7 @@
    "net_total": 232.5,
    "shipping_verified": true,
    "shipping_source": "https://skullwholesale.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0874/8466/2101/files/BIENTOT_EN_RUPTURE_2.png?v=1791564989&width=480",
+   "image": "https://cdn.shopify.com/s/files/1/0874/8466/2101/files/Troispantalonsworkwearalignes_3879c924-4a27-4e63-9e8b-c6c6159a15ae.png?v=1791539635&width=480",
    "track_key": "5716e3c85bb5",
    "quality_level": "bon",
    "clothing_grade": "A",
@@ -14014,7 +14557,7 @@
    "id": "e3092c722f063a8d",
    "score": 27,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -14061,7 +14604,7 @@
    "id": "8a2698fb1bcad034",
    "score": 23,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -14155,7 +14698,7 @@
    "id": "4387cbb81362892a",
    "score": 21,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -14296,7 +14839,7 @@
    "id": "6766444ed77b37a6",
    "score": 27,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -14389,7 +14932,7 @@
    "id": "cc153bef5e273077",
    "score": 20,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -14527,7 +15070,7 @@
    "id": "b6262e0e598dd887",
    "score": 19,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -14573,7 +15116,7 @@
    "id": "f810a5f51662d591",
    "score": 16,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -14619,7 +15162,7 @@
    "id": "72d0f9ab2c730af8",
    "score": 18,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -14665,7 +15208,7 @@
    "id": "91e14f230372234d",
    "score": 24,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -14711,7 +15254,7 @@
    "id": "c9e964b55bce4aee",
    "score": 22,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -15171,7 +15714,7 @@
    "id": "7c33e88d2c902103",
    "score": 17,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -15355,7 +15898,7 @@
    "id": "3259313bbc85ace4",
    "score": 14,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -15402,7 +15945,7 @@
    "id": "720665de8865f9e6",
    "score": 32,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -15448,7 +15991,7 @@
    "id": "96ab852da995c865",
    "score": 16,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -15494,7 +16037,7 @@
    "id": "fd8303db2d766544",
    "score": 15,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -15540,6 +16083,53 @@
    "id": "59d56398da23a0a5",
    "score": 18,
    "first_seen": "2026-12-23T08:19+01:00",
+   "is_new": false,
+   "matches_criteria": true
+  },
+  {
+   "source": "French Pick",
+   "title": "MIX BRAND GRADE B",
+   "url": "https://french-pick.com/products/mix-brand-grade-b-mix",
+   "price": 350.0,
+   "shipping": 55.8,
+   "import_taxes": 0.0,
+   "shipping_note": "Politique d'expédition : « les frais de livraison peuvent varier », calculés à l'étape du paiement, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 100 kg : grille de référence 55.80 €.",
+   "total_price": 405.8,
+   "pieces": 200,
+   "pieces_estimated": true,
+   "brands": [
+    "marques non précisées"
+   ],
+   "brand_sales": 0,
+   "resale_basis": "estimation lot sans marque précise, −30 % grade B/C (estimation)",
+   "margin": {
+    "resale": 10.5,
+    "cost_per_piece": 2.03,
+    "effective_cost": 2.25,
+    "packaging": 0.4,
+    "urssaf": 1.41,
+    "net": 6.44,
+    "net_pct": 61.3,
+    "cost_ratio": 0.193,
+    "coefficient": 5.17,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": false,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 1288.0,
+   "shipping_verified": false,
+   "shipping_source": "https://french-pick.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/Sportswear_brand_categorie_B_moderne_site.jpg?v=1779372182&width=480",
+   "track_key": "702452b63f71",
+   "quality_level": "bon",
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "d3b22baf5744f39b",
+   "score": 29,
+   "first_seen": "2026-12-24T08:11+01:00",
    "is_new": true,
    "matches_criteria": true
   },
@@ -15586,7 +16176,7 @@
    "id": "77de5513f4c06018",
    "score": 15,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -15632,7 +16222,7 @@
    "id": "0e028a1c41ee4335",
    "score": 19,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -15725,7 +16315,7 @@
    "id": "0b2d0b5d0a885bbe",
    "score": 31,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -15817,7 +16407,7 @@
    "id": "f8708c07c6e13d4b",
    "score": 21,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -15864,7 +16454,7 @@
    "id": "f1952129dce488ef",
    "score": 29,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -15910,7 +16500,7 @@
    "id": "c373e8307cdd1f78",
    "score": 14,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -15956,7 +16546,7 @@
    "id": "1d082b82ecd1081f",
    "score": 13,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -16095,7 +16685,7 @@
    "id": "f5c145eac623f2f2",
    "score": 27,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -16187,7 +16777,7 @@
    "id": "0fff8fc65b4743a8",
    "score": 12,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -16233,7 +16823,7 @@
    "id": "f6c9efe9b2b0b997",
    "score": 12,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -16326,7 +16916,7 @@
    "id": "4d6f420009308e82",
    "score": 38,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -16740,7 +17330,7 @@
    "id": "6e5ef487fc29c1d7",
    "score": 18,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -16786,7 +17376,7 @@
    "id": "7d61a5aa57f13570",
    "score": 18,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17062,7 +17652,7 @@
    "id": "d78ae0bc479cf9fa",
    "score": 12,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17108,7 +17698,7 @@
    "id": "6b412b1faaac8ffe",
    "score": 12,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17154,7 +17744,7 @@
    "id": "e726effb40779c22",
    "score": 8,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-23"
@@ -17203,7 +17793,7 @@
    "id": "17a62a7f70b80ed0",
    "score": 10,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17249,7 +17839,7 @@
    "id": "bdbd3a0ead860072",
    "score": 8,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17341,7 +17931,7 @@
    "id": "0af2a7f8972e048d",
    "score": 8,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17387,7 +17977,7 @@
    "id": "a7f223b9b9bf466a",
    "score": 8,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17433,7 +18023,7 @@
    "id": "3d85c8a47e484f2c",
    "score": 10,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17479,7 +18069,7 @@
    "id": "63f45110f5a33346",
    "score": 10,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17525,7 +18115,7 @@
    "id": "b5a6c9aa61392251",
    "score": 10,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17571,7 +18161,7 @@
    "id": "7d5838e8e835601e",
    "score": 10,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17617,7 +18207,7 @@
    "id": "77141782cce426eb",
    "score": 8,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17755,7 +18345,7 @@
    "id": "ae1688fe7e9c1759",
    "score": 13,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17847,7 +18437,7 @@
    "id": "41109aa596aee9dd",
    "score": 9,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -17985,7 +18575,7 @@
    "id": "a98084b11b7b8ca3",
    "score": 6,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18031,7 +18621,7 @@
    "id": "4cab92e738a0b53c",
    "score": 6,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18169,7 +18759,7 @@
    "id": "2a0bea4ef6343b71",
    "score": 6,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18399,7 +18989,7 @@
    "id": "ac27dd17610a39ba",
    "score": 8,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18445,7 +19035,7 @@
    "id": "fcacede51f241265",
    "score": 8,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18491,7 +19081,7 @@
    "id": "16ec0af8ec6d06f7",
    "score": 5,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18537,7 +19127,7 @@
    "id": "a3e6b6dca2e3ea9a",
    "score": 22,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18629,7 +19219,7 @@
    "id": "0afa34de2ad6aafb",
    "score": 13,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18675,53 +19265,7 @@
    "id": "e5b9ce73620973fc",
    "score": 13,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
-   "matches_criteria": true
-  },
-  {
-   "source": "Ironbale",
-   "title": "Pantalon Marque x25",
-   "url": "https://ironbale.fr/products/pantalons-marque-x25",
-   "price": 175.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Livraison gratuite en France et en Europe (bandeau de la page d'accueil, relevé 09/12/2026). Un supplément éventuel (Corse, zones de montagne) est calculé au panier.",
-   "total_price": 175.0,
-   "pieces": 25,
-   "pieces_estimated": false,
-   "brands": [
-    "marques non précisées"
-   ],
-   "brand_sales": 0,
-   "resale_basis": "estimation lot sans marque précise",
-   "margin": {
-    "resale": 15.0,
-    "cost_per_piece": 7.0,
-    "effective_cost": 7.78,
-    "packaging": 0.4,
-    "urssaf": 2.01,
-    "net": 4.81,
-    "net_pct": 32.1,
-    "cost_ratio": 0.467,
-    "coefficient": 2.14,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": false,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 120.25,
-   "shipping_verified": true,
-   "shipping_source": "https://ironbale.fr/",
-   "image": "https://cdn.shopify.com/s/files/1/0985/6270/3702/files/lot-pantalon-marque-grade-a-fond-blanc.jpg?v=1785338299&width=480",
-   "track_key": "9b4d2cd1264a",
-   "quality_level": "correct",
-   "clothing_grade": "unknown",
-   "clothing_grade_note": "grade non précisé",
-   "id": "68549589e6561343",
-   "score": 11,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -18859,7 +19403,7 @@
    "id": "cff4aea37e574c88",
    "score": 5,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -19181,7 +19725,7 @@
    "id": "4f2f7916e9a11534",
    "score": 10,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -19227,7 +19771,7 @@
    "id": "25961a362ecbdd67",
    "score": 5,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -19365,7 +19909,7 @@
    "id": "2a89cf64603a0fc8",
    "score": 7,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -19411,7 +19955,7 @@
    "id": "e2c66280725ff006",
    "score": 7,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -19458,7 +20002,7 @@
    "id": "1a640cacd6abc9dc",
    "score": 30,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -19596,7 +20140,7 @@
    "id": "fb1034e17bd99714",
    "score": 7,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -19688,7 +20232,7 @@
    "id": "bf40a0f65aad9e4e",
    "score": 3,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -19734,7 +20278,7 @@
    "id": "a5f2cdfdad481afd",
    "score": 12,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -19780,7 +20324,7 @@
    "id": "8a08035655f634fe",
    "score": 12,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -19872,7 +20416,7 @@
    "id": "cc0b14c9d0a3a829",
    "score": 16,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   }
  ],
