@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T08:11+01:00",
+ "generated_at": "2026-12-25T08:15+01:00",
  "budget": 100,
  "assumptions": {
   "packaging_per_item": 0.4,
@@ -132,6 +132,59 @@
    "matches_criteria": true
   },
   {
+   "source": "Authentique Vintage",
+   "title": "Sweats & Hoodies Carhartt - Lot 20, 50, 100 pièces | 100 % Carhartt 20",
+   "url": "https://authentique-vintage.com/products/sweats-hoodies-carhartt-lot-20-50-100-pieces-100-carhartt",
+   "price": 180.0,
+   "shipping": 9.9,
+   "import_taxes": 0.0,
+   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION.",
+   "total_price": 189.9,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "Carhartt"
+   ],
+   "brand_sales": 441,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 27.0,
+    "cost_per_piece": 1.9,
+    "effective_cost": 2.11,
+    "packaging": 0.4,
+    "urssaf": 3.62,
+    "net": 20.87,
+    "net_pct": 77.3,
+    "cost_ratio": 0.07,
+    "coefficient": 14.22,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "in",
+   "avoid": false,
+   "net_total": 2087.0,
+   "shipping_verified": false,
+   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/lot-sweats-carhartt-seconde-main.jpg?v=1794554688&width=480",
+   "track_key": "4d9f2d8d359a",
+   "quality_level": "top",
+   "clothing_grade": "mix",
+   "clothing_grade_note": "description : 50 % grade A seulement",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "ad0ef4d475c2e249",
+   "score": 100,
+   "first_seen": "2026-12-06T12:36+01:00",
+   "is_new": false,
+   "matches_criteria": true,
+   "price_drop": {
+    "from": 300.0,
+    "to": 180.0,
+    "date": "2026-12-25",
+    "pct": 40
+   }
+  },
+  {
    "source": "Bee Wholesale",
    "title": "Lot de polaires Patagonia 50",
    "url": "https://bee-wholesale.com/products/lot-polaires-patagonia",
@@ -180,13 +233,13 @@
   },
   {
    "source": "Authentique Vintage",
-   "title": "Sweats & Hoodies Carhartt - Lot 20, 50, 100 pièces | 100 % Carhartt 20",
+   "title": "Sweats & Hoodies Carhartt - Lot 20, 50, 100 pièces | 100 % Carhartt 50",
    "url": "https://authentique-vintage.com/products/sweats-hoodies-carhartt-lot-20-50-100-pieces-100-carhartt",
-   "price": 300.0,
+   "price": 450.0,
    "shipping": 0.0,
    "import_taxes": 0.0,
    "shipping_note": "Port offert dès 300 € (source : https://authentique-vintage.com/policies/shipping-policy, relevé 09/12/2026).",
-   "total_price": 300.0,
+   "total_price": 450.0,
    "pieces": 100,
    "pieces_estimated": false,
    "brands": [
@@ -196,34 +249,40 @@
    "resale_basis": "médiane Revendor",
    "margin": {
     "resale": 27.0,
-    "cost_per_piece": 3.0,
-    "effective_cost": 3.33,
+    "cost_per_piece": 4.5,
+    "effective_cost": 5.0,
     "packaging": 0.4,
     "urssaf": 3.62,
-    "net": 19.65,
-    "net_pct": 72.8,
-    "cost_ratio": 0.111,
-    "coefficient": 9.0,
+    "net": 17.98,
+    "net_pct": 66.6,
+    "cost_ratio": 0.167,
+    "coefficient": 6.0,
     "rule_one_third_ok": true
    },
    "gender": "mixte",
    "priority_brand": true,
    "season": "in",
    "avoid": false,
-   "net_total": 1965.0,
+   "net_total": 1798.0,
    "shipping_verified": true,
    "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/lot-sweats-carhartt-seconde-main.jpg?v=1794554688&width=480",
-   "track_key": "4d9f2d8d359a",
+   "track_key": "a335d9346c04",
    "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 70 % grade A",
+   "clothing_grade": "mix",
+   "clothing_grade_note": "description : 50 % grade A seulement",
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "f08b9ac3c7f9b68c",
+   "id": "09adc876b8f5b0c5",
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true
+   "matches_criteria": true,
+   "price_drop": {
+    "from": 750.0,
+    "to": 450.0,
+    "date": "2026-12-25",
+    "pct": 40
+   }
   },
   {
    "source": "Bee Wholesale",
@@ -316,7 +375,7 @@
    "id": "7a163f6a05f47253",
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -512,53 +571,6 @@
   },
   {
    "source": "Authentique Vintage",
-   "title": "Sweats & Hoodies Carhartt - Lot 20, 50, 100 pièces | 100 % Carhartt 50",
-   "url": "https://authentique-vintage.com/products/sweats-hoodies-carhartt-lot-20-50-100-pieces-100-carhartt",
-   "price": 750.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € (source : https://authentique-vintage.com/policies/shipping-policy, relevé 09/12/2026).",
-   "total_price": 750.0,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Carhartt"
-   ],
-   "brand_sales": 441,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 27.0,
-    "cost_per_piece": 7.5,
-    "effective_cost": 8.33,
-    "packaging": 0.4,
-    "urssaf": 3.62,
-    "net": 14.65,
-    "net_pct": 54.3,
-    "cost_ratio": 0.278,
-    "coefficient": 3.6,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 1465.0,
-   "shipping_verified": true,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/lot-sweats-carhartt-seconde-main.jpg?v=1794554688&width=480",
-   "track_key": "a335d9346c04",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 70 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "cc61c53e1cb9de01",
-   "score": 100,
-   "first_seen": "2026-12-06T12:36+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "Authentique Vintage",
    "title": "Sweat & Hoodie ADIDAS Vintage - Lot 20, 50, 100 pièces | 100% Adidas 20",
    "url": "https://authentique-vintage.com/products/sweat-hoodie-adidas-vintage-lot-20-50-100-pieces-100-nike-grade-a",
    "price": 198.0,
@@ -601,7 +613,7 @@
    "id": "3df3547f885ca5c3",
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-24"
@@ -840,7 +852,7 @@
    "id": "d8e87e9d3405f698",
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-24"
@@ -984,7 +996,7 @@
    "id": "f8b9dd7735ab5e47",
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-24"
@@ -1131,7 +1143,7 @@
    "id": "5294d29ddbd7d2aa",
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-24"
@@ -1837,10 +1849,7 @@
    "score": 100,
    "first_seen": "2026-12-17T08:16+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-17"
-   }
+   "matches_criteria": true
   },
   {
    "source": "United Vintage",
@@ -1933,7 +1942,7 @@
    "id": "2f2c7a3c83821f28",
    "score": 98,
    "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-24"
@@ -2404,7 +2413,7 @@
    "id": "ad29dee5ee30a49a",
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-24"
@@ -5709,50 +5718,53 @@
   },
   {
    "source": "Authentique Vintage",
-   "title": "Chemises Chaps - Lot 20, 50, 100 pièces | Heritage by Ralph Lauren | Vintage 20",
-   "url": "https://authentique-vintage.com/products/chemises-chaps-lot-20-50-100-pieces-heritage-by-ralph-lauren-vintage-grade-a",
-   "price": 60.0,
-   "shipping": 11.6,
+   "title": "Pantalons Carhartt - Lot 20, 50, 100 pièces | Carpenter, Double Knee & Work Pants 20",
+   "url": "https://authentique-vintage.com/products/pantalons-carhartt-lot-20-50-100-pieces-carpenter-double-knee-work-pants",
+   "price": 290.0,
+   "shipping": 9.9,
    "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 5 kg : grille de référence 11.60 €.",
-   "total_price": 71.6,
+   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION.",
+   "total_price": 299.9,
    "pieces": 100,
    "pieces_estimated": false,
    "brands": [
-    "Ralph Lauren"
+    "Carhartt"
    ],
-   "brand_sales": 1665,
+   "brand_sales": 441,
    "resale_basis": "médiane Revendor",
    "margin": {
-    "resale": 23.2,
-    "cost_per_piece": 0.72,
-    "effective_cost": 0.8,
+    "resale": 27.0,
+    "cost_per_piece": 3.0,
+    "effective_cost": 3.33,
     "packaging": 0.4,
-    "urssaf": 3.11,
-    "net": 18.9,
-    "net_pct": 81.4,
-    "cost_ratio": 0.031,
-    "coefficient": 32.4,
+    "urssaf": 3.62,
+    "net": 19.65,
+    "net_pct": 72.8,
+    "cost_ratio": 0.111,
+    "coefficient": 9.0,
     "rule_one_third_ok": true
    },
    "gender": "mixte",
    "priority_brand": true,
    "season": "mid",
    "avoid": false,
-   "net_total": 1890.0,
+   "net_total": 1965.0,
    "shipping_verified": false,
    "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/Gemini_Generated_Image_274hc5274hc5274h.jpg?v=1788640883&width=480",
-   "track_key": "0cfb53bd7f3d",
+   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/lot-pantalons-carhartt-seconde-main.jpg?v=1794554776&width=480",
+   "track_key": "d8379ed2a30c",
    "quality_level": "top",
    "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
+   "clothing_grade_note": "description : 70 % grade A",
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "b3c6f8029fe15afb",
+   "id": "9bdbe676cc279fa9",
    "score": 100,
-   "first_seen": "2026-12-06T12:36+01:00",
-   "is_new": false,
-   "matches_criteria": true
+   "first_seen": "2026-12-25T08:15+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-25"
+   }
   },
   {
    "source": "Authentique Vintage",
@@ -5982,8 +5994,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/Jean_Levi_s_501_vintage_site_c66e92a0-5179-4865-bfa1-f6af2e92fc96.jpg?v=1775654306&width=480",
    "track_key": "53632234eb62",
    "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description/tags : grade A",
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé",
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
    "id": "dadcf57a26fde0e5",
    "score": 100,
@@ -6463,7 +6475,7 @@
    "id": "9df42547a6d38a28",
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-24"
@@ -7232,7 +7244,7 @@
    "id": "b58c53c7aef5e84f",
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-24"
@@ -8737,7 +8749,7 @@
    "id": "175963c94c801624",
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-24"
@@ -9174,53 +9186,6 @@
   },
   {
    "source": "Authentique Vintage",
-   "title": "T-shirts Nike Vintage - Lot 20, 50, 100 pièces | 100 % Nike 20",
-   "url": "https://authentique-vintage.com/products/t-shirts-nike-vintage-lot-20-50-100-pieces",
-   "price": 90.0,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 4 kg : grille de référence 11.60 €.",
-   "total_price": 101.6,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Nike"
-   ],
-   "brand_sales": 1405,
-   "resale_basis": "bas de fourchette Revendor (t-shirt/short/accessoire)",
-   "margin": {
-    "resale": 10.0,
-    "cost_per_piece": 1.02,
-    "effective_cost": 1.13,
-    "packaging": 0.4,
-    "urssaf": 1.34,
-    "net": 7.13,
-    "net_pct": 71.3,
-    "cost_ratio": 0.102,
-    "coefficient": 9.84,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 713.0,
-   "shipping_verified": false,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/t-shirts-nike-vintage-lot-seconde-main.webp?v=1796924540&width=480",
-   "track_key": "4869dbf47474",
-   "quality_level": "bon",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "732688245a5bfa5d",
-   "score": 100,
-   "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "Authentique Vintage",
    "title": "Jeans & Pantalons Levi's - Lot 20, 50, 100 pièces | Mix de coupes (501, 505, 511…) 50",
    "url": "https://authentique-vintage.com/products/jeans-levis-lot-20-50-100-pieces-code-5-501-505-511-514-etc",
    "price": 650.0,
@@ -9264,55 +9229,6 @@
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
    "matches_criteria": true
-  },
-  {
-   "source": "French Pick",
-   "title": "JEAN LEVI'S MIXTE MODERNE",
-   "url": "https://french-pick.com/products/jean-levis-15kg-moderne",
-   "price": 180.0,
-   "shipping": 18.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Politique d'expédition : « les frais de livraison peuvent varier », calculés à l'étape du paiement, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 15 kg : grille de référence 18.00 €.",
-   "total_price": 198.0,
-   "pieces": 30,
-   "pieces_estimated": true,
-   "brands": [
-    "Levi's"
-   ],
-   "brand_sales": 1353,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 17.0,
-    "cost_per_piece": 6.6,
-    "effective_cost": 7.33,
-    "packaging": 0.4,
-    "urssaf": 2.28,
-    "net": 6.99,
-    "net_pct": 41.1,
-    "cost_ratio": 0.388,
-    "coefficient": 2.58,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 209.7,
-   "shipping_verified": false,
-   "shipping_source": "https://french-pick.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/Jean_levi_s_mixte_moderne_site.jpg?v=1775728027&width=480",
-   "track_key": "2d27d01e7a69",
-   "quality_level": "bon",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description/tags : grade A",
-   "id": "8b56c5ee7c5b0506",
-   "score": 86,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-23"
-   }
   },
   {
    "source": "Authentique Vintage",
@@ -9410,56 +9326,6 @@
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
    "matches_criteria": true
-  },
-  {
-   "source": "French Pick",
-   "title": "JEANS LEVI'S MODERNE GRADE B",
-   "url": "https://french-pick.com/products/jeans-levis-grade-b-moderne",
-   "price": 75.0,
-   "shipping": 18.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Politique d'expédition : « les frais de livraison peuvent varier », calculés à l'étape du paiement, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 15 kg : grille de référence 18.00 €.",
-   "total_price": 93.0,
-   "pieces": 30,
-   "pieces_estimated": true,
-   "brands": [
-    "Levi's"
-   ],
-   "brand_sales": 1353,
-   "resale_basis": "médiane Revendor, −30 % grade B/C (estimation)",
-   "margin": {
-    "resale": 11.9,
-    "cost_per_piece": 3.1,
-    "effective_cost": 3.44,
-    "packaging": 0.4,
-    "urssaf": 1.59,
-    "net": 6.46,
-    "net_pct": 54.3,
-    "cost_ratio": 0.261,
-    "coefficient": 3.84,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 193.8,
-   "shipping_verified": false,
-   "shipping_source": "https://french-pick.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/Jeanlevi_sgradebmodernesite7.png?v=1789637808&width=480",
-   "track_key": "7d381b563991",
-   "quality_level": "bon",
-   "clothing_grade": "B",
-   "clothing_grade_note": "titre : grade B/C",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "c91d02b56af77d6c",
-   "score": 100,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-23"
-   }
   },
   {
    "source": "TAGZ",
@@ -9604,53 +9470,6 @@
   },
   {
    "source": "Authentique Vintage",
-   "title": "T-shirts Nike Vintage - Lot 20, 50, 100 pièces | 100 % Nike 50",
-   "url": "https://authentique-vintage.com/products/t-shirts-nike-vintage-lot-20-50-100-pieces",
-   "price": 225.0,
-   "shipping": 18.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 12.5 kg : grille de référence 18.00 €.",
-   "total_price": 243.0,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Nike"
-   ],
-   "brand_sales": 1405,
-   "resale_basis": "bas de fourchette Revendor (t-shirt/short/accessoire)",
-   "margin": {
-    "resale": 10.0,
-    "cost_per_piece": 2.43,
-    "effective_cost": 2.7,
-    "packaging": 0.4,
-    "urssaf": 1.34,
-    "net": 5.56,
-    "net_pct": 55.6,
-    "cost_ratio": 0.243,
-    "coefficient": 4.12,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 556.0,
-   "shipping_verified": false,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/t-shirts-nike-vintage-lot-seconde-main.webp?v=1796924540&width=480",
-   "track_key": "110f5335f904",
-   "quality_level": "bon",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "5645af67e26d09f7",
-   "score": 100,
-   "first_seen": "2026-12-11T08:16+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "Authentique Vintage",
    "title": "Déstockage - T-shirts Under Armour Sport - Lot de 20, 50 ou 100 pièces 20",
    "url": "https://authentique-vintage.com/products/destockage-t-shirts-under-armour",
    "price": 78.0,
@@ -9693,7 +9512,7 @@
    "id": "20027232a28eaa61",
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -9787,52 +9606,6 @@
    "id": "c34db205e66d8342",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "Label Emmaüs",
-   "title": "Veste coupe-vent K-Way bleu marine XL doublée coton imperméable vintage outdoor",
-   "url": "https://www.label-emmaus.co/fr/veste-coupe-vent-k-way-bleu-marine-xl-doublee-coton-impermeable-vintage-outdoor-107776406/",
-   "price": 21.19,
-   "shipping": 5.5,
-   "import_taxes": 0.0,
-   "shipping_note": "ESTIMATION : frais de port Label Emmaüs (calculés par boutique et chargés après coup sur la fiche, non lisibles sans panier ; CGV : « frais précisés lors de la validation de la commande », relevé 09/12/2026). Frais de service 1.19 € inclus dans le prix.",
-   "total_price": 26.69,
-   "pieces": 1,
-   "pieces_estimated": false,
-   "brands": [
-    "K-Way"
-   ],
-   "brand_sales": 203,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 63.0,
-    "cost_per_piece": 26.69,
-    "effective_cost": 29.66,
-    "packaging": 0.4,
-    "urssaf": 8.44,
-    "net": 24.5,
-    "net_pct": 38.9,
-    "cost_ratio": 0.424,
-    "coefficient": 2.36,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 24.5,
-   "image": "https://www.label-emmaus.co/media/ext/500x500/d1kvfoyrif6wzg.cloudfront.net/assets/images/56/main/ea990776c005be0d5c92f0b051317e93_27e6e26.jpeg.webp",
-   "shipping_verified": false,
-   "shipping_source": "https://www.label-emmaus.co/fr/cgv/",
-   "track_key": "2c0104113b75",
-   "quality_level": "correct",
-   "clothing_grade": "A",
-   "clothing_grade_note": "Label Emmaüs : Très bon état",
-   "id": "9bf46a6ce2b2ba61",
-   "score": 78,
-   "first_seen": "2026-11-26T16:29+01:00",
    "is_new": false,
    "matches_criteria": true
   },
@@ -11001,7 +10774,7 @@
    "id": "072ed2bcc022012c",
    "score": 75,
    "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-24"
@@ -11194,55 +10967,6 @@
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-19"
-   }
-  },
-  {
-   "source": "Place Wholesale",
-   "title": "Box – Pulls Tommy Hilfiger femme vintage 10",
-   "url": "https://place-wholesale.com/products/box-pulls-tommy-hilfiger-femme",
-   "price": 75.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
-   "total_price": 75.0,
-   "pieces": 10,
-   "pieces_estimated": false,
-   "brands": [
-    "Tommy Hilfiger"
-   ],
-   "brand_sales": 1174,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 18.0,
-    "cost_per_piece": 7.5,
-    "effective_cost": 8.33,
-    "packaging": 0.4,
-    "urssaf": 2.41,
-    "net": 6.85,
-    "net_pct": 38.1,
-    "cost_ratio": 0.417,
-    "coefficient": 2.4,
-    "rule_one_third_ok": false
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 68.5,
-   "shipping_verified": true,
-   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-pulls-tommy-hilfiger-femme-vintage-grossiste.jpg?v=1789661649&width=480",
-   "track_key": "71909f0a85c9",
-   "quality_level": "correct",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 90 % grade A",
-   "id": "56a53d94125b4bdf",
-   "score": 93,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-18"
    }
   },
   {
@@ -11750,7 +11474,7 @@
    "id": "516ad6cff733bd90",
    "score": 77,
    "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -12258,10 +11982,7 @@
    "score": 57,
    "first_seen": "2026-12-17T08:16+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-17"
-   }
+   "matches_criteria": true
   },
   {
    "source": "Bee Wholesale",
@@ -12402,55 +12123,6 @@
    "matches_criteria": true
   },
   {
-   "source": "French Pick",
-   "title": "JEAN LEVI'S COUPE DROITE VINTAGE",
-   "url": "https://french-pick.com/products/jean-levis-coupe-droite-vintage-15kg",
-   "price": 210.0,
-   "shipping": 18.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Politique d'expédition : « les frais de livraison peuvent varier », calculés à l'étape du paiement, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 15 kg : grille de référence 18.00 €.",
-   "total_price": 228.0,
-   "pieces": 30,
-   "pieces_estimated": true,
-   "brands": [
-    "Levi's"
-   ],
-   "brand_sales": 1353,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 17.0,
-    "cost_per_piece": 7.6,
-    "effective_cost": 8.44,
-    "packaging": 0.4,
-    "urssaf": 2.28,
-    "net": 5.88,
-    "net_pct": 34.6,
-    "cost_ratio": 0.447,
-    "coefficient": 2.24,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 176.4,
-   "shipping_verified": false,
-   "shipping_source": "https://french-pick.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/Jean_levi_s_coupe_droite_vintage_site.jpg?v=1775659496&width=480",
-   "track_key": "d2f30a5fe2a5",
-   "quality_level": "correct",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description/tags : grade A",
-   "id": "36c028d41c728836",
-   "score": 73,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-23"
-   }
-  },
-  {
    "source": "TAGZ",
    "title": "Lot de 25 pantalons de sport de marque",
    "url": "https://tagz.now/products/pantalons-de-sport-de-marque",
@@ -12549,6 +12221,55 @@
    "matches_criteria": true
   },
   {
+   "source": "Place Wholesale",
+   "title": "Box – Tommy Hilfiger mix vintage x20",
+   "url": "https://place-wholesale.com/products/box-tommy-hilfiger-mix-vintage",
+   "price": 170.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
+   "total_price": 170.0,
+   "pieces": 20,
+   "pieces_estimated": false,
+   "brands": [
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1174,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 18.0,
+    "cost_per_piece": 8.5,
+    "effective_cost": 9.44,
+    "packaging": 0.4,
+    "urssaf": 2.41,
+    "net": 5.74,
+    "net_pct": 31.9,
+    "cost_ratio": 0.472,
+    "coefficient": 2.12,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 114.8,
+   "shipping_verified": true,
+   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-vintage-tommy-hilfiger-mix.jpg?v=1749202723&width=480",
+   "track_key": "14c8fc8c9779",
+   "quality_level": "correct",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 90 % grade A",
+   "id": "21419f2f9c826e35",
+   "score": 77,
+   "first_seen": "2026-12-25T08:15+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-25"
+   }
+  },
+  {
    "source": "TAGZ",
    "title": "Balle de 100 Pantalons de Jogging de Marques Sportswear",
    "url": "https://tagz.now/products/balle-de-100-pantalons-de-jogging-de-marques-sportswear",
@@ -12597,55 +12318,6 @@
    "matches_criteria": true
   },
   {
-   "source": "French Pick",
-   "title": "VESTE EN JEAN LEVI'S, LEE, WRANGLER",
-   "url": "https://french-pick.com/products/veste-en-jean-levis-lee-wrangler-20kg-mix",
-   "price": 300.0,
-   "shipping": 18.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Politique d'expédition : « les frais de livraison peuvent varier », calculés à l'étape du paiement, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 20 kg : grille de référence 18.00 €.",
-   "total_price": 318.0,
-   "pieces": 40,
-   "pieces_estimated": true,
-   "brands": [
-    "Levi's"
-   ],
-   "brand_sales": 1353,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 17.0,
-    "cost_per_piece": 7.95,
-    "effective_cost": 8.83,
-    "packaging": 0.4,
-    "urssaf": 2.28,
-    "net": 5.49,
-    "net_pct": 32.3,
-    "cost_ratio": 0.468,
-    "coefficient": 2.14,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 219.6,
-   "shipping_verified": false,
-   "shipping_source": "https://french-pick.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/Veste_en_jean_Levi_s_Lee_Wrangler_mix_site_2.jpg?v=1780395216&width=480",
-   "track_key": "c45572b0f2d6",
-   "quality_level": "correct",
-   "clothing_grade": "mix",
-   "clothing_grade_note": "description : grade A et B",
-   "id": "8ef3c2c6b6f0b94a",
-   "score": 67,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-23"
-   }
-  },
-  {
    "source": "Place Wholesale",
    "title": "Box – Chemises Tommy Hilfiger Vintage A / x40",
    "url": "https://place-wholesale.com/products/box-chemise-tommy-hilfiger",
@@ -12687,52 +12359,6 @@
    "clothing_grade_note": "description : 90 % grade A",
    "id": "8c047518ca07b20f",
    "score": 67,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "French Pick",
-   "title": "CHEMISE EN JEAN LEVI'S, LEE & WRANGLER",
-   "url": "https://french-pick.com/products/chemise-en-jean-levis-lee-wrangler-mix-10kg",
-   "price": 150.0,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Politique d'expédition : « les frais de livraison peuvent varier », calculés à l'étape du paiement, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 10 kg : grille de référence 11.60 €.",
-   "total_price": 161.6,
-   "pieces": 20,
-   "pieces_estimated": true,
-   "brands": [
-    "Levi's"
-   ],
-   "brand_sales": 1353,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 17.0,
-    "cost_per_piece": 8.08,
-    "effective_cost": 8.98,
-    "packaging": 0.4,
-    "urssaf": 2.28,
-    "net": 5.34,
-    "net_pct": 31.4,
-    "cost_ratio": 0.475,
-    "coefficient": 2.1,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 106.8,
-   "shipping_verified": false,
-   "shipping_source": "https://french-pick.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/Veste_en_jean_levi_s_lee_wrangler_mix_site_dad015e1-eea6-486f-b668-fe14fb83e385.jpg?v=1782722613&width=480",
-   "track_key": "f8445ec5ebac",
-   "quality_level": "correct",
-   "clothing_grade": "mix",
-   "clothing_grade_note": "description : grade A et B",
-   "id": "cee0541f523238a5",
-   "score": 75,
    "first_seen": "2026-12-23T08:19+01:00",
    "is_new": false,
    "matches_criteria": true
@@ -15212,52 +14838,6 @@
    "matches_criteria": true
   },
   {
-   "source": "French Pick",
-   "title": "MIX DESIGUAL",
-   "url": "https://french-pick.com/products/mix-desigual-10kg-moderne",
-   "price": 90.0,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Politique d'expédition : « les frais de livraison peuvent varier », calculés à l'étape du paiement, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 10 kg : grille de référence 11.60 €.",
-   "total_price": 101.6,
-   "pieces": 20,
-   "pieces_estimated": true,
-   "brands": [
-    "marques non précisées"
-   ],
-   "brand_sales": 0,
-   "resale_basis": "estimation lot sans marque précise",
-   "margin": {
-    "resale": 15.0,
-    "cost_per_piece": 5.08,
-    "effective_cost": 5.64,
-    "packaging": 0.4,
-    "urssaf": 2.01,
-    "net": 6.95,
-    "net_pct": 46.3,
-    "cost_ratio": 0.339,
-    "coefficient": 2.95,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": false,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 139.0,
-   "shipping_verified": false,
-   "shipping_source": "https://french-pick.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/Mix_desigual_moderne_2.jpg?v=1780924527&width=480",
-   "track_key": "dd20ec1b8e39",
-   "quality_level": "bon",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description/tags : grade A",
-   "id": "c9e964b55bce4aee",
-   "score": 22,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
    "source": "Vintage Wholesale Spain",
    "title": "Mix Pantalones Parachute Multimarca al por mayor 100 U",
    "url": "https://vintagewholesalespain.com/products/mix-multibrand-parachute-pants",
@@ -16084,53 +15664,6 @@
    "score": 18,
    "first_seen": "2026-12-23T08:19+01:00",
    "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "French Pick",
-   "title": "MIX BRAND GRADE B",
-   "url": "https://french-pick.com/products/mix-brand-grade-b-mix",
-   "price": 350.0,
-   "shipping": 55.8,
-   "import_taxes": 0.0,
-   "shipping_note": "Politique d'expédition : « les frais de livraison peuvent varier », calculés à l'étape du paiement, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 100 kg : grille de référence 55.80 €.",
-   "total_price": 405.8,
-   "pieces": 200,
-   "pieces_estimated": true,
-   "brands": [
-    "marques non précisées"
-   ],
-   "brand_sales": 0,
-   "resale_basis": "estimation lot sans marque précise, −30 % grade B/C (estimation)",
-   "margin": {
-    "resale": 10.5,
-    "cost_per_piece": 2.03,
-    "effective_cost": 2.25,
-    "packaging": 0.4,
-    "urssaf": 1.41,
-    "net": 6.44,
-    "net_pct": 61.3,
-    "cost_ratio": 0.193,
-    "coefficient": 5.17,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": false,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 1288.0,
-   "shipping_verified": false,
-   "shipping_source": "https://french-pick.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/Sportswear_brand_categorie_B_moderne_site.jpg?v=1779372182&width=480",
-   "track_key": "702452b63f71",
-   "quality_level": "bon",
-   "clothing_grade": "B",
-   "clothing_grade_note": "titre : grade B/C",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "d3b22baf5744f39b",
-   "score": 29,
-   "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": true,
    "matches_criteria": true
   },
   {
