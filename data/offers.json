@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:15+01:00",
+ "generated_at": "2026-12-26T08:10+01:00",
  "budget": 100,
  "assumptions": {
   "packaging_per_item": 0.4,
@@ -1754,10 +1754,7 @@
    "score": 100,
    "first_seen": "2026-12-18T08:13+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-18"
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -5760,7 +5757,7 @@
    "id": "9bdbe676cc279fa9",
    "score": 100,
    "first_seen": "2026-12-25T08:15+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-25"
@@ -6430,56 +6427,6 @@
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
    "matches_criteria": true
-  },
-  {
-   "source": "Authentique Vintage",
-   "title": "Déstockage - Pulls Tommy Hilfiger Femme - Lot de 20 ou 50 pièces 20",
-   "url": "https://authentique-vintage.com/products/destockage-pulls-tommy-hilfiger-femme",
-   "price": 158.0,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 6 kg : grille de référence 11.60 €.",
-   "total_price": 169.6,
-   "pieces": 50,
-   "pieces_estimated": false,
-   "brands": [
-    "Tommy Hilfiger"
-   ],
-   "brand_sales": 1174,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 18.0,
-    "cost_per_piece": 3.39,
-    "effective_cost": 3.77,
-    "packaging": 0.4,
-    "urssaf": 2.41,
-    "net": 11.42,
-    "net_pct": 63.4,
-    "cost_ratio": 0.188,
-    "coefficient": 5.31,
-    "rule_one_third_ok": true
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 571.0,
-   "shipping_verified": false,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/shootingpulltommyfemme.jpg?v=1792665143&width=480",
-   "track_key": "90c48ee88782",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 75 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "9df42547a6d38a28",
-   "score": 100,
-   "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
-   }
   },
   {
    "source": "Vintage Box Market",
@@ -9133,10 +9080,7 @@
    "score": 94,
    "first_seen": "2026-12-23T08:19+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-18"
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -12263,7 +12207,7 @@
    "id": "21419f2f9c826e35",
    "score": 77,
    "first_seen": "2026-12-25T08:15+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-25"
@@ -13012,7 +12956,7 @@
   },
   {
    "source": "Bee Wholesale",
-   "title": "Lot de t-shirts de marque (box mix) 100",
+   "title": "Lot de t-shirts de marque à revendre (box mix) 100",
    "url": "https://bee-wholesale.com/products/box-t-shirts-de-marque-mix",
    "price": 540.0,
    "shipping": 0.0,
@@ -13048,14 +12992,14 @@
    "shipping_verified": true,
    "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/box-t-shirts-de-marque-mix-vue-du-dessus.webp?v=1796380468&width=480",
-   "track_key": "a39aa0238d64",
+   "track_key": "919d0bd44d51",
    "quality_level": "correct",
    "clothing_grade": "A",
    "clothing_grade_note": "description : 80 % grade A",
-   "id": "fc64b5cda826b6d0",
+   "id": "fe77c99886e7f1e3",
    "score": 70,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": false,
+   "first_seen": "2026-12-26T08:10+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -16315,7 +16259,7 @@
   },
   {
    "source": "Bee Wholesale",
-   "title": "Produit mix chemise de marque 100",
+   "title": "Lot de chemises de marque (box mix) 100",
    "url": "https://bee-wholesale.com/products/box-chemises-de-marque-mix",
    "price": 600.0,
    "shipping": 0.0,
@@ -16349,14 +16293,14 @@
    "shipping_verified": true,
    "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/lot-chemises-de-marque-seconde-main-vue-de-face.webp?v=1796380468&width=480",
-   "track_key": "486d5045fdb1",
+   "track_key": "95192b805aec",
    "quality_level": "bon",
    "clothing_grade": "A",
    "clothing_grade_note": "description : 80 % grade A",
-   "id": "f6c9efe9b2b0b997",
+   "id": "4aca1a319e275f07",
    "score": 12,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": false,
+   "first_seen": "2026-12-26T08:10+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -17653,7 +17597,7 @@
   },
   {
    "source": "Bee Wholesale",
-   "title": "Produit mix chemise de marque 50",
+   "title": "Lot de chemises de marque (box mix) 50",
    "url": "https://bee-wholesale.com/products/box-chemises-de-marque-mix",
    "price": 325.0,
    "shipping": 0.0,
@@ -17687,14 +17631,14 @@
    "shipping_verified": true,
    "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/lot-chemises-de-marque-seconde-main-vue-de-face.webp?v=1796380468&width=480",
-   "track_key": "a35831192c1b",
+   "track_key": "d0088b7f680b",
    "quality_level": "correct",
    "clothing_grade": "A",
    "clothing_grade_note": "description : 80 % grade A",
-   "id": "7d5838e8e835601e",
+   "id": "d0a214eeed5f65a0",
    "score": 10,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": false,
+   "first_seen": "2026-12-26T08:10+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -18757,7 +18701,7 @@
   },
   {
    "source": "Bee Wholesale",
-   "title": "Produit mix chemise de marque 20",
+   "title": "Lot de chemises de marque (box mix) 20",
    "url": "https://bee-wholesale.com/products/box-chemises-de-marque-mix",
    "price": 140.0,
    "shipping": 0.0,
@@ -18791,14 +18735,14 @@
    "shipping_verified": true,
    "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/lot-chemises-de-marque-seconde-main-vue-de-face.webp?v=1796380468&width=480",
-   "track_key": "3f77e543c87a",
+   "track_key": "0a4205e391cb",
    "quality_level": "correct",
    "clothing_grade": "A",
    "clothing_grade_note": "description : 80 % grade A",
-   "id": "e5b9ce73620973fc",
+   "id": "14d55c581d10c86c",
    "score": 13,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": false,
+   "first_seen": "2026-12-26T08:10+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -19816,7 +19760,7 @@
   },
   {
    "source": "Bee Wholesale",
-   "title": "Produit mix chemise de marque 10",
+   "title": "Lot de chemises de marque (box mix) 10",
    "url": "https://bee-wholesale.com/products/box-chemises-de-marque-mix",
    "price": 75.0,
    "shipping": 0.0,
@@ -19850,14 +19794,14 @@
    "shipping_verified": true,
    "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
    "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/lot-chemises-de-marque-seconde-main-vue-de-face.webp?v=1796380468&width=480",
-   "track_key": "26e2ebce61be",
+   "track_key": "c5d4f06afc3f",
    "quality_level": "correct",
    "clothing_grade": "A",
    "clothing_grade_note": "description : 80 % grade A",
-   "id": "8a08035655f634fe",
+   "id": "c251a2c11ca91fc8",
    "score": 12,
-   "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": false,
+   "first_seen": "2026-12-26T08:10+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
