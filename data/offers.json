@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T08:10+01:00",
+ "generated_at": "2026-12-31T08:10+01:00",
  "budget": 100,
  "assumptions": {
   "packaging_per_item": 0.4,
@@ -708,7 +708,7 @@
    "id": "5bb7a5627a0d3b1e",
    "score": 100,
    "first_seen": "2026-12-30T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-30"
@@ -810,6 +810,56 @@
    "first_seen": "2026-11-25T20:49+01:00",
    "is_new": false,
    "matches_criteria": true
+  },
+  {
+   "source": "Bee Wholesale",
+   "title": "Lot de polaires Columbia 10",
+   "url": "https://bee-wholesale.com/products/lot-polaire-columbia",
+   "price": 180.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais ou locker Mondial Relay offert sans minimum d'achat ; domicile de 8,71 € à 32,70 € selon le poids, offert dès 300 € (politique d'expédition mise à jour le 05/12/2026, relevé 09/12/2026).",
+   "total_price": 180.0,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "Columbia"
+   ],
+   "brand_sales": 369,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 17.0,
+    "cost_per_piece": 1.8,
+    "effective_cost": 2.0,
+    "packaging": 0.4,
+    "urssaf": 2.28,
+    "net": 12.32,
+    "net_pct": 72.5,
+    "cost_ratio": 0.106,
+    "coefficient": 9.44,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "in",
+   "avoid": false,
+   "net_total": 1232.0,
+   "shipping_verified": true,
+   "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/lot-polaires-columbia-seconde-main-carton-ouvert.webp?v=1796379465&width=480",
+   "track_key": "8fc4190d6f39",
+   "quality_level": "top",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "2fb93c6c4875893a",
+   "score": 100,
+   "first_seen": "2026-12-31T08:10+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-31"
+   }
   },
   {
    "source": "Authentique Vintage",
@@ -1000,10 +1050,7 @@
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-23"
-   }
+   "matches_criteria": true
   },
   {
    "source": "Authentique Vintage",
@@ -1245,6 +1292,56 @@
   },
   {
    "source": "Bee Wholesale",
+   "title": "Lot de polaires Columbia 20",
+   "url": "https://bee-wholesale.com/products/lot-polaire-columbia",
+   "price": 338.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais ou locker Mondial Relay offert sans minimum d'achat ; domicile de 8,71 € à 32,70 € selon le poids, offert dès 300 € (politique d'expédition mise à jour le 05/12/2026, relevé 09/12/2026).",
+   "total_price": 338.0,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "Columbia"
+   ],
+   "brand_sales": 369,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 17.0,
+    "cost_per_piece": 3.38,
+    "effective_cost": 3.76,
+    "packaging": 0.4,
+    "urssaf": 2.28,
+    "net": 10.57,
+    "net_pct": 62.2,
+    "cost_ratio": 0.199,
+    "coefficient": 5.03,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "in",
+   "avoid": false,
+   "net_total": 1057.0,
+   "shipping_verified": true,
+   "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/lot-polaires-columbia-seconde-main-carton-ouvert.webp?v=1796379465&width=480",
+   "track_key": "ba78b0e4c4a4",
+   "quality_level": "top",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "e0daa64e73191319",
+   "score": 100,
+   "first_seen": "2026-12-31T08:10+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-31"
+   }
+  },
+  {
+   "source": "Bee Wholesale",
    "title": "Lot de sweats Adidas vintage 50",
    "url": "https://bee-wholesale.com/products/lot-sweat-adidas-vintage",
    "price": 601.0,
@@ -1428,7 +1525,7 @@
    "id": "b8028587916674f9",
    "score": 100,
    "first_seen": "2026-12-30T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-30"
@@ -3170,6 +3267,55 @@
    "matches_criteria": true
   },
   {
+   "source": "United Vintage",
+   "title": "CHRISTMAS DROP 25x Pièces Pull Tommy Hilfiger H/F (FAST DISPATCH) X25 PIÈCES",
+   "url": "https://united-vintage.com/products/autumn-drop-25x-pieces-pull-tommy-hilfiger-h-f-48h-dispatch",
+   "price": 199.95,
+   "shipping": 11.6,
+   "import_taxes": 0.0,
+   "shipping_note": "Expédition DPD ; frais calculés au paiement selon le pays, le poids et le transporteur, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 10 kg : grille de référence 11.60 €.",
+   "total_price": 211.55,
+   "pieces": 25,
+   "pieces_estimated": false,
+   "brands": [
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1174,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 18.0,
+    "cost_per_piece": 8.46,
+    "effective_cost": 9.4,
+    "packaging": 0.4,
+    "urssaf": 2.41,
+    "net": 5.79,
+    "net_pct": 32.1,
+    "cost_ratio": 0.47,
+    "coefficient": 2.13,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "in",
+   "avoid": false,
+   "net_total": 144.75,
+   "shipping_verified": false,
+   "shipping_source": "https://www.united-vintage.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0411/9619/1908/files/pullthhf.png?v=1790004757&width=480",
+   "track_key": "0e6d86f7d3b6",
+   "quality_level": "correct",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A",
+   "id": "c1fecb899ea2f075",
+   "score": 98,
+   "first_seen": "2026-12-31T08:10+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-31"
+   }
+  },
+  {
    "source": "Vintage Wholesale Spain",
    "title": "MIX COLUMBIA 20 Kg",
    "url": "https://vintagewholesalespain.com/products/mix-columbia",
@@ -3262,6 +3408,55 @@
    "matches_criteria": true
   },
   {
+   "source": "Bee Wholesale",
+   "title": "Lot de polaires Columbia 50",
+   "url": "https://bee-wholesale.com/products/lot-polaire-columbia",
+   "price": 801.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais ou locker Mondial Relay offert sans minimum d'achat ; domicile de 8,71 € à 32,70 € selon le poids, offert dès 300 € (politique d'expédition mise à jour le 05/12/2026, relevé 09/12/2026).",
+   "total_price": 801.0,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "Columbia"
+   ],
+   "brand_sales": 369,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 17.0,
+    "cost_per_piece": 8.01,
+    "effective_cost": 8.9,
+    "packaging": 0.4,
+    "urssaf": 2.28,
+    "net": 5.42,
+    "net_pct": 31.9,
+    "cost_ratio": 0.471,
+    "coefficient": 2.12,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "in",
+   "avoid": false,
+   "net_total": 542.0,
+   "shipping_verified": true,
+   "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/lot-polaires-columbia-seconde-main-carton-ouvert.webp?v=1796379465&width=480",
+   "track_key": "bfd78559c33f",
+   "quality_level": "correct",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "id": "dcbcd87ca19e1baf",
+   "score": 82,
+   "first_seen": "2026-12-31T08:10+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-31"
+   }
+  },
+  {
    "source": "TAGZ",
    "title": "Balle de 100 pulls Tommy Hilfiger homme",
    "url": "https://tagz.now/products/balle-de-100-pulls-tommy-hilfiger-homme",
@@ -3352,10 +3547,7 @@
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-23"
-   }
+   "matches_criteria": true
   },
   {
    "source": "United Vintage",
@@ -3544,6 +3736,56 @@
    "first_seen": "2026-12-17T08:16+01:00",
    "is_new": false,
    "matches_criteria": true
+  },
+  {
+   "source": "Bee Wholesale",
+   "title": "Lot de sweats Stone Island seconde main 10",
+   "url": "https://bee-wholesale.com/products/lot-sweat-stone-island-seconde-main",
+   "price": 450.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais ou locker Mondial Relay offert sans minimum d'achat ; domicile de 8,71 € à 32,70 € selon le poids, offert dès 300 € (politique d'expédition mise à jour le 05/12/2026, relevé 09/12/2026).",
+   "total_price": 450.0,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "marques non précisées"
+   ],
+   "brand_sales": 0,
+   "resale_basis": "estimation lot sans marque précise",
+   "margin": {
+    "resale": 15.0,
+    "cost_per_piece": 4.5,
+    "effective_cost": 5.0,
+    "packaging": 0.4,
+    "urssaf": 2.01,
+    "net": 7.59,
+    "net_pct": 50.6,
+    "cost_ratio": 0.3,
+    "coefficient": 3.33,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": false,
+   "season": "in",
+   "avoid": false,
+   "net_total": 759.0,
+   "shipping_verified": true,
+   "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/lot-sweats-stone-island-seconde-main-carton-ouvert.webp?v=1796380468&width=480",
+   "track_key": "1897410077ab",
+   "quality_level": "bon",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "33f2461045404e58",
+   "score": 46,
+   "first_seen": "2026-12-31T08:10+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-31"
+   }
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -5765,10 +6007,7 @@
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-23"
-   }
+   "matches_criteria": true
   },
   {
    "source": "Authentique Vintage",
@@ -6395,6 +6634,59 @@
    "matches_criteria": true
   },
   {
+   "source": "Bee Wholesale",
+   "title": "Box polos de marque 100",
+   "url": "https://bee-wholesale.com/products/box-polos-de-marque",
+   "price": 650.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais ou locker Mondial Relay offert sans minimum d'achat ; domicile de 8,71 € à 32,70 € selon le poids, offert dès 300 € (politique d'expédition mise à jour le 05/12/2026, relevé 09/12/2026).",
+   "total_price": 650.0,
+   "pieces": 100,
+   "pieces_estimated": false,
+   "brands": [
+    "Ralph Lauren",
+    "Tommy Hilfiger",
+    "Lacoste",
+    "Polo Ralph Lauren"
+   ],
+   "brand_sales": 1665,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 21.55,
+    "cost_per_piece": 6.5,
+    "effective_cost": 7.22,
+    "packaging": 0.4,
+    "urssaf": 2.89,
+    "net": 11.04,
+    "net_pct": 51.2,
+    "cost_ratio": 0.302,
+    "coefficient": 3.32,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 1104.0,
+   "shipping_verified": true,
+   "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/box-polos-de-marque-seconde-main-carton-ouvert.webp?v=1796745771&width=480",
+   "track_key": "18f1e49db57d",
+   "quality_level": "top",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "a07bc8c4307f4fcb",
+   "score": 100,
+   "first_seen": "2026-12-31T08:10+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-31"
+   }
+  },
+  {
    "source": "TAGZ",
    "title": "Box de Chemises de Marques 100",
    "url": "https://tagz.now/products/box-de-chemises-de-marques",
@@ -6629,6 +6921,58 @@
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
    "matches_criteria": true
+  },
+  {
+   "source": "Bee Wholesale",
+   "title": "Box polos de marque 50",
+   "url": "https://bee-wholesale.com/products/box-polos-de-marque",
+   "price": 350.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais ou locker Mondial Relay offert sans minimum d'achat ; domicile de 8,71 € à 32,70 € selon le poids, offert dès 300 € (politique d'expédition mise à jour le 05/12/2026, relevé 09/12/2026).",
+   "total_price": 350.0,
+   "pieces": 50,
+   "pieces_estimated": false,
+   "brands": [
+    "Ralph Lauren",
+    "Tommy Hilfiger",
+    "Lacoste",
+    "Polo Ralph Lauren"
+   ],
+   "brand_sales": 1665,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 21.55,
+    "cost_per_piece": 7.0,
+    "effective_cost": 7.78,
+    "packaging": 0.4,
+    "urssaf": 2.89,
+    "net": 10.48,
+    "net_pct": 48.7,
+    "cost_ratio": 0.325,
+    "coefficient": 3.08,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 524.0,
+   "shipping_verified": true,
+   "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/box-polos-de-marque-seconde-main-carton-ouvert.webp?v=1796745771&width=480",
+   "track_key": "6e881d3a0b9f",
+   "quality_level": "top",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "id": "9468dcf9edeec346",
+   "score": 100,
+   "first_seen": "2026-12-31T08:10+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-31"
+   }
   },
   {
    "source": "Bee Wholesale",
@@ -6916,53 +7260,6 @@
    "id": "e2a233b2961d188a",
    "score": 100,
    "first_seen": "2026-12-23T08:19+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "Vinqa",
-   "title": "BOX - Pulls Tommy Hilfiger Femme 100 PIÈCES",
-   "url": "https://vinqa-grossiste.com/products/box-pulls-tommy-hilfiger-femme",
-   "price": 500.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Livraison offerte en point relais (page d'accueil, relevé 09/12/2026). Expédition depuis la France, pas de frais de douane.",
-   "total_price": 500.0,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Tommy Hilfiger"
-   ],
-   "brand_sales": 1174,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 18.0,
-    "cost_per_piece": 5.0,
-    "effective_cost": 5.56,
-    "packaging": 0.4,
-    "urssaf": 2.41,
-    "net": 9.63,
-    "net_pct": 53.5,
-    "cost_ratio": 0.278,
-    "coefficient": 3.6,
-    "rule_one_third_ok": true
-   },
-   "gender": "femme",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 963.0,
-   "shipping_verified": true,
-   "shipping_source": "https://vinqa-grossiste.com/",
-   "image": "https://cdn.shopify.com/s/files/1/0726/7781/8714/files/tommy_femme_ia_photo_produit.png?v=1774630255&width=480",
-   "track_key": "3cac0d00efaf",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description/tags : grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "b30135cdab17e59d",
-   "score": 100,
-   "first_seen": "2026-11-26T08:03+01:00",
    "is_new": false,
    "matches_criteria": true
   },
@@ -7577,6 +7874,110 @@
    "matches_criteria": true
   },
   {
+   "source": "Bee Wholesale",
+   "title": "Box polos de marque 20",
+   "url": "https://bee-wholesale.com/products/box-polos-de-marque",
+   "price": 150.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais ou locker Mondial Relay offert sans minimum d'achat ; domicile de 8,71 € à 32,70 € selon le poids, offert dès 300 € (politique d'expédition mise à jour le 05/12/2026, relevé 09/12/2026).",
+   "total_price": 150.0,
+   "pieces": 20,
+   "pieces_estimated": false,
+   "brands": [
+    "Ralph Lauren",
+    "Tommy Hilfiger",
+    "Lacoste",
+    "Polo Ralph Lauren"
+   ],
+   "brand_sales": 1665,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 21.55,
+    "cost_per_piece": 7.5,
+    "effective_cost": 8.33,
+    "packaging": 0.4,
+    "urssaf": 2.89,
+    "net": 9.93,
+    "net_pct": 46.1,
+    "cost_ratio": 0.348,
+    "coefficient": 2.87,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 198.6,
+   "shipping_verified": true,
+   "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/box-polos-de-marque-seconde-main-carton-ouvert.webp?v=1796745771&width=480",
+   "track_key": "8023f107c354",
+   "quality_level": "bon",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "id": "6677e25dcda2d006",
+   "score": 100,
+   "first_seen": "2026-12-31T08:10+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-31"
+   }
+  },
+  {
+   "source": "Bee Wholesale",
+   "title": "Box polos de marque 10",
+   "url": "https://bee-wholesale.com/products/box-polos-de-marque",
+   "price": 80.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais ou locker Mondial Relay offert sans minimum d'achat ; domicile de 8,71 € à 32,70 € selon le poids, offert dès 300 € (politique d'expédition mise à jour le 05/12/2026, relevé 09/12/2026).",
+   "total_price": 80.0,
+   "pieces": 10,
+   "pieces_estimated": false,
+   "brands": [
+    "Ralph Lauren",
+    "Tommy Hilfiger",
+    "Lacoste",
+    "Polo Ralph Lauren"
+   ],
+   "brand_sales": 1665,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 21.55,
+    "cost_per_piece": 8.0,
+    "effective_cost": 8.89,
+    "packaging": 0.4,
+    "urssaf": 2.89,
+    "net": 9.37,
+    "net_pct": 43.5,
+    "cost_ratio": 0.371,
+    "coefficient": 2.69,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 93.7,
+   "shipping_verified": true,
+   "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/box-polos-de-marque-seconde-main-carton-ouvert.webp?v=1796745771&width=480",
+   "track_key": "767684801360",
+   "quality_level": "bon",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description : 80 % grade A",
+   "id": "8b1faf8b0d4c011b",
+   "score": 100,
+   "first_seen": "2026-12-31T08:10+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-31"
+   }
+  },
+  {
    "source": "Authentique Vintage",
    "title": "Chemises Lacoste - Lot 20, 50, 100 pièces 50",
    "url": "https://authentique-vintage.com/products/chemises-lacoste-lot-20-50-100-pieces",
@@ -7899,6 +8300,55 @@
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
    "matches_criteria": true
+  },
+  {
+   "source": "Vinqa",
+   "title": "BOX - Pulls Tommy Hilfiger Femme 20 PIÈCES",
+   "url": "https://vinqa-grossiste.com/products/box-pulls-tommy-hilfiger-femme",
+   "price": 130.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Livraison offerte en point relais (page d'accueil, relevé 09/12/2026). Expédition depuis la France, pas de frais de douane.",
+   "total_price": 130.0,
+   "pieces": 20,
+   "pieces_estimated": false,
+   "brands": [
+    "Tommy Hilfiger"
+   ],
+   "brand_sales": 1174,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 18.0,
+    "cost_per_piece": 6.5,
+    "effective_cost": 7.22,
+    "packaging": 0.4,
+    "urssaf": 2.41,
+    "net": 7.97,
+    "net_pct": 44.3,
+    "cost_ratio": 0.361,
+    "coefficient": 2.77,
+    "rule_one_third_ok": false
+   },
+   "gender": "femme",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 159.4,
+   "shipping_verified": true,
+   "shipping_source": "https://vinqa-grossiste.com/",
+   "image": "https://cdn.shopify.com/s/files/1/0726/7781/8714/files/tommy_femme_ia_photo_produit.png?v=1774630255&width=480",
+   "track_key": "05bef342eebf",
+   "quality_level": "bon",
+   "clothing_grade": "A",
+   "clothing_grade_note": "description/tags : grade A",
+   "id": "fc1dbabaf75bde44",
+   "score": 100,
+   "first_seen": "2026-12-31T08:10+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2026-12-31"
+   }
   },
   {
    "source": "TAGZ",
@@ -8756,6 +9206,52 @@
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
    "is_new": false,
+   "matches_criteria": true
+  },
+  {
+   "source": "Bee Wholesale",
+   "title": "Box jeans Levi's grade C 20",
+   "url": "https://bee-wholesale.com/products/box-jeans-levis-grade-c",
+   "price": 80.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais ou locker Mondial Relay offert sans minimum d'achat ; domicile de 8,71 € à 32,70 € selon le poids, offert dès 300 € (politique d'expédition mise à jour le 05/12/2026, relevé 09/12/2026).",
+   "total_price": 80.0,
+   "pieces": 20,
+   "pieces_estimated": false,
+   "brands": [
+    "Levi's"
+   ],
+   "brand_sales": 1353,
+   "resale_basis": "médiane Revendor, −30 % grade B/C (estimation)",
+   "margin": {
+    "resale": 11.9,
+    "cost_per_piece": 4.0,
+    "effective_cost": 4.44,
+    "packaging": 0.4,
+    "urssaf": 1.59,
+    "net": 5.46,
+    "net_pct": 45.9,
+    "cost_ratio": 0.336,
+    "coefficient": 2.98,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 109.2,
+   "shipping_verified": true,
+   "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/box-jeans-levis-grade-c-seconde-main.webp?v=1798634145&width=480",
+   "track_key": "fe6696602aff",
+   "quality_level": "bon",
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C",
+   "id": "a73aed1e578ddf6a",
+   "score": 100,
+   "first_seen": "2026-12-31T08:10+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -11498,10 +11994,7 @@
    "score": 93,
    "first_seen": "2026-12-23T08:19+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-23"
-   }
+   "matches_criteria": true
   },
   {
    "source": "Bee Wholesale",
@@ -12336,6 +12829,52 @@
    "score": 64,
    "first_seen": "2026-12-11T08:16+01:00",
    "is_new": false,
+   "matches_criteria": true
+  },
+  {
+   "source": "Bee Wholesale",
+   "title": "Box jeans Levi's grade C 10",
+   "url": "https://bee-wholesale.com/products/box-jeans-levis-grade-c",
+   "price": 50.0,
+   "shipping": 0.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Point relais ou locker Mondial Relay offert sans minimum d'achat ; domicile de 8,71 € à 32,70 € selon le poids, offert dès 300 € (politique d'expédition mise à jour le 05/12/2026, relevé 09/12/2026).",
+   "total_price": 50.0,
+   "pieces": 10,
+   "pieces_estimated": false,
+   "brands": [
+    "Levi's"
+   ],
+   "brand_sales": 1353,
+   "resale_basis": "médiane Revendor, −30 % grade B/C (estimation)",
+   "margin": {
+    "resale": 11.9,
+    "cost_per_piece": 5.0,
+    "effective_cost": 5.56,
+    "packaging": 0.4,
+    "urssaf": 1.59,
+    "net": 4.35,
+    "net_pct": 36.6,
+    "cost_ratio": 0.42,
+    "coefficient": 2.38,
+    "rule_one_third_ok": false
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 43.5,
+   "shipping_verified": true,
+   "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/box-jeans-levis-grade-c-seconde-main.webp?v=1798634145&width=480",
+   "track_key": "bfcb30218895",
+   "quality_level": "correct",
+   "clothing_grade": "B",
+   "clothing_grade_note": "titre : grade B/C",
+   "id": "51a88c438521fe07",
+   "score": 94,
+   "first_seen": "2026-12-31T08:10+01:00",
+   "is_new": true,
    "matches_criteria": true
   },
   {
@@ -16604,10 +17143,7 @@
    "score": 8,
    "first_seen": "2026-12-23T08:19+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-23"
-   }
+   "matches_criteria": true
   },
   {
    "source": "Premium Vintage Wholesale",
