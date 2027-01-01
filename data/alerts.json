@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:10+01:00",
+ "generated_at": "2027-01-01T08:17+01:00",
  "note": "Nouvelles offres depuis le dernier rafraîchissement qui correspondent aux critères (marque prioritaire du baromètre avec marge nette > 0, ou autre marque au-dessus du seuil de 3 € nets/pièce et règle du 1/3). Tri : marques prioritaires d'abord (par volume de ventes), répartition visée 80 % femme / 20 % homme. Aucune donnée n'est lue sur Vinted, Leboncoin ou eBay.",
  "gender_mix": {
   "femme": 0.8,
@@ -17,11 +17,11 @@
   "exclude_off_season": true,
   "note": "Règle paramétrable, calée sur les pratiques publiques des revendeurs : viser un coefficient revente/achat d'au moins x2 (cible courante, x2,5 à x3 étant l'idéal) et une marge nette d'au moins 3 € par pièce après port, emballage, 10 % d'invendus et URSSAF. Sources : FripDrop (coefficients constatés souvent entre x1,9 et x3,5 sur des box de marque), reseller20-ecosysteme.com (viser x2, idéalement x2,5 à x3), Revendor et Pikmatic (règle du tiers = niveau « top »). Les offres à marge nette ≤ 0 sont exclues. Le 1/3 n'est plus un filtre dur : c'est le niveau « top ». Tri : pièces de saison d'abord, puis marques du baromètre, puis marge nette."
  },
- "count": 26,
+ "count": 16,
  "by_gender": {
   "femme": 3,
   "homme": 0,
-  "mixte": 23
+  "mixte": 13
  },
  "offers": [
   {
@@ -167,7 +167,7 @@
    "id": "fc1dbabaf75bde44",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -280,106 +280,6 @@
    }
   },
   {
-   "source": "Authentique Vintage",
-   "title": "Sweat & Hoodie ADIDAS Vintage - Lot 20, 50, 100 pièces | 100% Adidas 20",
-   "url": "https://authentique-vintage.com/products/sweat-hoodie-adidas-vintage-lot-20-50-100-pieces-100-nike-grade-a",
-   "price": 198.0,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 8 kg : grille de référence 11.60 €.",
-   "total_price": 209.6,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "adidas"
-   ],
-   "brand_sales": 1362,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 20.0,
-    "cost_per_piece": 2.1,
-    "effective_cost": 2.33,
-    "packaging": 0.4,
-    "urssaf": 2.68,
-    "net": 14.59,
-    "net_pct": 73.0,
-    "cost_ratio": 0.105,
-    "coefficient": 9.54,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 1459.0,
-   "shipping_verified": false,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-1-sweat-shirt-adidas-d-occasion-sans-tache-sur-fond-noir-de-face-un-produit-phare-qui-donne-envie-d-acheter-met-des-produits-qui-ressorte-bien-couleur-sur-fond-noir-de-face.png?v=1772371289&width=480",
-   "track_key": "2f87d97f41a7",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "3df3547f885ca5c3",
-   "score": 100,
-   "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
-   }
-  },
-  {
-   "source": "Authentique Vintage",
-   "title": "Pull Tommy Hilfiger - Lot 20, 50, 100 pièces | Maille Vintage & Premium 20",
-   "url": "https://authentique-vintage.com/products/pull-tommy-hilfiger-lot-20-50-100-pieces-maille-vintage-premium-grade-a",
-   "price": 198.0,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 7 kg : grille de référence 11.60 €.",
-   "total_price": 209.6,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Tommy Hilfiger"
-   ],
-   "brand_sales": 1174,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 18.0,
-    "cost_per_piece": 2.1,
-    "effective_cost": 2.33,
-    "packaging": 0.4,
-    "urssaf": 2.41,
-    "net": 12.86,
-    "net_pct": 71.4,
-    "cost_ratio": 0.116,
-    "coefficient": 8.59,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 1286.0,
-   "shipping_verified": false,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-1-pull-tommy-hilfigher-d-occasion-sans-tache-sur-noir-de-face-un-produit-phare-qui-donne-envie-d-acheter-met-des-produits-qui-ressorte-bien-couleur-sur-fond-noir.png?v=1772372031&width=480",
-   "track_key": "3a34dbadd8cb",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "d8e87e9d3405f698",
-   "score": 100,
-   "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
-   }
-  },
-  {
    "source": "Bee Wholesale",
    "title": "Lot de polaires Columbia 10",
    "url": "https://bee-wholesale.com/products/lot-polaire-columbia",
@@ -423,110 +323,10 @@
    "id": "2fb93c6c4875893a",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
-   }
-  },
-  {
-   "source": "Authentique Vintage",
-   "title": "Pull Lacoste Vintage & Moderne - Lot 20, 50, 100 pièces 20",
-   "url": "https://authentique-vintage.com/products/pull-lacoste-vintage-moderne-lot-20-50-100-pieces-grade-a",
-   "price": 420.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € (source : https://authentique-vintage.com/policies/shipping-policy, relevé 09/12/2026).",
-   "total_price": 420.0,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Lacoste"
-   ],
-   "brand_sales": 715,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 20.0,
-    "cost_per_piece": 4.2,
-    "effective_cost": 4.67,
-    "packaging": 0.4,
-    "urssaf": 2.68,
-    "net": 12.25,
-    "net_pct": 61.3,
-    "cost_ratio": 0.21,
-    "coefficient": 4.76,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 1225.0,
-   "shipping_verified": true,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-1-pull-lacoste-vintage-d-occasion-sans-tache-sur-noir-de-face-un-produit-phare-qui-donne-envie-d-acheter-met-un-produits-de-couleur-qui-ressorte-bien-sur-fond-noir.png?v=1772440894&width=480",
-   "track_key": "18c5dac8faee",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "f8b9dd7735ab5e47",
-   "score": 100,
-   "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
-   }
-  },
-  {
-   "source": "Authentique Vintage",
-   "title": "Box Levi's \"Full Denim\" - Lot 20, 50, 100 pièces | Mix Vestes, Chemises, Sweats ... 20",
-   "url": "https://authentique-vintage.com/products/box-levis-full-denim-lot-20-50-100-pieces-mix-vestes-chemises-sweats-grade-a",
-   "price": 220.0,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 8 kg : grille de référence 11.60 €.",
-   "total_price": 231.6,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Levi's"
-   ],
-   "brand_sales": 1353,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 17.0,
-    "cost_per_piece": 2.32,
-    "effective_cost": 2.57,
-    "packaging": 0.4,
-    "urssaf": 2.28,
-    "net": 11.75,
-    "net_pct": 69.1,
-    "cost_ratio": 0.136,
-    "coefficient": 7.34,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 1175.0,
-   "shipping_verified": false,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-2-veste-levis-d-occasion-en-haut-1-chemise-levis-d-occasion-au-centre-et-2-t-shirt-levis-d-occasion-en-bas-de-face-sur-fond-noir-met-des-mod-les-phare-et-des-mod-les-diff-rent.png?v=1772555775&width=480",
-   "track_key": "fa9701965ab7",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "5294d29ddbd7d2aa",
-   "score": 100,
-   "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
    }
   },
   {
@@ -573,60 +373,10 @@
    "id": "e0daa64e73191319",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-31"
-   }
-  },
-  {
-   "source": "Authentique Vintage",
-   "title": "Box Lacoste - Lot 20, 50, 100 pièces | Mix Homme & Femme | Sweat, T-shirt, Chemise, Pantalon 20",
-   "url": "https://authentique-vintage.com/products/box-lacoste-off-the-wall-lot-20-50-100-pieces-mix-homme-femme-sweat-t-shirt-chemise-pantalon-grade-a",
-   "price": 380.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € (source : https://authentique-vintage.com/policies/shipping-policy, relevé 09/12/2026).",
-   "total_price": 380.0,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Lacoste"
-   ],
-   "brand_sales": 715,
-   "resale_basis": "bas de fourchette Revendor (t-shirt/short/accessoire)",
-   "margin": {
-    "resale": 14.0,
-    "cost_per_piece": 3.8,
-    "effective_cost": 4.22,
-    "packaging": 0.4,
-    "urssaf": 1.88,
-    "net": 7.5,
-    "net_pct": 53.6,
-    "cost_ratio": 0.271,
-    "coefficient": 3.68,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 750.0,
-   "shipping_verified": true,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-2-polo-lacoste-d-occasion-en-haut-1-veste-lacoste-d-occasion-au-centre-et-2-pantalons-lacoste-d-occasion-en-bas-de-face-sur-fond-noir-met-des-mod-les-phare-et-des-mod-les-diff.png?v=1772619590&width=480",
-   "track_key": "6eb2a6b02d6d",
-   "quality_level": "bon",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "ad29dee5ee30a49a",
-   "score": 100,
-   "first_seen": "2026-12-24T08:11+01:00",
    "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
-    "date": "2026-12-24"
+    "date": "2026-12-31"
    }
   },
   {
@@ -672,7 +422,7 @@
    "id": "c1fecb899ea2f075",
    "score": 98,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -721,7 +471,7 @@
    "id": "dcbcd87ca19e1baf",
    "score": 82,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -771,7 +521,7 @@
    "id": "33f2461045404e58",
    "score": 46,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -874,7 +624,7 @@
    "id": "a07bc8c4307f4fcb",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -926,62 +676,10 @@
    "id": "9468dcf9edeec346",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-31"
-   }
-  },
-  {
-   "source": "Authentique Vintage",
-   "title": "T-shirts Mix Marques Premium - Lot 20, 50, 100 pièces | Ralph Lauren, Lacoste, Tommy, Guess 20",
-   "url": "https://authentique-vintage.com/products/lot-de-20-t-shirts-premium-ralph-lauren-lacoste-tommy-hilfiger-grade-a",
-   "price": 130.0,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 4 kg : grille de référence 11.60 €.",
-   "total_price": 141.6,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Ralph Lauren",
-    "Tommy Hilfiger",
-    "Lacoste"
-   ],
-   "brand_sales": 1665,
-   "resale_basis": "bas de fourchette Revendor (t-shirt/short/accessoire)",
-   "margin": {
-    "resale": 13.67,
-    "cost_per_piece": 1.42,
-    "effective_cost": 1.57,
-    "packaging": 0.4,
-    "urssaf": 1.83,
-    "net": 9.86,
-    "net_pct": 72.2,
-    "cost_ratio": 0.104,
-    "coefficient": 9.65,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 986.0,
-   "shipping_verified": false,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-2-t-shirt-ralph-lauren-d-occasion-en-haut-1-t-shirt-guess-d-occasion-au-centre-et-2-t-shirt-lacoste-d-occasion-en-bas-de-face-sur-fond-noir-met-des-mod-les-phare-et-des-mod-le_1d74edd1-0544-461d-b13f-95da351d0f2a.png?v=1772369107&width=480",
-   "track_key": "f0d26884bf0e",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "b58c53c7aef5e84f",
-   "score": 100,
-   "first_seen": "2026-12-24T08:11+01:00",
    "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
-    "date": "2026-12-24"
+    "date": "2026-12-31"
    }
   },
   {
@@ -1030,7 +728,7 @@
    "id": "6677e25dcda2d006",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -1082,157 +780,10 @@
    "id": "8b1faf8b0d4c011b",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
-   }
-  },
-  {
-   "source": "Authentique Vintage",
-   "title": "T-shirts Mix Marques Premium - Lot 20, 50, 100 pièces | Ralph Lauren, Lacoste, Tommy, Guess 50",
-   "url": "https://authentique-vintage.com/products/lot-de-20-t-shirts-premium-ralph-lauren-lacoste-tommy-hilfiger-grade-a",
-   "price": 325.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € (source : https://authentique-vintage.com/policies/shipping-policy, relevé 09/12/2026).",
-   "total_price": 325.0,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Ralph Lauren",
-    "Tommy Hilfiger",
-    "Lacoste"
-   ],
-   "brand_sales": 1665,
-   "resale_basis": "bas de fourchette Revendor (t-shirt/short/accessoire)",
-   "margin": {
-    "resale": 13.67,
-    "cost_per_piece": 3.25,
-    "effective_cost": 3.61,
-    "packaging": 0.4,
-    "urssaf": 1.83,
-    "net": 7.83,
-    "net_pct": 57.3,
-    "cost_ratio": 0.238,
-    "coefficient": 4.21,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 783.0,
-   "shipping_verified": true,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-2-t-shirt-ralph-lauren-d-occasion-en-haut-1-t-shirt-guess-d-occasion-au-centre-et-2-t-shirt-lacoste-d-occasion-en-bas-de-face-sur-fond-noir-met-des-mod-les-phare-et-des-mod-le_1d74edd1-0544-461d-b13f-95da351d0f2a.png?v=1772369107&width=480",
-   "track_key": "f3da89350622",
-   "quality_level": "bon",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "175963c94c801624",
-   "score": 100,
-   "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
-   }
-  },
-  {
-   "source": "Bee Wholesale",
-   "title": "Box jeans Levi's grade C 20",
-   "url": "https://bee-wholesale.com/products/box-jeans-levis-grade-c",
-   "price": 80.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Point relais ou locker Mondial Relay offert sans minimum d'achat ; domicile de 8,71 € à 32,70 € selon le poids, offert dès 300 € (politique d'expédition mise à jour le 05/12/2026, relevé 09/12/2026).",
-   "total_price": 80.0,
-   "pieces": 20,
-   "pieces_estimated": false,
-   "brands": [
-    "Levi's"
-   ],
-   "brand_sales": 1353,
-   "resale_basis": "médiane Revendor, −30 % grade B/C (estimation)",
-   "margin": {
-    "resale": 11.9,
-    "cost_per_piece": 4.0,
-    "effective_cost": 4.44,
-    "packaging": 0.4,
-    "urssaf": 1.59,
-    "net": 5.46,
-    "net_pct": 45.9,
-    "cost_ratio": 0.336,
-    "coefficient": 2.98,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 109.2,
-   "shipping_verified": true,
-   "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/box-jeans-levis-grade-c-seconde-main.webp?v=1798634145&width=480",
-   "track_key": "fe6696602aff",
-   "quality_level": "bon",
-   "clothing_grade": "B",
-   "clothing_grade_note": "titre : grade B/C",
-   "id": "a73aed1e578ddf6a",
-   "score": 100,
-   "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
-   "matches_criteria": true
-  },
-  {
-   "source": "Authentique Vintage",
-   "title": "Pulls Ralph Lauren Quarter Zip / Half Zip en lot - 20 ou 50 pièces 20",
-   "url": "https://authentique-vintage.com/products/pull-ralph-lauren-half-zip-quarter-zip-lot-20-50-100-100-authentique-grade-a",
-   "price": 560.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € (source : https://authentique-vintage.com/policies/shipping-policy, relevé 09/12/2026).",
-   "total_price": 560.0,
-   "pieces": 50,
-   "pieces_estimated": false,
-   "brands": [
-    "Ralph Lauren"
-   ],
-   "brand_sales": 1665,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 23.2,
-    "cost_per_piece": 11.2,
-    "effective_cost": 12.44,
-    "packaging": 0.4,
-    "urssaf": 3.11,
-    "net": 7.25,
-    "net_pct": 31.2,
-    "cost_ratio": 0.483,
-    "coefficient": 2.07,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 362.5,
-   "shipping_verified": true,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-1-quart-zip-ralph-lauren-rare-d-occasion-sans-tache-sur-noir-de-face-un-produit-phare-qui-donne-envie-d-acheter-met-un-produits-de-couleur-qui-ressorte-bien-sur-fond-noir.png?v=1772617483&width=480",
-   "track_key": "cb98bec19927",
-   "quality_level": "correct",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "id": "072ed2bcc022012c",
-   "score": 75,
-   "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
    }
   },
   {
@@ -1283,52 +834,6 @@
    "back_in_stock": {
     "date": "2026-12-25"
    }
-  },
-  {
-   "source": "Bee Wholesale",
-   "title": "Box jeans Levi's grade C 10",
-   "url": "https://bee-wholesale.com/products/box-jeans-levis-grade-c",
-   "price": 50.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Point relais ou locker Mondial Relay offert sans minimum d'achat ; domicile de 8,71 € à 32,70 € selon le poids, offert dès 300 € (politique d'expédition mise à jour le 05/12/2026, relevé 09/12/2026).",
-   "total_price": 50.0,
-   "pieces": 10,
-   "pieces_estimated": false,
-   "brands": [
-    "Levi's"
-   ],
-   "brand_sales": 1353,
-   "resale_basis": "médiane Revendor, −30 % grade B/C (estimation)",
-   "margin": {
-    "resale": 11.9,
-    "cost_per_piece": 5.0,
-    "effective_cost": 5.56,
-    "packaging": 0.4,
-    "urssaf": 1.59,
-    "net": 4.35,
-    "net_pct": 36.6,
-    "cost_ratio": 0.42,
-    "coefficient": 2.38,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 43.5,
-   "shipping_verified": true,
-   "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/box-jeans-levis-grade-c-seconde-main.webp?v=1798634145&width=480",
-   "track_key": "bfcb30218895",
-   "quality_level": "correct",
-   "clothing_grade": "B",
-   "clothing_grade_note": "titre : grade B/C",
-   "id": "51a88c438521fe07",
-   "score": 94,
-   "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
-   "matches_criteria": true
   }
  ]
 }

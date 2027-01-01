@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:10+01:00",
+ "generated_at": "2027-01-01T08:17+01:00",
  "budget": 100,
  "assumptions": {
   "packaging_per_item": 0.4,
@@ -517,10 +517,7 @@
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
-   }
+   "matches_criteria": true
   },
   {
    "source": "Authentique Vintage",
@@ -759,10 +756,7 @@
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
-   }
+   "matches_criteria": true
   },
   {
    "source": "TAGZ",
@@ -855,58 +849,11 @@
    "id": "2fb93c6c4875893a",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
    }
-  },
-  {
-   "source": "Authentique Vintage",
-   "title": "Box Tommy Hilfiger \"Full Look\" - Lot 20, 50, 100 pièces | Mix Homme & Femme | Doudoune, Pull, Chemise, Polo 20",
-   "url": "https://authentique-vintage.com/products/box-tommy-hilfiger-full-look-lot-20-50-100-pieces-mix-homme-femme-doudoune-pull-chemise-polo-grade-a",
-   "price": 250.0,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 6 kg : grille de référence 11.60 €.",
-   "total_price": 261.6,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Tommy Hilfiger"
-   ],
-   "brand_sales": 1174,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 18.0,
-    "cost_per_piece": 2.62,
-    "effective_cost": 2.91,
-    "packaging": 0.4,
-    "urssaf": 2.41,
-    "net": 12.28,
-    "net_pct": 68.2,
-    "cost_ratio": 0.145,
-    "coefficient": 6.88,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 1228.0,
-   "shipping_verified": false,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-2-t-shirt-tommy-hilfiger-d-occasion-en-haut-1-doudoune-tommy-hilfiger-d-occasion-au-centre-et-2-pull-tommy-hilfiger-d-occasion-en-bas-de-face-sur-fond-noir-met-des-mod-les-pha.png?v=1772555998&width=480",
-   "track_key": "34902f8c5e5a",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "884e2fa4ebfd8951",
-   "score": 100,
-   "first_seen": "2026-12-06T12:36+01:00",
-   "is_new": false,
-   "matches_criteria": true
   },
   {
    "source": "Authentique Vintage",
@@ -953,10 +900,7 @@
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
-   }
+   "matches_criteria": true
   },
   {
    "source": "Bee Wholesale",
@@ -1051,56 +995,6 @@
    "first_seen": "2026-12-23T08:19+01:00",
    "is_new": false,
    "matches_criteria": true
-  },
-  {
-   "source": "Authentique Vintage",
-   "title": "Box Levi's \"Full Denim\" - Lot 20, 50, 100 pièces | Mix Vestes, Chemises, Sweats ... 20",
-   "url": "https://authentique-vintage.com/products/box-levis-full-denim-lot-20-50-100-pieces-mix-vestes-chemises-sweats-grade-a",
-   "price": 220.0,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 8 kg : grille de référence 11.60 €.",
-   "total_price": 231.6,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Levi's"
-   ],
-   "brand_sales": 1353,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 17.0,
-    "cost_per_piece": 2.32,
-    "effective_cost": 2.57,
-    "packaging": 0.4,
-    "urssaf": 2.28,
-    "net": 11.75,
-    "net_pct": 69.1,
-    "cost_ratio": 0.136,
-    "coefficient": 7.34,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 1175.0,
-   "shipping_verified": false,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/met-moi-2-veste-levis-d-occasion-en-haut-1-chemise-levis-d-occasion-au-centre-et-2-t-shirt-levis-d-occasion-en-bas-de-face-sur-fond-noir-met-des-mod-les-phare-et-des-mod-les-diff-rent.png?v=1772555775&width=480",
-   "track_key": "fa9701965ab7",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "5294d29ddbd7d2aa",
-   "score": 100,
-   "first_seen": "2026-12-24T08:11+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
-   }
   },
   {
    "source": "TAGZ",
@@ -1334,7 +1228,7 @@
    "id": "e0daa64e73191319",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -2320,10 +2214,7 @@
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -3309,7 +3200,7 @@
    "id": "c1fecb899ea2f075",
    "score": 98,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -3450,7 +3341,7 @@
    "id": "dcbcd87ca19e1baf",
    "score": 82,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -3781,7 +3672,7 @@
    "id": "33f2461045404e58",
    "score": 46,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -6680,7 +6571,7 @@
    "id": "a07bc8c4307f4fcb",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -6777,54 +6668,6 @@
    "id": "36798c570bbf5e45",
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "Authentique Vintage",
-   "title": "Déstockage - Chemises de Marques Ralph Lauren, Tommy Hilfiger & Mix - Lot de 20 pièces 20",
-   "url": "https://authentique-vintage.com/products/destockage-lot-chemises-ralph-lauren-tommy-mix",
-   "price": 110.0,
-   "shipping": 11.6,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION. Poids déclaré 5 kg : grille de référence 11.60 €.",
-   "total_price": 121.6,
-   "pieces": 20,
-   "pieces_estimated": false,
-   "brands": [
-    "Ralph Lauren",
-    "Tommy Hilfiger"
-   ],
-   "brand_sales": 1665,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 20.6,
-    "cost_per_piece": 6.08,
-    "effective_cost": 6.76,
-    "packaging": 0.4,
-    "urssaf": 2.76,
-    "net": 10.68,
-    "net_pct": 51.9,
-    "cost_ratio": 0.295,
-    "coefficient": 3.39,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 213.6,
-   "shipping_verified": false,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/shootingchemisedemarquerltommychaps.jpg?v=1792663400&width=480",
-   "track_key": "34d48c071f09",
-   "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 75 % grade A",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "5b2fb8ce70ddffea",
-   "score": 100,
-   "first_seen": "2026-11-26T08:03+01:00",
    "is_new": false,
    "matches_criteria": true
   },
@@ -6968,7 +6811,7 @@
    "id": "9468dcf9edeec346",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -7115,10 +6958,7 @@
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
-   }
+   "matches_criteria": true
   },
   {
    "source": "TAGZ",
@@ -7919,7 +7759,7 @@
    "id": "6677e25dcda2d006",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -7971,7 +7811,7 @@
    "id": "8b1faf8b0d4c011b",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -8344,7 +8184,7 @@
    "id": "fc1dbabaf75bde44",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
@@ -8493,10 +8333,7 @@
    "score": 100,
    "first_seen": "2026-12-24T08:11+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
-   }
+   "matches_criteria": true
   },
   {
    "source": "Vintage Wholesale Spain",
@@ -9251,7 +9088,7 @@
    "id": "a73aed1e578ddf6a",
    "score": 100,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
@@ -10414,10 +10251,7 @@
    "score": 75,
    "first_seen": "2026-12-24T08:11+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-24"
-   }
+   "matches_criteria": true
   },
   {
    "source": "Bee Wholesale",
@@ -12874,7 +12708,7 @@
    "id": "51a88c438521fe07",
    "score": 94,
    "first_seen": "2026-12-31T08:10+01:00",
-   "is_new": true,
+   "is_new": false,
    "matches_criteria": true
   },
   {
