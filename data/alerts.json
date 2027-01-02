@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:17+01:00",
+ "generated_at": "2027-01-02T08:11+01:00",
  "note": "Nouvelles offres depuis le dernier rafraîchissement qui correspondent aux critères (marque prioritaire du baromètre avec marge nette > 0, ou autre marque au-dessus du seuil de 3 € nets/pièce et règle du 1/3). Tri : marques prioritaires d'abord (par volume de ventes), répartition visée 80 % femme / 20 % homme. Aucune donnée n'est lue sur Vinted, Leboncoin ou eBay.",
  "gender_mix": {
   "femme": 0.8,
@@ -17,11 +17,11 @@
   "exclude_off_season": true,
   "note": "Règle paramétrable, calée sur les pratiques publiques des revendeurs : viser un coefficient revente/achat d'au moins x2 (cible courante, x2,5 à x3 étant l'idéal) et une marge nette d'au moins 3 € par pièce après port, emballage, 10 % d'invendus et URSSAF. Sources : FripDrop (coefficients constatés souvent entre x1,9 et x3,5 sur des box de marque), reseller20-ecosysteme.com (viser x2, idéalement x2,5 à x3), Revendor et Pikmatic (règle du tiers = niveau « top »). Les offres à marge nette ≤ 0 sont exclues. Le 1/3 n'est plus un filtre dur : c'est le niveau « top ». Tri : pièces de saison d'abord, puis marques du baromètre, puis marge nette."
  },
- "count": 16,
+ "count": 13,
  "by_gender": {
   "femme": 3,
   "homme": 0,
-  "mixte": 13
+  "mixte": 10
  },
  "offers": [
   {
@@ -171,112 +171,6 @@
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
-   }
-  },
-  {
-   "source": "Authentique Vintage",
-   "title": "Sweats & Hoodies Carhartt - Lot 20, 50, 100 pièces | 100 % Carhartt 20",
-   "url": "https://authentique-vintage.com/products/sweats-hoodies-carhartt-lot-20-50-100-pieces-100-carhartt",
-   "price": 180.0,
-   "shipping": 9.9,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION.",
-   "total_price": 189.9,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Carhartt"
-   ],
-   "brand_sales": 441,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 27.0,
-    "cost_per_piece": 1.9,
-    "effective_cost": 2.11,
-    "packaging": 0.4,
-    "urssaf": 3.62,
-    "net": 20.87,
-    "net_pct": 77.3,
-    "cost_ratio": 0.07,
-    "coefficient": 14.22,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 2087.0,
-   "shipping_verified": false,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/lot-sweats-carhartt-seconde-main.jpg?v=1794554688&width=480",
-   "track_key": "4d9f2d8d359a",
-   "quality_level": "top",
-   "clothing_grade": "mix",
-   "clothing_grade_note": "description : 50 % grade A seulement",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "ad0ef4d475c2e249",
-   "score": 100,
-   "first_seen": "2026-12-06T12:36+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 300.0,
-    "to": 180.0,
-    "date": "2026-12-25",
-    "pct": 40
-   }
-  },
-  {
-   "source": "Authentique Vintage",
-   "title": "Sweats & Hoodies Carhartt - Lot 20, 50, 100 pièces | 100 % Carhartt 50",
-   "url": "https://authentique-vintage.com/products/sweats-hoodies-carhartt-lot-20-50-100-pieces-100-carhartt",
-   "price": 450.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € (source : https://authentique-vintage.com/policies/shipping-policy, relevé 09/12/2026).",
-   "total_price": 450.0,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Carhartt"
-   ],
-   "brand_sales": 441,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 27.0,
-    "cost_per_piece": 4.5,
-    "effective_cost": 5.0,
-    "packaging": 0.4,
-    "urssaf": 3.62,
-    "net": 17.98,
-    "net_pct": 66.6,
-    "cost_ratio": 0.167,
-    "coefficient": 6.0,
-    "rule_one_third_ok": true
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "in",
-   "avoid": false,
-   "net_total": 1798.0,
-   "shipping_verified": true,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/lot-sweats-carhartt-seconde-main.jpg?v=1794554688&width=480",
-   "track_key": "a335d9346c04",
-   "quality_level": "top",
-   "clothing_grade": "mix",
-   "clothing_grade_note": "description : 50 % grade A seulement",
-   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "09adc876b8f5b0c5",
-   "score": 100,
-   "first_seen": "2026-12-06T12:36+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 750.0,
-    "to": 450.0,
-    "date": "2026-12-25",
-    "pct": 40
    }
   },
   {
@@ -528,53 +422,53 @@
    }
   },
   {
-   "source": "Authentique Vintage",
-   "title": "Pantalons Carhartt - Lot 20, 50, 100 pièces | Carpenter, Double Knee & Work Pants 20",
-   "url": "https://authentique-vintage.com/products/pantalons-carhartt-lot-20-50-100-pieces-carpenter-double-knee-work-pants",
-   "price": 290.0,
-   "shipping": 9.9,
+   "source": "French Pick",
+   "title": "JEAN LEVI'S 501 MODERNE",
+   "url": "https://french-pick.com/products/jean-levis-501-moderne-15kg",
+   "price": 225.0,
+   "shipping": 18.0,
    "import_taxes": 0.0,
-   "shipping_note": "Port offert dès 300 € en France (bandeau du site, relevé 09/12/2026) ; en dessous, calculé au panier selon le poids, aucun montant publié : ESTIMATION.",
-   "total_price": 299.9,
-   "pieces": 100,
+   "shipping_note": "Politique d'expédition : « les frais de livraison peuvent varier », calculés à l'étape du paiement, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 15 kg : grille de référence 18.00 €.",
+   "total_price": 243.0,
+   "pieces": 501,
    "pieces_estimated": false,
    "brands": [
-    "Carhartt"
+    "Levi's"
    ],
-   "brand_sales": 441,
+   "brand_sales": 1353,
    "resale_basis": "médiane Revendor",
    "margin": {
-    "resale": 27.0,
-    "cost_per_piece": 3.0,
-    "effective_cost": 3.33,
+    "resale": 17.0,
+    "cost_per_piece": 0.49,
+    "effective_cost": 0.54,
     "packaging": 0.4,
-    "urssaf": 3.62,
-    "net": 19.65,
-    "net_pct": 72.8,
-    "cost_ratio": 0.111,
-    "coefficient": 9.0,
+    "urssaf": 2.28,
+    "net": 13.78,
+    "net_pct": 81.1,
+    "cost_ratio": 0.029,
+    "coefficient": 35.05,
     "rule_one_third_ok": true
    },
    "gender": "mixte",
    "priority_brand": true,
    "season": "mid",
    "avoid": false,
-   "net_total": 1965.0,
+   "net_total": 6903.78,
    "shipping_verified": false,
-   "shipping_source": "https://authentique-vintage.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0988/5915/5831/files/lot-pantalons-carhartt-seconde-main.jpg?v=1794554776&width=480",
-   "track_key": "d8379ed2a30c",
+   "shipping_source": "https://french-pick.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/IMG_5218.heic?v=1775729507&width=480",
+   "track_key": "73945c56c3ed",
    "quality_level": "top",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 70 % grade A",
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé",
    "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
-   "id": "9bdbe676cc279fa9",
+   "id": "b4815fc3da6c8360",
    "score": 100,
-   "first_seen": "2026-12-25T08:15+01:00",
-   "is_new": false,
+   "first_seen": "2027-01-02T08:11+01:00",
+   "is_new": true,
    "matches_criteria": true,
    "back_in_stock": {
-    "date": "2026-12-25"
+    "date": "2027-01-02"
    }
   },
   {
@@ -784,55 +678,6 @@
    "matches_criteria": true,
    "back_in_stock": {
     "date": "2026-12-31"
-   }
-  },
-  {
-   "source": "Place Wholesale",
-   "title": "Box – Tommy Hilfiger mix vintage x20",
-   "url": "https://place-wholesale.com/products/box-tommy-hilfiger-mix-vintage",
-   "price": 170.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Point relais (Mondial Relay ou Shop2Shop) offert sans minimum ; domicile Chronopost de 12,90 € à 29,90 € selon le poids, offert dès 250 € (politique d'expédition, relevé 09/12/2026).",
-   "total_price": 170.0,
-   "pieces": 20,
-   "pieces_estimated": false,
-   "brands": [
-    "Tommy Hilfiger"
-   ],
-   "brand_sales": 1174,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 18.0,
-    "cost_per_piece": 8.5,
-    "effective_cost": 9.44,
-    "packaging": 0.4,
-    "urssaf": 2.41,
-    "net": 5.74,
-    "net_pct": 31.9,
-    "cost_ratio": 0.472,
-    "coefficient": 2.12,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 114.8,
-   "shipping_verified": true,
-   "shipping_source": "https://place-wholesale.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/0761/6649/6590/files/box-vintage-tommy-hilfiger-mix.jpg?v=1749202723&width=480",
-   "track_key": "14c8fc8c9779",
-   "quality_level": "correct",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 90 % grade A",
-   "id": "21419f2f9c826e35",
-   "score": 77,
-   "first_seen": "2026-12-25T08:15+01:00",
-   "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-25"
    }
   }
  ]

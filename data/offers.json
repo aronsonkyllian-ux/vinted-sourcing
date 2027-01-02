@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:17+01:00",
+ "generated_at": "2027-01-02T08:11+01:00",
  "budget": 100,
  "assumptions": {
   "packaging_per_item": 0.4,
@@ -176,13 +176,7 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 300.0,
-    "to": 180.0,
-    "date": "2026-12-25",
-    "pct": 40
-   }
+   "matches_criteria": true
   },
   {
    "source": "Bee Wholesale",
@@ -276,13 +270,7 @@
    "score": 100,
    "first_seen": "2026-12-06T12:36+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "price_drop": {
-    "from": 750.0,
-    "to": 450.0,
-    "date": "2026-12-25",
-    "pct": 40
-   }
+   "matches_criteria": true
   },
   {
    "source": "Bee Wholesale",
@@ -5658,10 +5646,7 @@
    "score": 100,
    "first_seen": "2026-12-25T08:15+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-25"
-   }
+   "matches_criteria": true
   },
   {
    "source": "Authentique Vintage",
@@ -5805,6 +5790,56 @@
    "first_seen": "2026-12-09T18:28+01:00",
    "is_new": false,
    "matches_criteria": true
+  },
+  {
+   "source": "French Pick",
+   "title": "JEAN LEVI'S 501 MODERNE",
+   "url": "https://french-pick.com/products/jean-levis-501-moderne-15kg",
+   "price": 225.0,
+   "shipping": 18.0,
+   "import_taxes": 0.0,
+   "shipping_note": "Politique d'expédition : « les frais de livraison peuvent varier », calculés à l'étape du paiement, aucun montant publié (relevé 09/12/2026) : ESTIMATION. Poids déclaré 15 kg : grille de référence 18.00 €.",
+   "total_price": 243.0,
+   "pieces": 501,
+   "pieces_estimated": false,
+   "brands": [
+    "Levi's"
+   ],
+   "brand_sales": 1353,
+   "resale_basis": "médiane Revendor",
+   "margin": {
+    "resale": 17.0,
+    "cost_per_piece": 0.49,
+    "effective_cost": 0.54,
+    "packaging": 0.4,
+    "urssaf": 2.28,
+    "net": 13.78,
+    "net_pct": 81.1,
+    "cost_ratio": 0.029,
+    "coefficient": 35.05,
+    "rule_one_third_ok": true
+   },
+   "gender": "mixte",
+   "priority_brand": true,
+   "season": "mid",
+   "avoid": false,
+   "net_total": 6903.78,
+   "shipping_verified": false,
+   "shipping_source": "https://french-pick.com/policies/shipping-policy",
+   "image": "https://cdn.shopify.com/s/files/1/0839/5472/9303/files/IMG_5218.heic?v=1775729507&width=480",
+   "track_key": "73945c56c3ed",
+   "quality_level": "top",
+   "clothing_grade": "unknown",
+   "clothing_grade_note": "grade non précisé",
+   "margin_caution": "Marge élevée par rapport à la médiane de la marque : vérifie l'état, la taille et le modèle avant d'acheter (la médiane mélange toutes les pièces).",
+   "id": "b4815fc3da6c8360",
+   "score": 100,
+   "first_seen": "2027-01-02T08:11+01:00",
+   "is_new": true,
+   "matches_criteria": true,
+   "back_in_stock": {
+    "date": "2027-01-02"
+   }
   },
   {
    "source": "Bee Wholesale",
@@ -7952,54 +7987,6 @@
    "id": "e81f8d3332e873ab",
    "score": 87,
    "first_seen": "2026-11-26T16:29+01:00",
-   "is_new": false,
-   "matches_criteria": true
-  },
-  {
-   "source": "Bee Wholesale",
-   "title": "Box pantalons de survêtement de marque mix 100",
-   "url": "https://bee-wholesale.com/products/box-pantalons-de-survetement-de-marque-mix",
-   "price": 650.0,
-   "shipping": 0.0,
-   "import_taxes": 0.0,
-   "shipping_note": "Point relais ou locker Mondial Relay offert sans minimum d'achat ; domicile de 8,71 € à 32,70 € selon le poids, offert dès 300 € (politique d'expédition mise à jour le 05/12/2026, relevé 09/12/2026).",
-   "total_price": 650.0,
-   "pieces": 100,
-   "pieces_estimated": false,
-   "brands": [
-    "Nike",
-    "adidas",
-    "Lacoste"
-   ],
-   "brand_sales": 1405,
-   "resale_basis": "médiane Revendor",
-   "margin": {
-    "resale": 18.33,
-    "cost_per_piece": 6.5,
-    "effective_cost": 7.22,
-    "packaging": 0.4,
-    "urssaf": 2.46,
-    "net": 8.25,
-    "net_pct": 45.0,
-    "cost_ratio": 0.355,
-    "coefficient": 2.82,
-    "rule_one_third_ok": false
-   },
-   "gender": "mixte",
-   "priority_brand": true,
-   "season": "mid",
-   "avoid": false,
-   "net_total": 825.0,
-   "shipping_verified": true,
-   "shipping_source": "https://bee-wholesale.com/policies/shipping-policy",
-   "image": "https://cdn.shopify.com/s/files/1/1084/3825/8001/files/box-pantalons-survetement-marque-mix-1_25b5679d-489e-4c5e-b099-cc8a28924f97.jpg?v=1796482160&width=480",
-   "track_key": "068eb9aee561",
-   "quality_level": "bon",
-   "clothing_grade": "A",
-   "clothing_grade_note": "description : 80 % grade A",
-   "id": "b5a6c9aa61392251",
-   "score": 93,
-   "first_seen": "2026-12-23T08:19+01:00",
    "is_new": false,
    "matches_criteria": true
   },
@@ -11966,10 +11953,7 @@
    "score": 77,
    "first_seen": "2026-12-25T08:15+01:00",
    "is_new": false,
-   "matches_criteria": true,
-   "back_in_stock": {
-    "date": "2026-12-25"
-   }
+   "matches_criteria": true
   },
   {
    "source": "United Vintage",
